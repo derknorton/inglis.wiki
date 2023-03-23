@@ -44,7 +44,7 @@ aksent mark (´) tú sıgnıfí πu "long" sώnd.
 
 ### Kébórd Xórtkutz
 | Symbol | MacOS             | Windows           |
-|:------:|:-----------------:|:-----------------:|
+|:------:|-------------------|-------------------|
 | áéíóú  | \<option>e \<v>   | \<control>' \<v>  |
 | "ı"    | \<option>B        | \<alt>0305        |
 | "∏"    | \<option>P        | \<alt>0928        |
