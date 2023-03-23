@@ -45,11 +45,11 @@ aksent mark (´) tú sıgnıfí πu "long" sώnd.
 ### Kébórd Xórtkutz
 | Symbol | MacOS             | Windows           |
 |:------:|:-----------------:|:-----------------:|
-| áéíóú  | <option>e <v>     | <control>' <v>    |
-| "ı"    | <option>B         | <alt>0305         |
-| "∏"    | <option>P         | <alt>0928         |
-| "π"    | <option>p         | <alt>0960         |
-| "Ω"    | V on Grék kébórd  | <alt>0937         |
-| "Ώ"    | ;V on Grék kébórd | <alt>0911         |
-| "ω"    | v on Grék kébórd  | <alt>0969         |
-| "ώ"    | ;v on Grék kébórd | <alt>0974         |
+| áéíóú  | \<option>e \<v>   | \<control>' \<v>  |
+| "ı"    | \<option>B        | \<alt>0305        |
+| "∏"    | \<option>P        | \<alt>0928        |
+| "π"    | \<option>p        | \<alt>0960        |
+| "Ω"    | V on Grék kébórd  | \<alt>0937        |
+| "Ώ"    | ;V on Grék kébórd | \<alt>0911        |
+| "ω"    | v on Grék kébórd  | \<alt>0969        |
+| "ώ"    | ;v on Grék kébórd | \<alt>0974        |
