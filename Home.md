@@ -9,8 +9,8 @@ ekspérument.
  * x → "sh"
  * π → "th"
  * ı → "i"
- * ω → "ou" az ın "put" or "soot"
- * ώ → "ow" az ın "cow" or "couch"
+ * ω → "ou" az ın "put" or "should"
+ * ώ → "ow" az ın "cow" or "ouch"
  * aksent mark (´) → "ay", "ee", "eye", "oh", "you", and "ow"
 
 ### Bakgrώnd
