@@ -1,15 +1,16 @@
 ### Welkum
-Nó dώt πıs páj lωks raπur stránj tú yú. But parts uv ıt alsó sém odlé fumılyur.
-It mít help ıf yú trí tú spék πu wurdz ώt lώd az yú réd πem. Evuré wurd ız frum
-πu Inglıx langwıj but ız rıten fónetıkulé. Yú ar nώ part uv an ekspérument.
+Nó dώt πıs páj lωks raπur stránj tú yú. But parts uv ıt xωd alsó sém odlé
+fumılyur. It mít help ıf yú trí tú spék πu wurdz ώt lώd az yú réd πem. Evuré
+wurd ız frum πu Inglıx langwıj but ız rıten fónetıkulé. Yú ar nώ part uv an
+ekspérument.
 
 ### TL;DR
- * "c" → "ch"
- * "x" → "sh"
- * "π" → "th"
- * "ı" → "i"
- * "ω" → "ou" ın "put"
- * "ώ" → "ow" ın "couch"
+ * c → "ch"
+ * x → "sh"
+ * π → "th"
+ * ı → "i"
+ * ω → "ou" az ın "put" or "soot"
+ * ώ → "ow" az ın "cow" or "couch"
  * aksent mark (´) → "ay", "ee", "eye", "oh", "you", and "ow"
 
 ### Bakgrώnd
