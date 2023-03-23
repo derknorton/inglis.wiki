@@ -16,6 +16,12 @@ Latın alfubet suc θat éc kerıktur reprézents a sıngul sώnd. Θıs xωd m�
 ![Inglix](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
 ### Modıfıkáxunz
+Trudıxunul Inglıx kuntánz rédundent konsununtz lík "c", "qu" and "x", az wel az
+konsununt sώndz rékwíurén multıpl kerıkturz lík "ch", "sh" and "th". Í usínd θu
+kerıktur "c" tú θu sώnd "ch", and θu kerıktur "x" tú θu sώnd "sh". Θu kerıktur
+"q" waz dropd.  In ıts plás θu Grék kerıktur θáta (Θθ) ız yúzd tú reprézent θu
+trudıxunul "th" sώnd.
+
 Sıns a trudıxunul vώwul tıpıkulé haz bóθ a "xórt" sώnd and a "long" sώnd, Í
 nédud a wá tú dıstıngwıx bétwén θu tú sώndz. An akyút aksent mark (´) ız utact
 tú éc vώwul tú sıgnıfí a "long" sώnd, oθurwíz θu sώndz ıs "xórt". 
@@ -25,8 +31,3 @@ not kurentlé usínd tú ené vώwul só a nú vώwul wuz néded. Θu wurdz kunt
 sώndz often ınvolv θu letur "o" but hav dıfurent "xórt" and "long" sώndz só Í
 cóz θu Grék letur ómega (Ωω) az θu nú vώwul. It tú kan bé adórnd wıθ θu aksent
 mark (´) tú sıgnıfí θu "long" sώnd.
-
-Tú udıxunul kerıkturz wur baród frum θu Grék alfubet tú mák θıs posıbul. Θu
-kerıktur θáta (Θθ) ız yúzd tú reprézent θu trudıxunul "th" sώnd. Θu kerıktur
-ómega (Ωω) ız yúzd tú reprézent θu mısén vώwul sώndz hurd ın θu wurdz "soot" and
-"ouch".
