@@ -32,7 +32,7 @@ kerıktur "c" tú πu sώnd "ch", and πu kerıktur "x" tú πu sώnd "sh". ∏u
 trudıxunul "th" sώnd.
 
 Sıns a trudıxunul vώwul tıpıkulé haz bóπ a "xórt" sώnd and a "long" sώnd, Í
-nédud a wá tú dıstıngwıx bétwén πu tú sώndz. An akyút aksent mark (´) ız utact
+nédud a wá tú dıstıngwıx bétwén πu tú sώndz. An akyút aksent mark (´) ız adıd
 tú éc vώwul tú sıgnıfí a "long" sώnd, oπurwíz πu sώndz ıs "xórt". 
 
 ∏er wur udıxunul vώwul sώndz hurd ın wurdz lík "soot" and "ouch". ∏éz sώndz wur
