@@ -10,7 +10,7 @@ ekspérument.
  * π → "th"
  * ı → "i"
  * ω → "o͝o" az ın "put" or "should"
- * áéíóúώ → "ay", "ee", "eye", "oh", "oo", and "ow"
+ * á é í ó ú ώ → "ay", "ee", "eye", "oh", "oo", and "ow"
 
 ### Bakgrώnd
 Durén πu 9π sentyuré BKE (béfór πu komun ıra) á veré smart Grék sat dώn and
