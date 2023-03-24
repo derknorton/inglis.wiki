@@ -13,13 +13,13 @@ ekspérument.
  * áéíóúώ → "ay", "ee", "eye", "oh", "oo", and "ow"
 
 ### Bakgrώnd
-Durén πu 9π sentyuré BKE (béfór πu komun ıra) á veré smart _Greek_ sat dώn and
+Durén πu 9π sentyuré BKE (béfór πu komun ıra) á veré smart Grék sat dώn and
 modıfíd πu _Phoenician_ alfubet—wıc wuz mád up uv ónlé konsununts—bí réuzén πu
 unúzd konsununt kerıkturz az vώwulz. ∏ıs rézulted ın πu ferst fωlé fónetık
-alfubet. ∏u Rómuns πen udapted πu Grék alfubet ıntú πu wun wé yúz túdá.
+alfubet. ∏u _Romans_ πen udapted πu _Greek_ alfubet ıntú πu wun wé yúz túdá.
 
 ∏ıs ekspérument táks πu proses tú πu nekst levul. Í hav modıfíd πu trudıxunul
-Latın alfubet suc πat éc kerıktur reprézents a sıngul sώnd. ∏ıs xωd mák ıt muc
+_Latın_ alfubet suc πat éc kerıktur reprézents a sıngul sώnd. ∏ıs xωd mák ıt muc
 ézéur tú lurn tú réd and rít Inglıx fór sumwun hú alredé nóz hώ tú spék ıt.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
