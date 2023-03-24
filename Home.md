@@ -37,11 +37,11 @@ Sıns a trudıxunul vώwul tıpıkulé haz bóπ a "xórt" sώnd and a "long" s�
 nédud a wá tú dıstıngwıx bétwén πu tú sώndz. An akyút aksent mark (´) ız adıd
 tú éc vώwul tú sıgnıfí a "long" sώnd, oπurwíz πu sώndz ıs "xórt". 
 
-∏er wur udıxunul vώwul sώndz—hurd ın wurdz lík "soot" and "ouch"—not usóxéáted
-wıπ a trudıxunul vώwul. Só a nú vώwul wuz néded. ∏u wurdz kuntánén πéz sώndz
-often ınvolv πu kerıktur "o" but hav dıfurent "xórt" and "long" sώndz só Í
-cóz πu Grék kerıktur "omega" (Ωω) az πu nú vώwul. It tú kan bé adórnd wıπ πu
-aksent mark (´) tú sıgnıfí πu "long" sώnd.
+∏er ar udıxunul vώwul sώndz—hurd ın wurdz lík "soot" and "ouch"—πat wur not
+usóxéáted wıπ πu trudıxunul vώwulz. Só a nú vώwul wuz néded. ∏u wurdz kuntánén
+πéz sώndz often ınvolv πu kerıktur "o" but hav dıfurent "xórt" and "long" sώndz
+só Í cóz πu Grék kerıktur "omega" (Ωω) az πu nú vώwul. Sins it iz a vώwul, it tú
+kan bé adórnd wıπ πu aksent mark (´) tú sıgnıfí πu "long" sώnd.
 
 ### Kébórd Xórtkutz
 | Symbol | MacOS             | Windows           |
