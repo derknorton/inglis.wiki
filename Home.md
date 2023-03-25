@@ -1,7 +1,7 @@
 ### Welkum
-Nó dώt θıs páj lωks raθur stránj tú yú. But parts uv ıt xωd alsó sém odlé
+Nó dώt θıs páȷ lωks raθur stránȷ tú yú. But parts uv ıt xωd alsó sém odlé
 fumılyur. It mít help ıf yú trí tú spék θu wurdz ώt lώd az yú réd θem. Evuré
-wurd ız frum θu Inglıx langwıj but ız rıten fónetıkulé. Yú ar nώ part uv an
+wurd ız frum θu Inglıx langwıȷ but ız rıten fónetıkulé. Yú ar nώ part uv an
 ekspérument.
 
 ### TL;DR
@@ -9,6 +9,7 @@ ekspérument.
  * x → "sh"
  * θ → "th"
  * ı → "i"
+ * ȷ → "j"
  * ω → "o͝o" az ın "put", "look" and "should"
  * á é í ó ú ώ → "ay", "ee", "eye", "oh", "oo", and "ow"
 
@@ -19,7 +20,7 @@ unúzd konsununt kerıkturz az vώwulz. Θıs rézulted ın θu ferst fωlé fó
 alfubet. Θu _Romans_ θen udapted θu _Greek_ alfubet ıntú θu wun wé yúz túdá.
 
 Θıs ekspérument táks θu proses tú θu nekst levul. Í hav modıfíd θu trudıxunul
-_Latın_ alfubet suc θat éc kerıktur reprézents a sıngul sώnd. Θıs xωd mák ıt muc
+_Latin_ alfubet suc θat éc kerıktur reprézents a sıngul sώnd. Θıs xωd mák ıt muc
 ézéur tú lurn tú réd and rít Inglıx fór sumwun hú alredé nóz hώ tú spék ıt.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
@@ -28,7 +29,7 @@ _Latın_ alfubet suc θat éc kerıktur reprézents a sıngul sώnd. Θıs xωd 
 Trudıxunul Inglıx kuntánz rédundent konsununtz lík "c", "q" and "x", az wel az
 konsununt sώndz rékwíurén multıpl kerıkturz lík "ch", "sh" and "th". Í usínd θu
 kerıktur "c" tú θu sώnd "ch", and θu kerıktur "x" tú θu sώnd "sh" sımılur tú
-uθur langwıjz ınklúdén _Czech_, _Mandarin_ and _Portuguese_. Θu kerıktur "q" wuz
+uθur langwıȷz ınklúdén _Czech_, _Mandarin_ and _Portuguese_. Θu kerıktur "q" wuz
 not úsful só ıt wuz dropd. In ıts plás θu Grék kerıktur "theta" (Θθ) ız yúzd tú
 reprézent θu trudıxunul "th" sώnd.
 
