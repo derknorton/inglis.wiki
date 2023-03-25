@@ -9,7 +9,7 @@ ekspérument.
  * x → "sh"
  * θ → "th"
  * ı → "i"
- * ω → "o͝o" az ın "put" or "should"
+ * ω → "o͝o" az ın "put", "look" and "should"
  * á é í ó ú ώ → "ay", "ee", "eye", "oh", "oo", and "ow"
 
 ### Bakgrώnd
