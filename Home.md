@@ -40,7 +40,7 @@ tú éc vώwul tú sıgnıfí a "long" sώnd, oθurwíz θu sώndz ıs "xórt".
 Θer ar udıxunul vώwul sώndz—hurd ın wurdz lík "soot" and "ouch"—θat wur not
 usóxéáted wıθ θu trudıxunul vώwulz. Só a nú vώwul wuz néded. Θu wurdz kuntánén
 θéz sώndz often ınvolv θu kerıktur "o" but hav dıfurent "xórt" and "long" sώndz
-só Í cóz θu Grék kerıktur "omega" (Ωω) az θu nú vώwul. Sins it tú iz a vώwul, it
+só Í cóz θu Grék kerıktur "omega" (Ωω) az θu nú vώwul. Sıns ıt tú ız a vώwul, ıt
 kan bé adórnd wıθ θu aksent mark (´) tú sıgnıfí θu "long" sώnd.
 
 ### Kébórd Xórtkutz
