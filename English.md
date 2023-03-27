@@ -35,13 +35,10 @@ phonetic version of English (aka Inglıx) only needs to learn 33 letters each
 with a single unique sound instead of learning the spelling of tens of thousands
 of words. What took years to learn the traditional approach can instead be done
 in a matter of weeks or months. No more rules like
-> *i* before *e*,
->
-> except after *c*,
->
-> or when sounded like "ay",
->
-> as in _neighbor_ or _weigh_.
+>   *i* before *e*,
+>   except after *c*,
+>   or when sounded like "ay",
+>   as in _neighbor_ or _weigh_.
 
 to learn.
 
