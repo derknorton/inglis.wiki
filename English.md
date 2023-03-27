@@ -37,11 +37,11 @@ of words. What took years to learn the traditional approach can instead be done
 in a matter of weeks or months. No more rules like
 > *i* before *e*,
 >
-> except after *c*,
+> Except after *c*,
 >
-> or when sounded like "ay",
+> Or when sounded as "ay",
 >
-> as in _neighbor_ or _weigh_.
+> As in _neighbor_ or _weigh_.
 
 to learn.
 
