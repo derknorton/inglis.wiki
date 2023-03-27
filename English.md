@@ -107,4 +107,4 @@ That said, I am currently developing automatic translators for both directions
 
 ### Participation
 If you made it this far and still find this experiment interesting please feel
-free to email [me](mailto:derk.norton@gmail.com).
+free to email [me](derk.norton@gmail.com).
