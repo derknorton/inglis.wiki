@@ -86,3 +86,25 @@ For consistency, the keyboard mappings should be as follows:
 | "Ώ"    | \<option>W        | \<alt>W        |
 | "Θ"    | \<option>5        | \<alt>5        |
 | "θ"    | \<option>%        | \<alt>%        |
+
+### Automatic Translation
+If an experiment like this one has any chance of succeeding, we need to be able
+to automatically translate English to Inglıx and vice versa. This is possible
+with a couple caveats. English words like "there", "their" and "they're" all get
+translated to "θer" so that when translating from Inglıx to English there are
+ambiguities that must be resolved. An automated translator would need to insert
+something like "[their, there, they're]" so that a human (or automated semantic
+checker) could choose the right one base on the context.
+
+It turns out that there are possible ambiguities in both directions. For
+example, when translating from English to Inglıx there are words like "read"
+that may be pronounced as "réd" or "red" depending on context. So again, an
+automated translator would need to insert both options as "[réd, red]" in the
+translation.
+
+That said, I am currently developing automatic translators for both directions
+[here](https://github.com/derknorton/inglix).
+
+### Participation
+If you made it this far and still find this experiment interesting please feel
+free to email [Derk Norton](mailto:derk.norton@gmail.com?subject=Inglıx).
