@@ -26,15 +26,15 @@ Greek alphabet into the Latin one we use for English today.
 This experiment takes the process to the next level. I have modified the
 traditional Latin alphabet such that each letter represents a single sound. This
 should make it much easier to learn to read and write English for someone who
-already knows how to speak it like school children or ESL students.
+already knows how to speak it—like school children or ESL students.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
 Since each letter has a unique sound a student learning to read and write the
 phonetic version of English (aka Inglıx) only needs to learn 33 letters each
-with a single unique sound instead of learning the spelling of tens of thousands
-of words. What took years to learn using the traditional approach can instead be
-done in a matter of days or weeks. No more memorizing rules like:
+with a single unique sound instead of learning the spelling of hundreds of
+thousands of words. What took years to learn using the traditional approach can
+instead be done in a matter of days or weeks. No more memorizing rules like:
 > *i* before *e*,
 >
 > Except after *c*,
