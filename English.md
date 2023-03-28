@@ -7,14 +7,14 @@ phonetically. You are now part of an experiment.
 ### TL;DR
 The following letters have been added or modified from their traditional
 English pronunciations:
- * q has been removed
  * c → "ch"
  * x → "sh"
  * θ → "th"
+ * a e ı o u ω → "ak", "eh", "ih", "aw", "uh", "o͝o" (as ın "put" and "look")
+ * á é í ó ú ώ → "ay", "ee", "eye", "oh", "oo", and "ow"
  * ı → a dotless "i"
  * ȷ → a dotless "j"
- * ω → "o͝o" as in "put", "look" and "should"
- * á é í ó ú ώ → "ay", "ee", "eye", "oh", "oo", and "ow"
+ * q has been removed
 
 ### Background
 During the 9th century BCE (before the common era) a very smart Greek sat down
@@ -87,7 +87,7 @@ Here is an attempt to standardize the vowel combinations:
 The case that causes the confusion is the "or" case. It is the only case that
 uses a "short" vowel instead of a "long" vowel. And it seems like it should
 instead be "ar" since each of the examples has an "ar" in it. But the "short a"
-sounds like "ah" as in "hat", and the "short o" sounds like "aw" as in "hot",
+sounds like "ak" as in "hat", and the "short o" sounds like "aw" as in "hot",
 so words like "car" have a "short o" rather than a "short a". Remember that it
 is only people who already know how to read and write English that see a problem
 with this. It makes perfect sense to people who are learning it for the first
