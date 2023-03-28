@@ -52,7 +52,7 @@ repurposed the letter "c" to represent the sound "ch", and the letter "x" to
 represent the sound "sh"—similar to other languages including _Czech_, _Mandarin_
 and _Portuguese_. The letter "q" was not useful so it was dropped completely. In
 its place the Greek letter "theta" (Θθ) is used to represent the traditional "th"
-sound.
+sound as in modern Greek.
 
 Since a traditional vowel typically has both a "short" sound and a "long" sound,
 We needed a way to distinguish between the two sounds. Historically—in Latin—a
@@ -77,7 +77,7 @@ There is probably no perfect mapping between the sounds we produce and any
 alphabet we use to attempt to capture them. Inglıx is no different.  The
 combination of a vowel followed by the letter "r" can be tricky.
 
-Here is an attempt to standardize the vowel combinations:
+We have attempted to standardize the relevant vowel combinations as follows:
  * "ár" as in "air", "arrow" and "care"
  * "ér" as in "ear", "year" and "here"
  * "ír" as in "ire", "choir", and "fire"
@@ -87,16 +87,15 @@ Here is an attempt to standardize the vowel combinations:
  * "úr" as in "tour" "sure" and "pure"
  * "ώr" as in "our", "flour" and "tower"
 
-The case that causes the confusion is the "or" case. It is the only case that
-uses a "short" vowel instead of a "long" vowel. And it seems like it should
-instead be "ar" since each of the examples has an "ar" in it. But the "short a"
-sounds like "ak" as in "hat", and the "short o" sounds like "aw" as in "hot",
-so words like "car" have a "short o" rather than a "short a". Remember that it
-is only people who already know how to read and write English that see a problem
-with this. It makes perfect sense to people who are learning it for the first
-time.
+The case that causes the most confusion is the "or" case. It seems like it
+should instead be "ar" since each of the examples has an "ar" in it. But the
+"short a" sounds like "ak" as in "hat", and the "short o" sounds like "aw" as
+in "hot", so words like "car" ("caw" + "r") have a "short o" rather than a
+"short a". Remember that it is only people who already know how to read and
+write English that see a problem with this. It makes perfect sense to people
+who are learning it for the first time.
 
-Another vowel sound that causes some confusion is the "oi" sound in words like
+Another vowel sound that causes some confusion is the "oy" sound in words like
 "boy" and "join". In Inglıx it is really two vowel sounds put together: "óé".
 
 ### Custom Keyboards
