@@ -76,13 +76,15 @@ You can create one yourself for Windows 11
 
 For consistency, the keyboard mappings should be as follows:
 
-| Symbol | Mac               | Windows 11     |
+| Symbol | MacOS             | Windows 11     |
 |:------:|-------------------|----------------|
 | aeıou  | \<vowel>          | \<vowel>       |
+| AEIOU  | \<Vowel>          | \<Vowel>       |
 | áéíóú  | \<option>\<vowel> | \<alt>\<vowel> |
-| "ω"    | q                 | q              |
+| ÁÉÍÓÚ  | \<option>\<Vowel> | \<alt>\<Vowel> |
+| "ω"    | \<option>q        | \<alt>q        |
 | "ώ"    | \<option>w        | \<alt>w        |
-| "Ω"    | Q                 | Q              |
+| "Ω"    | \<option>Q        | \<alt>Q        |
 | "Ώ"    | \<option>W        | \<alt>W        |
 | "Θ"    | \<option>5        | \<alt>5        |
 | "θ"    | \<option>%        | \<alt>%        |
