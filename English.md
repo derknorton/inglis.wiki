@@ -52,7 +52,8 @@ letter "q" was not useful so it was dropped completely. In its place the Greek
 letter "theta" (Θθ) is used to represent the traditional "th" sound.
 
 Since a traditional vowel typically has both a "short" sound and a "long" sound,
-I needed a way to distinguish between the two sounds. An acute accent mark (´)
+I needed a way to distinguish between the two sounds. Historically—in Latin—an
+[acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History) (´)
 is added to each vowel to signify a "long" sound, otherwise the sound is "short".
 To avoid confusion between an accented "í" and a regular "i" the dot on the
 regular "ı" was removed. The same was done for the "ȷ" for consistency. This
