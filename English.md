@@ -52,20 +52,22 @@ letter "q" was not useful so it was dropped completely. In its place the Greek
 letter "theta" (Θθ) is used to represent the traditional "th" sound.
 
 Since a traditional vowel typically has both a "short" sound and a "long" sound,
-I needed a way to distinguish between the two sounds. Historically—in Latin—an
-[acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History) (´)
-is added to each vowel to signify a "long" sound, otherwise the sound is "short".
-To avoid confusion between an accented "í" and a regular "i" the dot on the
-regular "ı" was removed. The same was done for the "ȷ" for consistency. This
-way there is only a single adornment for which to look and it always represents
-a "long" vowel sound.
+I needed a way to distinguish between the two sounds. Historically—in Latin—a
+precursor to the [acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
+(´) was added to each vowel to signify a "long" vowel sound, otherwise the sound
+was assumed to be the "short" vowel sound. I have adopted this approach with all
+the vowels in Inglıx. To avoid confusion between an accented "í" and a regular
+"i" the dot on the regular "ı" has been removed. The same has been done for the
+"ȷ" for consistency. With this approach, there is only a single adornment for
+which to look and it always represents a "long" vowel sound.
 
-There are additional vowel sounds-heard in words like "put", "look" and
+There are additional vowel sounds—heard in words like "put", "look" and
 "should"—that were not associated with the traditional vowels. So a new vowel
 was needed, the words containing these sounds often involve the letters "o" and
 "u" but have very different sounds from those vowels. I chose the Greek letter
-"omega" (Ωω) as a new vowel. Since it is a vowel in the Greek language, it too
-can be adorned with the acute accent mark (´) to signify the "long" sound.
+"omega" (Ωω) for the new vowel. Since omega is a vowel in the Greek language,
+it too can be adorned with the acute accent mark (Ώώ) to signify the "long"
+vowel sound which sounds like "ow".
 
 ### Custom Keyboards
 Since the traditional English keyboards don't display the dotless "i" and "j"
