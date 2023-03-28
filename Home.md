@@ -69,10 +69,36 @@ was needed, the words containing these sounds often involve the letters "o" and
 it too can be adorned with the acute accent mark (Ώώ) to signify the "long"
 vowel sound which sounds like "ow".
 
+### Challenges
+There is probably no perfect mapping between the sounds we produce and any
+alphabet we use to attempt to capture them. Inglıx is no different.  The
+combination of a vowel followed by the letter "r" can be tricky.
+
+Here is an attempt to standardize the vowel combinations:
+ * "ár" as in "air", "arrow", "error" and "care"
+ * "ér" as in "ear", "year" and "here"
+ * "ír" as in "ire", "choir", and "fire"
+ * "or" as in "are", "far" and "cart" (remember a "short o" has an "aw" sound)
+ * "ór" as in "war", "score" and "oar"
+ * "úr" as in "wonder", "search", "pure" and "sir"
+ * "ώr" as in "our", "flour" and "tower"
+
+The case that causes the confusion is the "or" case. It is the only case that
+uses a "short" vowel instead of a "long" vowel. And it seems like it should
+instead be "ar" since each of the examples has an "ar" in it. But the "short a"
+sounds like "ah" as in "hat", and the "short o" sounds like "aw" as in "hot",
+so words like "car" have a "short o" rather than a "short a". Remember that it
+is only people who already know how to read and write English that see a problem
+with this. It makes perfect sense to people who are learning it for the first
+time.
+
+Another vowel sound that causes some confusion is the "oi" sound in words like
+"boy" and "join". In Inglıx it is really two vowel sounds put together: "óé".
+
 ### Custom Keyboards
-Since the traditional English keyboards don't display the dotless "i" and "j"
+Since the traditional English keyboards don't display the dotless "ı" and "ȷ"
 letters or the additional Greek letters it makes sense to define a custom
-keyboard for your computer. I have created one for the Mac
+keyboard for your computer. I have created one for the MacOS
 [here](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
 You can create one yourself for Windows 11
 [here](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
