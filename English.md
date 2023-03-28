@@ -78,7 +78,7 @@ alphabet we use to attempt to capture them. Inglıx is no different.  The
 combination of a vowel followed by the letter "r" can be tricky.
 
 We have attempted to standardize the relevant vowel combinations as follows:
- * "ár" as in "air", "arrow" and "care"
+ * "ár" as in "air", "their" and "care"
  * "ér" as in "ear", "year" and "here"
  * "ír" as in "ire", "choir", and "fire"
  * "or" as in "are", "far" and "car"
