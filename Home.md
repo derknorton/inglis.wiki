@@ -1,56 +1,115 @@
-### Welkum
-Nó dώt θıs páȷ lωks raθur stránȷ tú yú. But parts uv ıt xωd alsó sém odlé
-fumılyur. It mít help ıf yú trí tú spék θu wurdz ώt lώd az yú réd θem. Evuré
-wurd ız frum θu Inglıx langwıȷ but ız rıten fónetıkulé. Yú ar nώ part uv an
-ekspérument.
+### Welcome
+No doubt this page looks rather strange to you. But parts of it should also
+seem oddly familiar. It might help if you try to speak the words out load as
+you read them. Every word is from the English language but is written
+phonetically. You are now part of an experiment.
 
 ### TL;DR
+The following letters have been added or modified from their traditional
+English pronunciations:
+ * q has been removed
  * c → "ch"
  * x → "sh"
  * θ → "th"
- * ı → "i"
- * ȷ → "j"
- * ω → "o͝o" az ın "put", "look" and "should"
+ * ı → a dotless "i"
+ * ȷ → a dotless "j"
+ * ω → "o͝o" as in "put", "look" and "should"
  * á é í ó ú ώ → "ay", "ee", "eye", "oh", "oo", and "ow"
 
-### Bakgrώnd
-Durén θu 9θ sentyuré BKE (béfór θu komun ıra) á veré smart Grék sat dώn and
-modıfíd θu _Phoenician_ alfubet—wıc wuz mád up uv ónlé konsununts—bí réuzén θu
-unúzd konsununt kerıkturz az vώwulz. Θıs rézulted ın θu ferst fωlé fónetık
-alfubet. Θu _Romans_ θen udapted θu _Greek_ alfubet ıntú θu wun wé yúz túdá.
+### Background
+During the 9th century BCE (before the common era) a very smart Greek sat down
+and modified the Phoenician alphabet—which was made up of only consonants—by
+reusing the unused consonants to represent the Greek vowels. This resulted in
+the first complete, phonetic-based alphabet. The Romans then adapted the
+Greek alphabet into the Latin one we use for English today.
 
-Θıs ekspérument táks θu proses tú θu nekst levul. Í hav modıfíd θu trudıxunul
-_Latin_ alfubet suc θat éc kerıktur reprézents a sıngul sώnd. Θıs xωd mák ıt muc
-ézéur tú lurn tú réd and rít Inglıx fór sumwun hú alredé nóz hώ tú spék ıt.
+This experiment takes the process to the next level. I have modified the
+traditional Latin alphabet such that each letter represents a single sound. This
+should make it much easier to learn to read and write English for someone who
+already knows how to speak it—like school children or ESL students.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
-### Modıfıkáxunz
-Trudıxunul Inglıx kuntánz rédundent konsununtz lík "c", "q" and "x", az wel az
-konsununt sώndz rékwíurén multıpl kerıkturz lík "ch", "sh" and "th". Í usínd θu
-kerıktur "c" tú θu sώnd "ch", and θu kerıktur "x" tú θu sώnd "sh" sımılur tú
-uθur langwıȷz ınklúdén _Czech_, _Mandarin_ and _Portuguese_. Θu kerıktur "q" wuz
-not úsful só ıt wuz dropd. In ıts plás θu Grék kerıktur "theta" (Θθ) ız yúzd tú
-reprézent θu trudıxunul "th" sώnd.
+Since each letter has a unique sound a student learning to read and write the
+phonetic version of English (aka Inglıx) only needs to learn 33 letters each
+with a single unique sound instead of learning the spelling of hundreds of
+thousands of words. What took years to learn using the traditional approach can
+instead be done in a matter of days or weeks. No more memorizing rules like:
+> *i* before *e*,
+>
+> Except after *c*,
+>
+> Or when sounded as "ay",
+>
+> As in _neighbor_ or _weigh_.
 
-Sıns a trudıxunul vώwul tıpıkulé haz bóθ a "xórt" sώnd and a "long" sώnd, Í
-nédud a wá tú dıstıngwıx bétwén θu tú sώndz. An akyút aksent mark (´) ız adıd
-tú éc vώwul tú sıgnıfí a "long" sώnd, oθurwíz θu sώndz ıs "xórt". 
+### Modifications
+Traditional English contains redundant consonants like "c", "q" and "x", as well
+as consonant sounds requiring multiple letters lík "ch", "sh" and "th". I
+assigned the letter "c" to the sound "ch", and the letter "x" to the sound "sh"
+similar to other languages including _Czech_, _Mandarin_ and _Portuguese_. The
+letter "q" was not useful so it was dropped completely. In its place the Greek
+letter "theta" (Θθ) is used to represent the traditional "th" sound.
 
-Θer ar udıxunul vώwul sώndz—hurd ın wurdz lík "soot" and "ouch"—θat wur not
-usóxéáted wıθ θu trudıxunul vώwulz. Só a nú vώwul wuz néded. Θu wurdz kuntánén
-θéz sώndz often ınvolv θu kerıktur "o" but hav dıfurent "xórt" and "long" sώndz
-só Í cóz θu Grék kerıktur "omega" (Ωω) az θu nú vώwul. Sıns ıt tú ız a vώwul, ıt
-kan bé adórnd wıθ θu aksent mark (´) tú sıgnıfí θu "long" sώnd.
+Since a traditional vowel typically has both a "short" sound and a "long" sound,
+I needed a way to distinguish between the two sounds. Historically—in Latin—a
+precursor to the [acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
+(´) was added to each vowel to signify a "long" vowel sound, otherwise the sound
+was assumed to be the "short" vowel sound. I have adopted this approach with all
+the vowels in Inglıx. To avoid confusion between an accented "í" and a regular
+"i" the dot on the regular "ı" has been removed. The same has been done for the
+"ȷ" for consistency. With this approach, there is only a single adornment for
+which to look and it always represents a "long" vowel sound.
 
-### Kébórd Xórtkutz
-| Symbol | MacOS             | Windows           |
-|:------:|-------------------|-------------------|
-| áéíóú  | \<option>e \<v>   | \<control>' \<v>  |
-| "ı"    | \<option>B        | \<alt>0305        |
-| "Θ"    | U on Grék kébórd  | \<alt>0920        |
-| "θ"    | u on Grék kébórd  | \<alt>0952        |
-| "Ω"    | V on Grék kébórd  | \<alt>0937        |
-| "Ώ"    | ;V on Grék kébórd | \<alt>0911        |
-| "ω"    | v on Grék kébórd  | \<alt>0969        |
-| "ώ"    | ;v on Grék kébórd | \<alt>0974        |
+There are additional vowel sounds—heard in words like "put", "look" and
+"should"—that were not associated with the traditional vowels. So a new vowel
+was needed, the words containing these sounds often involve the letters "o" and
+"u" but have very different sounds from those vowels. I chose the Greek letter
+"omega" (Ωω) for the new vowel. Since omega is a vowel in the Greek language,
+it too can be adorned with the acute accent mark (Ώώ) to signify the "long"
+vowel sound which sounds like "ow".
+
+### Custom Keyboards
+Since the traditional English keyboards don't display the dotless "i" and "j"
+letters or the additional Greek letters it makes sense to define a custom
+keyboard for your computer. I have created one for the Mac
+[here](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
+You can create one yourself for Windows 11
+[here](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
+
+For consistency, the keyboard mappings should be as follows:
+
+| Symbol | MacOS             | Windows 11     |
+|:------:|-------------------|----------------|
+| aeıou  | \<vowel>          | \<vowel>       |
+| AEIOU  | \<Vowel>          | \<Vowel>       |
+| áéíóú  | \<option>\<vowel> | \<alt>\<vowel> |
+| ÁÉÍÓÚ  | \<option>\<Vowel> | \<alt>\<Vowel> |
+| "ω"    | \<option>q        | \<alt>q        |
+| "ώ"    | \<option>w        | \<alt>w        |
+| "Ω"    | \<option>Q        | \<alt>Q        |
+| "Ώ"    | \<option>W        | \<alt>W        |
+| "Θ"    | \<option>5        | \<alt>5        |
+| "θ"    | \<option>%        | \<alt>%        |
+
+### Automatic Translation
+If an experiment like this one has any chance of succeeding, we need to be able
+to automatically translate English to Inglıx and vice versa. This is possible
+with a couple caveats. English words like "there", "their" and "they're" all get
+translated to "θer" so that when translating from Inglıx to English there are
+ambiguities that must be resolved. An automated translator would need to insert
+something like "[their, there, they're]" so that a human (or automated semantic
+checker) could choose the right one base on the context.
+
+It turns out that there are possible ambiguities in both directions. For
+example, when translating from English to Inglıx there are words like "read"
+that may be pronounced as "réd" or "red" depending on context. So again, an
+automated translator would need to insert both options as "[réd, red]" in the
+translation.
+
+That said, I am currently developing automatic translators for both directions
+[here](https://github.com/derknorton/inglix).
+
+### Participation
+If you made it this far and still find this experiment interesting please feel
+free to email [me](mailto:derk.norton@gmail.com).
