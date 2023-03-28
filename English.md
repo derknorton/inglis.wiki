@@ -78,9 +78,10 @@ Here is an attempt to standardize the vowel combinations:
  * "ár" as in "air", "arrow", "error" and "care"
  * "ér" as in "ear", "year" and "here"
  * "ír" as in "ire", "choir", and "fire"
- * "or" as in "are", "far" and "cart" (remember a "short o" has an "aw" sound)
+ * "or" as in "are", "far" and "cart" (a "short o" has an "aw" sound)
  * "ór" as in "war", "score" and "oar"
  * "úr" as in "wonder", "search", "pure" and "sir"
+ * "úúr" as in "tour" and "fewer" (two sounds: "oo" followed by "er")
  * "ώr" as in "our", "flour" and "tower"
 
 The case that causes the confusion is the "or" case. It is the only case that
