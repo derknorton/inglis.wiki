@@ -31,7 +31,7 @@ sώnd—úxwulé ıtz nórmul sώnd. Θıs nú alfubet—námd "Inglıx"—xωd 
 muc ézéer tú lern tú réd and rít English fór sumwun hú olredé nóz
 hώ tú spék ıt—lík yung skúl cıldrun ór ESL stúduntz.
 
-![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/ımıȷız/Inglix.jpg)
+![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
 Sins éc leter haz á únék sώnd á stúdunt lernén tú réd and rít θu
 fónetik verxun uv English (Inglıx) ónlé nédz tú lern 33 leterz éc
