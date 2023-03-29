@@ -22,7 +22,7 @@ English prónunséáxunz:
 Derén θu 9θ senceré BCE (béfór θu komun éru) á váré smart Greek sat dώn
 and modıfíd θu Phoenician alfubet—wıc wuz mád up uv ónlé konsunents—bí
 réperpósén θu unúzd konsunents tú reprézent θu Greek vώls. Θıs rézultud
-ın θu ferst kumplét, fónetik-básd alfubet. Θu Romans θen adapted θu
+ın θu ferst kumplét, fónetık-básd alfubet. Θu Romans θen adapted θu
 Greek alfubet ıntú θu Latin wun wé yúz fór English túdá.
 
 Θıs ekspérument táks θu proses tú θu nekst levul. Wé hav modıfíd θu
@@ -33,8 +33,8 @@ hώ tú spék ıt—lík yung skúl cıldrun ór ESL stúduntz.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
-Sins éc leter haz á únék sώnd á stúdunt lernén tú réd and rít θu
-fónetik verxun uv English (Inglıx) ónlé nédz tú lern 33 leterz éc
+Sıns éc leter haz á únék sώnd á stúdunt lernén tú réd and rít θu
+fónetık verxun uv English (Inglıx) ónlé nédz tú lern 33 leterz éc
 wıθ á sıngul únék sώnd ınsted uv lernén θu spelén uv hundredz uv
 θώzundz uv werdz. Wut kerentlé táks yérz tú lern ın skúl yúzén θu
 tradıxunul upróc kan ınsted bé dun ın á mater uv dáz ór wéks.
@@ -48,7 +48,7 @@ Nó mór memerízén rúlz lík:
 >
 > As in _neighbor_ or _weigh_.
 
-### Modifications
+### Modıfıkáxunz
 Traditional Inglıx contains redundant consonants lík "c", "q" and "x", az wel
 az consonant sounds requiring multiple letters lík "ch", "sh" and "th". We
 repurposed θu letter "c" tú represent θu sound "ch", and θu letter "x" tú
