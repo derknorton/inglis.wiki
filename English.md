@@ -50,7 +50,7 @@ No more memorizing rules like:
 
 ### Modifications
 Traditional English contains redundant consonants like "c", "q" and "x", as well
-as consonant sounds requiring multiple letters lík "ch", "sh" and "th". We
+as consonant sounds requiring multiple letters like "ch", "sh" and "th". We
 repurposed the letter "c" to represent the sound "ch", and the letter "x" to
 represent the sound "sh"—similar to other languages including _Czech_, _Mandarin_
 and _Portuguese_. The letter "q" was not useful so it was dropped completely. In
