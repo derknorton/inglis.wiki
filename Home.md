@@ -1,4 +1,4 @@
-### Welcome
+### Welkum
 Nó dώt θıs párugraf lωks raθer stránȷ tú yú. But partz uv ıt xωd olsó
 sém odlé famılyer. It mít help ıf yú trí tú spék θu werdz ώt lώd az
 yú réd θem. Evré werd ız frum θu English lángwıȷ but ız rıtun
@@ -12,8 +12,8 @@ English pronunciations:
  * c → "ch"
  * x → "sh"
  * θ → "th"
- * a e ı o u ω → "ak", "eh", "ih", "aw", "uh", "o͝o" (as ın "put" and "look")
- * á é í ó ú ώ → "ay", "ee", "eye", "oh", "oo", and "ow"
+ * a e ı o u ω → "ah", "eh", "ih", "aw", "uh", "o͝o" (as ın "put" and "look")
+ * á é í ó ú ώ → "ay", "ee", "ey", "oh", "oo", and "ow"
  * i → a dotless "ı"
  * j → a dotless "ȷ"
  * q has been removed
@@ -27,18 +27,19 @@ Greek alphabet into the Latin one we use for English today.
 
 This experiment takes the process to the next level. We have modified the
 traditional Latin alphabet such that each letter represents a single
-sound—usually its normal sound. This should make it much easier to learn to
-read and write English for someone who already knows how to speak it—like
-young school children or ESL students.
+sound—usually its normal sound. This new alphabet—named "Inglıx"—should make it
+much easier to learn to read and write English for someone who already knows
+how to speak it—like young school children or ESL students.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
 Since each letter has a unique sound a student learning to read and write the
 phonetic version of English (aka Inglıx) only needs to learn 33 letters each
 with a single unique sound instead of learning the spelling of hundreds of
-thousands of words. What takes years to learn in school using the traditional
-approach can instead be done in a matter of days or weeks. No more memorizing
-rules like:
+thousands of words. What currently takes years to learn in school using the
+traditional approach can instead be done in a matter of days or weeks.
+
+No more memorizing rules like:
 > *i* before *e*,
 >
 > Except after *c*,
@@ -135,7 +136,7 @@ that may be pronounced as "réd" or "red" depending on context. So again, an
 automated translator would need to insert both options as "[réd, red]" in the
 translation.
 
-That said, We am currently developing automatic translators for both directions
+That said, We are currently developing automatic translators for both directions
 [here](https://github.com/derknorton/inglix).
 
 ### Participation
