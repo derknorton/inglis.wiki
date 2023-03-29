@@ -1,6 +1,6 @@
 ### Welcome
-No doubt this page looks rather strange to you. But parts of it should also
-seem oddly familiar. It might help if you try to speak the words out load as
+No doubt this paragraph looks rather strange to you. But parts of it should also
+seem oddly familiar. It might help if you try to speak the words out loud as
 you read them. Every word is from the English language but is written
 phonetically. You are now part of an experiment.
 

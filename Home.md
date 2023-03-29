@@ -1,8 +1,8 @@
 ### Welcome
-No doubt this page looks rather strange to you. But parts of it should also
-seem oddly familiar. It might help if you try to speak the words out load as
-you read them. Every word is from the English language but is written
-phonetically. You are now part of an experiment.
+Nó dώt θıs párugraf lωks raθur stránȷ tú yú. But portz uv ıt xωd olsó
+sém odlé famılúr. It mít help ıf yú trí tú spék θu wurdz ώt lώd az
+yú réd θem. Evré wurd ız frum θu Englısh lángwıȷ but ız rıtun
+fónetıklé. Yú or nώ port uv an ekspérument.
 
 ### TL;DR
 The following letters have been added or modified from their traditional
