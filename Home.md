@@ -1,10 +1,10 @@
 ### Welcome
-Nó dώt θıs párugraf lωks raθur stránȷ tú yú. But portz uv ıt xωd olsó
-sém odlé famılúr. It mít help ıf yú trí tú spék θu wurdz ώt lώd az
-yú réd θem. Evré wurd ız frum θu Englısh lángwıȷ but ız rıtun
-fónetıklé. Yú or nώ port uv an ekspérument.
+Nó dώt θıs párugraf lωks raθer stránȷ tú yú. But partz uv ıt xωd olsó
+sém odlé famılyer. It mít help ıf yú trí tú spék θu werdz ώt lώd az
+yú réd θem. Evré werd ız frum θu English lángwıȷ but ız rıtun
+fónetıklé. Yú ar nώ part uv an ekspérument.
 
-Click [here](English) to translate.
+Translate to [English](English).
 
 ### TL;DR
 The following letters have been added or modified from their traditional
@@ -14,8 +14,8 @@ English pronunciations:
  * θ → "th"
  * a e ı o u ω → "ak", "eh", "ih", "aw", "uh", "o͝o" (as ın "put" and "look")
  * á é í ó ú ώ → "ay", "ee", "eye", "oh", "oo", and "ow"
- * ı → a dotless "i"
- * ȷ → a dotless "j"
+ * i → a dotless "ı"
+ * j → a dotless "ȷ"
  * q has been removed
 
 ### Background
@@ -77,28 +77,25 @@ vowel sound which sounds like "ow".
 ### Challenges
 There is probably no perfect mapping between the sounds we produce and any
 alphabet we use to attempt to capture them. Inglıx is no different.  The
-combination of a vowel followed by the letter "r" can be tricky.
+combination of a vowel followed by the letter "r" can be a bıt tricky.
 
 We have attempted to standardize the relevant vowel combinations as follows:
+ * "ar" as in "are", "far" and "car"
  * "ár" as in "air", "their" and "care"
+ * "er" as in "enter", "sir" and "purr"
  * "ér" as in "ear", "year" and "here"
  * "ír" as in "ire", "choir", and "fire"
- * "or" as in "are", "far" and "car"
  * "ór" as in "oar", "for" and "core"
- * "ur" as in "enter", "sir" and "purr"
- * "úr" as in "tour" "sure" and "pure"
  * "ώr" as in "our", "flour" and "tower"
 
-The case that causes the most confusion is the "or" case. It seems like it
-should instead be "ar" since each of the examples has an "ar" in it. But the
-"short a" sounds like "ak" as in "hat", and the "short o" sounds like "aw" as
-in "hot", so words like "car" ("caw" + "r") have a "short o" rather than a
-"short a". Remember that it is only people who already know how to read and
-write English that see a problem with this. It makes perfect sense to people
-who are learning it for the first time.
+An argument could be made that the "ar" sound should really be represented by
+"or" since the "short o" sounds like "aw" as in "hot", so words like "car"
+could be thought of as ("caw" + "r"). But people who read and write English are
+so used to the typical "ar" and "or" sounds that we chose to leave them as is.
 
-Another vowel sound that causes some confusion is the "oy" sound in words like
-"boy" and "join". In Inglıx it is really two vowel sounds put together: "óé".
+The same could be said about the choice between using "er" and "ur" for words
+like "enter", "sir" and "purr". But again, "er" is the most common form for
+that sound so we chose to use that representation.
 
 ### Custom Keyboards
 Since the traditional English keyboards don't display the dotless "ı" and "ȷ"
@@ -127,7 +124,7 @@ For consistency, the keyboard mappings should be as follows:
 If an experiment like this one has any chance of succeeding, we need to be able
 to automatically translate English to Inglıx and vice versa. This is possible
 with a couple caveats. English words like "there", "their" and "they're" all get
-translated to "θer" so that when translating from Inglıx to English there are
+translated to "θár" so that when translating from Inglıx to English there are
 ambiguities that must be resolved. An automated translator would need to insert
 something like "[their, there, they're]" so that a human (or automated semantic
 checker) could choose the right one base on the context.
