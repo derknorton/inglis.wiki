@@ -2,7 +2,9 @@
 Nó dώt θıs párugraf lωks raθur stránȷ tú yú. But portz uv ıt xωd olsó
 sém odlé famılúr. It mít help ıf yú trí tú spék θu wurdz ώt lώd az
 yú réd θem. Evré wurd ız frum θu Englısh lángwıȷ but ız rıtun
-fónetıklé. Yú or nώ port uv an ekspérument. Click [here](English) to translate.
+fónetıklé. Yú or nώ port uv an ekspérument.
+
+Click [here](English) to translate.
 
 ### TL;DR
 The following letters have been added or modified from their traditional
