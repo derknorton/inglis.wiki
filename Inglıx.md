@@ -75,12 +75,12 @@ wuz néded, θu werdz kuntánén θéz sώndz often ınvolv θu leterz "o" and
 ıt tú kan bé udórnd wıθ θu ukút acksent mark (Ώώ) tú sıgnıfí θu "long"
 vώl sώnd wıc sώndz lík "ow".
 
-### Challenges
-Θár ız probably nó perfect mapping bétwén θu sώndz wé produce and ené
-alphabet wé yúz tú attempt tú capture θem. Inglıx ız nó dıferent.  Θu
-combination uv á vώl followed bí θu letter "r" kan bé á bıt tricky.
+### Calenjez
+Θár ız probublé nó perfekt mapén bétwén θu sώndz wé pródús and ené
+alfubet wé yúz tú utempt tú kapcer θem. Inglıx ız nó eksepxun.  Θu
+kombınáxun uv á vώl folód bí θu leter "r" kan bé á bıt trıké.
 
-We hav attempted tú standardize θu relevant vώl combinations az follows:
+Wé hav utempted tú standerdíz θu reluvunt vώl kombınáxunz az folóz:
  * "ar" az ın "are", "far" and "car"
  * "ár" az ın "air", "their" and "care"
  * "er" az ın "enter", "sir" and "purr"
@@ -89,26 +89,26 @@ We hav attempted tú standardize θu relevant vώl combinations az follows:
  * "ór" az ın "oar", "for" and "core"
  * "ώr" az ın "our", "flour" and "tower"
 
-An argument cωd bé mád θat θu "ar" sώnd xωd rélé bé reprézented bí
-"ór" sıns θu "short o" sώndz lík "aw" az ın "hot", só werdz lík "kar"
-cωd bé thought uv az ("caw" + "r"). But pépul hú [réd, red] and rít Inglıx ar
-só yúsd tú θu typical "ar" and "ór" sώndz θat wé chose tú leave θem az ız.
+An argúment cωd bé mád θat θu "ar" sώnd xωd rélé bé reprézented bí
+"or" sıns θu "short o" sώndz lík "aw" az ın "hot", só werdz lík "car"
+cωd bé θώt uv az ("caw" + "r"). But pépul hú réd and rít English ar
+só yúsd tú θu tıpıkul "ar" and "or" sώndz θat wé cóz tú leave θem az ız.
 
-Θu sám cωd bé sed ubώt θu choice bétwén yúzén "er" and "ur" fór werdz
-lík "enter", "sir" and "purr". But agen, "er" ız θu móst common fórm fór
-θat sώnd só wé chose tú yúz θat reprézentáxun.
+Θu sám cωd bé sed ubώt θu cóés bétwén yúzén "er" and "ur" fór werdz
+lík "enter", "sir" and "purr". But agen, "er" ız θu móst komun fórm fór
+θat sώnd só wé cóz tú yúz θat reprézentáxun.
 
-### Custom Keyboards
-Since θu trudıxunul Inglıx keyboards don't display θu dotless "ı" and "ȷ"
-letters ór θu udıxunal Greek letters ıt makes sense tú define á custom
-keyboard fór yór kumpyúter. We hav created wun fór θu MacOS
-[hér](https://github.com/derknorton/inglix/tree/mán/keyboards/Ingl%C4%B1x.bundle).
-You kan kréát wun yourself fór Windows 11
-[hér](https://www.microsoft.com/en-us/dώnlód/détálz.aspx?id=102134).
+### Kustum Kébórdz
+Sins θu trudıxunul English kébórdz dónt dısplá θu dotlus "ı" and "ȷ"
+leterz ór θu udıxunal Greek leterz ıt máks sens tú défín á kustum
+kébórd fór yór kumpyúter. Wé hav kréáted wun fór θu MacOS
+[hér](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
+Yú kan kréát wun yórself fór Windows 11
+[hér](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 
-For consistency, θu keyboard mappings xωd bé az follows:
+Fór kunsıstensé, θu kébórd mapénz xωd bé az folóz:
 
-| Symbol | MacOS             | Windows 11     |
+| Sımbul | MacOS             | Windows 11     |
 |:------:|-------------------|----------------|
 | aeıou  | \<vώl>            | \<vώl>         |
 | AEIOU  | \<Vώl>            | \<Vώl>         |

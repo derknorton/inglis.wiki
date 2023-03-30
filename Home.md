@@ -77,7 +77,7 @@ vowel sound which sounds like "ow".
 
 ### Challenges
 There is probably no perfect mapping between the sounds we produce and any
-alphabet we use to attempt to capture them. Inglıx is no different.  The
+alphabet we use to attempt to capture them. Inglıx is no exception.  The
 combination of a vowel followed by the letter "r" can be a bıt tricky.
 
 We have attempted to standardize the relevant vowel combinations as follows:
