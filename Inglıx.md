@@ -49,34 +49,34 @@ Nó mór memerízén rúlz lík:
 > As in _neighbor_ or _weigh_.
 
 ### Modıfıkáxunz
-Traditional Inglıx contains redundant consonants lík "c", "q" and "x", az wel
-az consonant sounds requiring multiple letters lík "ch", "sh" and "th". We
-repurposed θu letter "c" tú represent θu sound "ch", and θu letter "x" tú
-represent θu sound "sh"—sımuler tú uθer languages ınklúdén _Czech_, _Mandarin_
-and _Portuguese_. Θu letter "q" wuz not useful só ıt wuz dropped completely. In
-ıtz plás θu Greek letter "theta" (Θθ) ız yúsd tú represent θu traditional "th"
-sound az ın modern Greek.
+Tradıxunul English kuntánz rédundunt konsunents lík "c", "q" and "x", az wel
+az konsunent sώndz rékwírén multıpul leterz lík "ch", "sh" and "th". Wé
+réperpusd θu leter "c" tú reprézent θu sώnd "ch", and θu leter "x" tú
+reprézent θu sώnd "sh"—sımuler tú uθer lángwıȷız ınklúdén _Czech_, _Mandarin_
+and _Portuguese_. Θu leter "q" wuz not yúsful só ıt wuz dropd kumplétlé. In
+ıtz plás θu Greek leter "theta" (Θθ) ız yúsd tú reprézent θu tradıxunul "th"
+sώnd az ın modern Greek.
 
-Since á traditional vowel typically haz bóθ á "short" sound and á "long" sound,
-We needed á wá tú distinguish bétwén θu tú sounds. Historically—ın Latin—á
+Since á traditional vowel typically haz bóθ á "short" sώnd and á "long" sώnd,
+We needed á wá tú distinguish bétwén θu tú sώndz. Historically—ın Latin—á
 precursor tú θu [acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
-(´) wuz adıd tú éc vowel tú signify á "long" vowel sound, otherwise θu sound
-wuz assumed tú bé θu "short" vowel sound. We hav adopted θıs approach wıθ ol
+(´) wuz adıd tú éc vowel tú signify á "long" vowel sώnd, otherwise θu sώnd
+wuz assumed tú bé θu "short" vowel sώnd. We hav adopted θıs approach wıθ ol
 θu vowels ın Inglıx. To avoid confusion bétwén an accented "í" and á regular
 "i" θu dot on θu regular "ı" haz ben removed. Θu sám haz ben done fór θu
 "ȷ" fór consistency. With θıs approach, θár ız ónlé á sıngul adornment fór
-wıc tú lωk and ıt olwáz represents á "long" vowel sound.
+wıc tú lωk and ıt olwáz reprézentz á "long" vowel sώnd.
 
-Θár ar udıxunal vowel sounds—heard ın words lík "pωt", "lωk" and
+Θár ar udıxunal vowel sώndz—heard ın words lík "pωt", "lωk" and
 "xωd"—θat wer not associated wıθ θu traditional vowels. So á nú vowel
-wuz needed, θu words containing θéz sounds often involve θu letters "o" and
-"u" bωt hav váré dıferent sounds frum θóz vowels. We chose θu Greek letter
-"omega" (Ωω) fór θu nú vowel. Since omega ız á vowel ın θu Greek langwıȷ,
+wuz needed, θu words containing θéz sώndz often involve θu letters "o" and
+"u" bωt hav váré dıferent sώndz frum θóz vowels. We chose θu Greek letter
+"omega" (Ωω) fór θu nú vowel. Since omega ız á vowel ın θu Greek lángwıȷ,
 ıt tú kan bé adorned wıθ θu acute accent mark (Ώώ) tú signify θu "long"
-vowel sound wıc sounds lík "ow".
+vowel sώnd wıc sώndz lík "ow".
 
 ### Challenges
-Θár ız probably nó perfect mapping bétwén θu sounds wé produce and ené
+Θár ız probably nó perfect mapping bétwén θu sώndz wé produce and ené
 alphabet wé yúz tú attempt tú capture θem. Inglıx ız nó dıferent.  Θu
 combination uv á vowel followed bí θu letter "r" kan bé á bıt tricky.
 
@@ -89,14 +89,14 @@ We hav attempted tú standardize θu relevant vowel combinations az follows:
  * "ór" az ın "oar", "for" and "core"
  * "ώr" az ın "our", "flour" and "tower"
 
-An argument cωd bé mád θat θu "ar" sound xωd rélé bé represented bí
-"ór" sıns θu "short o" sounds lík "aw" az ın "hot", só words lík "kar"
+An argument cωd bé mád θat θu "ar" sώnd xωd rélé bé reprézented bí
+"ór" sıns θu "short o" sώndz lík "aw" az ın "hot", só words lík "kar"
 cωd bé thought uv az ("caw" + "r"). But pépul hú [réd, red] and rít Inglıx ar
-só yúsd tú θu typical "ar" and "ór" sounds θat wé chose tú leave θem az ız.
+só yúsd tú θu typical "ar" and "ór" sώndz θat wé chose tú leave θem az ız.
 
 Θu sám cωd bé sed ubώt θu choice bétwén yúzén "er" and "ur" fór words
 lík "enter", "sir" and "purr". But agen, "er" ız θu móst common fórm fór
-θat sound só wé chose tú yúz θat representation.
+θat sώnd só wé chose tú yúz θat reprézentáxun.
 
 ### Custom Keyboards
 Since θu traditional Inglıx keyboards don't display θu dotless "ı" and "ȷ"
