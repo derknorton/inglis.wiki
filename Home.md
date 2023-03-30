@@ -2,7 +2,7 @@
 Nó dώt θıs párugraf lωks raθer stránȷ tú yú. But partz uv ıt xωd olsó
 sém odlé famılyer. It mít help ıf yú trí tú spék θu werdz ώt lώd az
 yú réd θem. Evré werd ız frum θu English lángwıȷ but ız rıtun
-fónetıklé. Yú ar nώ part uv an ekspérument.
+funetıklé. Yú ar nώ part uv an ekspérument.
 
 Translate to [English](English).
 
@@ -128,11 +128,11 @@ with a couple caveats. English words like "there", "their" and "they're" all get
 translated to "θár" so that when translating from Inglıx to English there are
 ambiguities that must be resolved. An automated translator would need to insert
 something like "[their, there, they're]" so that a human (or automated semantic
-checker) could choose the right one base on the context.
+checker) could choose the right one based on the context.
 
 It turns out that there are possible ambiguities in both directions. For
 example, when translating from English to Inglıx there are words like "read"
-that may be pronounced as "réd" or "red" depending on context. So again, an
+that may be pronounced as "réd" or "red" depending on the context. So again, an
 automated translator would need to insert both options as "[réd, red]" in the
 translation.
 

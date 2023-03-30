@@ -128,11 +128,11 @@ with a couple caveats. English words like "there", "their" and "they're" all get
 translated to "θár" so that when translating from Inglıx to English there are
 ambiguities that must be resolved. An automated translator would need to insert
 something like "[their, there, they're]" so that a human (or automated semantic
-checker) could choose the right one base on the context.
+checker) could choose the right one based on the context.
 
 It turns out that there are possible ambiguities in both directions. For
 example, when translating from English to Inglıx there are words like "read"
-that may be pronounced as "réd" or "red" depending on context. So again, an
+that may be pronounced as "réd" or "red" depending on the context. So again, an
 automated translator would need to insert both options as "[réd, red]" in the
 translation.
 

@@ -2,13 +2,13 @@
 Nó dώt θıs párugraf lωks raθer stránȷ tú yú. But partz uv ıt xωd olsó
 sém odlé famılyer. It mít help ıf yú trí tú spék θu werdz ώt lώd az
 yú réd θem. Evré werd ız frum θu English lángwıȷ but ız rıtun
-fónetıklé. Yú ar nώ part uv an ekspérument.
+funetıklé. Yú ar nώ part uv an ekspérument.
 
 Translát tú [English](English).
 
 ### TL;DR
 Θu folówén leterz hav ben adud or modıfíd frum θár trudıxunul
-English prónunséáxunz:
+English prununséáxunz:
  * c → "ch"
  * x → "sh"
  * θ → "th"
@@ -22,7 +22,7 @@ English prónunséáxunz:
 Derén θu 9θ senceré BCE (béfór θu komun éru) á váré smart Greek sat dώn
 and modıfíd θu Phoenician alfubet—wıc wuz mád up uv ónlé konsunents—bí
 réperpósén θu unúzd konsunents tú reprézent θu Greek vώls. Θıs rézultud
-ın θu ferst kumplét, fónetık-básd alfubet. Θu Romans θen adapted θu
+ın θu ferst kumplét, funetık-básd alfubet. Θu Romans θen adapted θu
 Greek alfubet ıntú θu Latin wun wé yúz fór English túdá.
 
 Θıs ekspérument táks θu proses tú θu nekst levul. Wé hav modıfíd θu
@@ -34,7 +34,7 @@ hώ tú spék ıt—lík yung skúl cıldrun ór ESL stúduntz.
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
 Sıns éc leter haz á únék sώnd á stúdunt lernén tú réd and rít θu
-fónetık verxun uv English (Inglıx) ónlé nédz tú lern 33 leterz éc
+funetık verxun uv English (Inglıx) ónlé nédz tú lern 33 leterz éc
 wıθ á sıngul únék sώnd ınsted uv lernén θu spelén uv hundredz uv
 θώzundz uv werdz. Wut kerentlé táks yérz tú lern ın skúl yúzén θu
 trudıxunul upróc kan ınsted bé dun ın á mater uv dáz ór wéks.
@@ -75,7 +75,7 @@ wuz néded, θu werdz kuntánén θéz sώndz often ınvolv θu leterz "o" and
 ıt tú kan bé udórnd wıθ θu ukút acksent mark (Ώώ) tú sıgnıfí θu "long"
 vώl sώnd wıc sώndz lík "ow".
 
-### Calenjez
+### Calenȷez
 Θár ız probublé nó perfekt mapén bétwén θu sώndz wé pródús and ené
 alfubet wé yúz tú utempt tú kapcer θem. Inglıx ız nó eksepxun.  Θu
 kombınáxun uv á vώl folód bí θu leter "r" kan bé á bıt trıké.
@@ -99,7 +99,7 @@ lík "enter", "sir" and "purr". But agen, "er" ız θu móst komun fórm fór
 θat sώnd só wé cóz tú yúz θat reprézentáxun.
 
 ### Kustum Kébórdz
-Sins θu trudıxunul English kébórdz dónt dısplá θu dotlus "ı" and "ȷ"
+Sıns θu trudıxunul English kébórdz dónt dısplá θu dotlus "ı" and "ȷ"
 leterz ór θu udıxunal Greek leterz ıt máks sens tú défín á kustum
 kébórd fór yór kumpyúter. Wé hav kréáted wun fór θu MacOS
 [hér](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
@@ -121,24 +121,24 @@ Fór kunsıstensé, θu kébórd mapénz xωd bé az folóz:
 | "Θ"    | \<option>5        | \<alt>5        |
 | "θ"    | \<option>%        | \<alt>%        |
 
-### Automatic Translation
-If an experiment lík θıs wun haz ené chance uv succeeding, wé néd tú bé able
-tú automatically translate Inglıx tú Inglıx and vice versa. Θıs ız posıbul
-wıθ á couple caveats. Inglıx werdz lík "θár", "θár" and "θá're" ol get
-translated tú "θár" só θat wen translating frum Inglıx tú Inglıx θár ar
-ambiguities θat must bé resolved. An automated translator wωd néd tú insert
-sumθıng lík "[θár, θár, θá're]" só θat á húmun (ór automated semantic
-checker) cωd choose θu rít wun base on θu context.
+### Otómatık Transláxun
+If an ekspérument lík θıs wun haz ené cans uv suksédén, wé néd tú bé ábul
+tú otómatıklé tranzlát English tú Inglıx and vís versa. Θıs ız posıbul
+wıθ á kupul kavéats. English werdz lík "there", "their" and "they're" ol get
+tranzláted tú "θár" só θat wen tranzlátén frum Inglıx tú English θár ar
+ambıgyúıtéz θat must bé rézolvd. An otómáted tranzláter wωd néd tú insert
+sumθıng lík "[there, their, they're]" só θat á húmun (ór otómated sumantik
+ceker) cωd cúz θu rít wun básd on θu kontekst.
 
-It turns ώt θat θár ar posıbul ambiguities ın bóθ directions. For
-egzampul, wen translating frum Inglıx tú Inglıx θár ar werdz lík "[réd, red]"
-θat má bé pronounced az "réd" ór "red" depending on context. So agen, an
-automated translator wωd néd tú insert bóθ opxunz az "[réd, red]" ın θu
-translation.
+It ternz ώt θat θár ar posıbul ambıgyúıtéz ın bóθ derekxunz. Fór
+egzampul, wen tranzlatén frum English tú Inglıx θár ar werdz lík "read"
+θat má bé prunώnsd az "réd" ór "red" dépendén on θu kontekst. Só agen, an
+otómáted tranzláter wωd néd tú ınsert bóθ opxunz az "[réd, red]" ın θu
+tranzláxun.
 
-Θat sed, We ar currently developing automatic translators fór bóθ directions
+Θat sed, Wé ar kerentlé dévelupén otómatık tranzláterz fór bóθ durekxunz
 [hér](https://github.com/derknorton/inglix).
 
-### Participation
-If yú mád ıt θıs far and stıl fínd θıs experiment interesting pléz feel
+### Partısıpáxun
+If yú mád ıt θıs far and stıl fínd θıs ekspérument ıntrestén pléz fél
 fré tú émál [us](mailto:derk.norton@gmail.com).
