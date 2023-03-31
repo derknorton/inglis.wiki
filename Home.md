@@ -1,10 +1,10 @@
 ### Welkum
-Nó dώt θıs párugraf lωks raθer stránȷ tú yú. But partz uv ıt xωd olsó
-sém odlé famılyer. It mít help ıf yú trí tú spék θu werdz ώt lώd az
+Nó dώt θıs párugraf lωks raθer stránȷ tú yú. But parts uv ıt xωd olsó
+sém odlé fumılyer. It mít help ıf yú trí tú spék θu werdz ώt lώd az
 yú réd θem. Evré werd ız frum θu English lángwıȷ but ız rıtun
 funetıklé. Yú ar nώ part uv an ekspérument.
 
-Translate to [English](English).
+Tranzlát tú [English](English).
 
 ### TL;DR
 The following letters have been added or modified from their traditional
