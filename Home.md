@@ -34,7 +34,7 @@ how to speak it—like young school children or ESL students.
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
 Since each letter has a unique sound a student learning to read and write the
-phonetic version of English (aka Inglıx) only needs to learn 33 letters each
+phonetic version of English (Inglıx) only needs to learn 33 letters each
 with a single unique sound instead of learning the spelling of hundreds of
 thousands of words. What currently takes years to learn in school using the
 traditional approach can instead be done in a matter of days or weeks.
@@ -52,8 +52,8 @@ No more memorizing rules like:
 Traditional English contains redundant consonants like "c", "q" and "x", as well
 as consonant sounds requiring multiple letters like "ch", "sh" and "th". We
 repurposed the letter "c" to represent the sound "ch", and the letter "x" to
-represent the sound "sh"—similar to other languages including _Czech_, _Mandarin_
-and _Portuguese_. The letter "q" was not useful so it was dropped completely. In
+represent the sound "sh"—similar to other languages including Czech, Mandarin
+and Portuguese. The letter "q" was not useful so it was dropped completely. In
 its place the Greek letter "theta" (Θθ) is used to represent the traditional "th"
 sound as in modern Greek.
 
@@ -108,18 +108,18 @@ You can create one yourself for Windows 11
 
 For consistency, the keyboard mappings should be as follows:
 
-| Symbol | MacOS             | Windows 11     |
-|:------:|-------------------|----------------|
-| aeıou  | \<vowel>          | \<vowel>       |
-| AEIOU  | \<Vowel>          | \<Vowel>       |
-| áéíóú  | \<option>\<vowel> | \<alt>\<vowel> |
-| ÁÉÍÓÚ  | \<option>\<Vowel> | \<alt>\<Vowel> |
-| "ω"    | \<option>q        | \<alt>q        |
-| "ώ"    | \<option>w        | \<alt>w        |
-| "Ω"    | \<option>Q        | \<alt>Q        |
-| "Ώ"    | \<option>W        | \<alt>W        |
-| "Θ"    | \<option>5        | \<alt>5        |
-| "θ"    | \<option>%        | \<alt>%        |
+| Symbol | MacOS          | Windows 11     |
+|:------:|----------------|----------------|
+| aeıou  | \<vowel>       | \<vowel>       |
+| áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> |
+| AEIOU  | \<Vowel>       | \<Vowel>       |
+| ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
+| "ω"    | \<opt>q        | \<alt>q        |
+| "ώ"    | \<opt>w        | \<alt>w        |
+| "Ω"    | \<opt>Q        | \<alt>Q        |
+| "Ώ"    | \<opt>W        | \<alt>W        |
+| "Θ"    | \<opt>5        | \<alt>5        |
+| "θ"    | \<opt>%        | \<alt>%        |
 
 ### Automatic Translation
 If an experiment like this one has any chance of succeeding, we need to be able
