@@ -35,9 +35,9 @@ how to speak it—like young school children or ESL students.
 
 Since each letter has a unique sound a student learning to read and write the
 phonetic version of English (Inglıx) only needs to learn 33 letters each
-with a single unique sound instead of learning the spelling of hundreds of
+with a single unique sound instead of learning the spelling of tens of
 thousands of words. What currently takes years to learn in school using the
-traditional approach can instead be done in a matter of days or weeks.
+traditional approach can instead be done in a matter of weeks or months.
 
 No more memorizing rules like:
 > *i* before *e*,

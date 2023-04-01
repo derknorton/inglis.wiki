@@ -35,9 +35,9 @@ hώ tú spék ıt—lík yung skúl cıldren ór ESL stúdents.
 
 Sıns éc leter haz á yúnék sώnd á stúdent lernén tú réd and rít θu
 funetık verxun uv English (Inglıx) ónlé nédz tú lern 33 leterz éc
-wıθ á sıngul yúnék sώnd ınsted uv lernén θu spelén uv hundredz uv
+wıθ á sıngul yúnék sώnd ınsted uv lernén θu spelén uv tenz uv
 θώzendz uv werdz. Wut kerentlé táks yérz tú lern ın skúl yúzén θu
-trudıxunul upróc kan ınsted bé dun ın á mader uv dáz ór wéks.
+trudıxunul upróc kan ınsted bé dun ın á mader uv wéks ór munθs.
 
 Nó mór memerízén rúlz lík:
 > *i* before *e*,
