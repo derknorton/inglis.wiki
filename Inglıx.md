@@ -29,11 +29,11 @@ Greek alfubet ıntú θu Latin wun wé yúz fór English túdá.
 trudıxunul Latin alfubet suc θat éc leter reprézents á sıngul
 sώnd—úxwulé ıts nórmul sώnd. Θıs nú alfubet—námd "Inglıx"—xωd mák ıt
 muc ézéer tú lern tú réd and rít English fór sumwun hú olredé nóz
-hώ tú spék ıt—lík yung skúl cıldrun ór ESL stúdunts.
+hώ tú spék ıt—lík yung skúl cıldren ór ESL stúdents.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
-Sıns éc leter haz á yúnék sώnd á stúdunt lernén tú réd and rít θu
+Sıns éc leter haz á yúnék sώnd á stúdent lernén tú réd and rít θu
 funetık verxun uv English (Inglıx) ónlé nédz tú lern 33 leterz éc
 wıθ á sıngul yúnék sώnd ınsted uv lernén θu spelén uv hundredz uv
 θώzendz uv werdz. Wut kerentlé táks yérz tú lern ın skúl yúzén θu
@@ -49,7 +49,7 @@ Nó mór memerízén rúlz lík:
 > As in _neighbor_ or _weigh_.
 
 ### Modıfıkáxunz
-Trudıxunul English kuntánz rédundunt konsunents lík "c", "q" and "x", az wel
+Trudıxunul English kuntánz rédundent konsunents lík "c", "q" and "x", az wel
 az konsunent sώndz rékwírén multıpul leterz lík "ch", "sh" and "th". Wé
 réperpusd θu leter "c" tú reprézent θu sώnd "ch", and θu leter "x" tú
 reprézent θu sώnd "sh"—sımuler tú uθer lángwıȷız ınklúdén Czech, Mandarin
@@ -80,7 +80,7 @@ vώl sώnd wıc sώndz lík "ow".
 alfubet wé yúz tú utempt tú kapcer θem. Inglıx ız nó eksepxun.  Θu
 kombınáxun uv á vώl folód bí θu leter "r" kan bé á bıt trıké.
 
-Wé hav utempted tú standerdíz θu reluvunt vώl kombınáxunz az folóz:
+Wé hav utempted tú standerdíz θu reluvent vώl kombınáxunz az folóz:
  * "ar" az ın "are", "far" and "car"
  * "ár" az ın "air", "their" and "care"
  * "er" az ın "enter", "sir" and "purr"
@@ -121,22 +121,22 @@ Fór kunsıstensé, θu kébórd mapénz xωd bé az folóz:
 | "Θ"    | \<opt>5      | \<alt>5      |
 | "θ"    | \<opt>%      | \<alt>%      |
 
-### Otómatık Tranzláxun
+### Otumatık Tranzláxun
 If an ekspérument lík θıs wun haz ené cans uv suksédén, wé néd tú bé ábul
-tú atumatıklé tranzlát English tú Inglıx and vís versa. Θıs ız posıbul
+tú otumatıklé tranzlát English tú Inglıx and vís versa. Θıs ız posıbul
 wıθ á kupul kovéots. English werdz lík "there", "their" and "they're" ol get
 tranzláted tú "θár" só θat wen tranzlátén frum Inglıx tú English θár ar
-ambıgyúıtéz θat must bé rézolvd. An atumáted tranzláter wωd néd tú ınsert
-sumθıng lík "[there, their, they're]" só θat á húmun (ór atumáted sumantık
+ambıgyúıtéz θat must bé rézolvd. An otumáted tranzláter wωd néd tú ınsert
+sumθıng lík "[there, their, they're]" só θat á húmun (ór otumáted sumantık
 ceker) cωd cúz θu rít wun básd on θu kontekst.
 
 It ternz ώt θat θár ar posıbul ambıgyúıtéz ın bóθ derekxunz. Fór
 egzampul, wen tranzlátén frum English tú Inglıx θár ar werdz lík "read"
 θat má bé prunώnsd az "réd" ór "red" dépendén on θu kontekst. Só agen, an
-atumáted tranzláter wωd néd tú ınsert bóθ opxunz az "[réd, red]" ın θu
+otumáted tranzláter wωd néd tú ınsert bóθ opxunz az "[réd, red]" ın θu
 tranzláxun.
 
-Θat sed, Wé ar kerentlé dévelupén atumatık tranzláterz fór bóθ derekxunz
+Θat sed, Wé ar kerentlé dévelupén otumatık tranzláterz fór bóθ derekxunz
 [hér](https://github.com/derknorton/inglix).
 
 ### Partısıpáxun
