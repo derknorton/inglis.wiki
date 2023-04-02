@@ -108,13 +108,13 @@ Yú kan kréát wun yórself fór MS Windows
 
 Fór kunsıstensé, θu kébórd mapénz xωd bé az folóz:
 
-| Lóer   | macOS        | MS Windows   |   | Uper   | macOS        | MS Windows   |
-|:------:|--------------|--------------|---|:------:|--------------|--------------|
-| aeıou  | \<vώl>       | \<vώl>       |   | AEIOU  | \<Vώl>       | \<Vώl>       |
-| áéíóú  | \<opt>\<vώl> | \<alt>\<vώl> |   | ÁÉÍÓÚ  | \<opt>\<Vώl> | \<alt>\<Vώl> |
-| ω      | \<opt>q      | \<alt>q      |   | Ω      | \<opt>Q      | \<alt>Q      |
-| ώ      | \<opt>w      | \<alt>w      |   | Ώ      | \<opt>W      | \<alt>W      |
-| θ      | \<opt>5      | \<alt>5      |   | Θ      | \<opt>%      | \<alt>%      |
+| Lóer   | macOS        | MS Windows   | ⋮ | Uper   | macOS        | MS Windows   |
+|:------:|--------------|--------------|:-:|:------:|--------------|--------------|
+| aeıou  | \<vώl>       | \<vώl>       | ⋮ | AEIOU  | \<Vώl>       | \<Vώl>       |
+| áéíóú  | \<opt>\<vώl> | \<alt>\<vώl> | ⋮ | ÁÉÍÓÚ  | \<opt>\<Vώl> | \<alt>\<Vώl> |
+| ω      | \<opt>q      | \<alt>q      | ⋮ | Ω      | \<opt>Q      | \<alt>Q      |
+| ώ      | \<opt>w      | \<alt>w      | ⋮ | Ώ      | \<opt>W      | \<alt>W      |
+| θ      | \<opt>5      | \<alt>5      | ⋮ | Θ      | \<opt>%      | \<alt>%      |
 
 ### Otumatık Tranzláxun
 If an ekspérument lík θıs wun haz ené cans uv suksédén, wé néd tú bé ábul
