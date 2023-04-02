@@ -112,9 +112,11 @@ Fór kunsıstensé, θu kébórd mapénz xωd bé az folóz:
 |:------:|--------------|--------------|:-:|:------:|--------------|--------------|
 | aeıou  | \<vώl>       | \<vώl>       | ⋮ | AEIOU  | \<Vώl>       | \<Vώl>       |
 | áéíóú  | \<opt>\<vώl> | \<alt>\<vώl> | ⋮ | ÁÉÍÓÚ  | \<opt>\<Vώl> | \<alt>\<Vώl> |
-| ω      | \<opt>q      | \<alt>q      | ⋮ | Ω      | \<opt>Q      | \<alt>Q      |
-| ώ      | \<opt>w      | \<alt>w      | ⋮ | Ώ      | \<opt>W      | \<alt>W      |
-| θ      | \<opt>5      | \<alt>5      | ⋮ | Θ      | \<opt>%      | \<alt>%      |
+| ω      | q              | q              | ⋮ | Ω      | Q              | Q              |
+| ώ      | \<opt>q        | \<alt>q        | ⋮ | Ώ      | \<opt>Q        | \<alt>Q        |
+| θ      | \<opt>t        | \<alt>t        | ⋮ | Θ      | \<opt>T        | \<alt>T        |
+| q      | \<opt>`        | \<alt>`        | ⋮ | Q      | \<opt>~        | \<alt>~        |
+| j      | \<opt>j        | \<alt>j        | ⋮ | i      | \<opt>J        | \<alt>J        |
 
 ### Otumatık Tranzláxun
 If an ekspérument lík θıs wun haz ené cans uv suksédén, wé néd tú bé ábul

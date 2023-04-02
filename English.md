@@ -112,9 +112,11 @@ For consistency, the keyboard mappings should be as follows:
 |:------:|----------------|----------------|:-:|:------:|----------------|----------------|
 | aeıou  | \<vowel>       | \<vowel>       | ⋮ | AEIOU  | \<Vowel>       | \<Vowel>       |
 | áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> | ⋮ | ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
-| ω      | \<opt>q        | \<alt>q        | ⋮ | Ω      | \<opt>Q        | \<alt>Q        |
-| ώ      | \<opt>w        | \<alt>w        | ⋮ | Ώ      | \<opt>W        | \<alt>W        |
-| θ      | \<opt>5        | \<alt>5        | ⋮ | Θ      | \<opt>%        | \<alt>%        |
+| ω      | q              | q              | ⋮ | Ω      | Q              | Q              |
+| ώ      | \<opt>q        | \<alt>q        | ⋮ | Ώ      | \<opt>Q        | \<alt>Q        |
+| θ      | \<opt>t        | \<alt>t        | ⋮ | Θ      | \<opt>T        | \<alt>T        |
+| q      | \<opt>`        | \<alt>`        | ⋮ | Q      | \<opt>~        | \<alt>~        |
+| j      | \<opt>j        | \<alt>j        | ⋮ | i      | \<opt>J        | \<alt>J        |
 
 ### Automatic Translation
 If an experiment like this one has any chance of succeeding, we need to be able
