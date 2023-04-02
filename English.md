@@ -112,9 +112,9 @@ For consistency, the keyboard mappings should be as follows:
 |:------:|----------------|----------------|:------:|----------------|----------------|
 | aeıou  | \<vowel>       | \<vowel>       | AEIOU  | \<Vowel>       | \<Vowel>       |
 | áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> | ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
-| "ω"    | \<opt>q        | \<alt>q        | "Ω"    | \<opt>Q        | \<alt>Q        |
-| "ώ"    | \<opt>w        | \<alt>w        | "Ώ"    | \<opt>W        | \<alt>W        |
-| "θ"    | \<opt>5        | \<alt>5        | "Θ"    | \<opt>%        | \<alt>%        |
+| ω      | \<opt>q        | \<alt>q        | Ω      | \<opt>Q        | \<alt>Q        |
+| ώ      | \<opt>w        | \<alt>w        | Ώ      | \<opt>W        | \<alt>W        |
+| θ      | \<opt>5        | \<alt>5        | Θ      | \<opt>%        | \<alt>%        |
 
 ### Automatic Translation
 If an experiment like this one has any chance of succeeding, we need to be able
