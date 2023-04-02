@@ -103,12 +103,12 @@ Sıns θu trudıxunul English kébórdz dónt dısplá θu dotlus "ı" and "ȷ"
 leterz ór θu udıxunul Greek leterz ıt máks sens tú défín á kustum
 kébórd fór yór kumpyúter. Wé hav kréáted wun fór θu macOS
 [hér](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
-Yú kan kréát wun yórself fór Windows 11
+Yú kan kréát wun yórself fór MS Windows
 [hér](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 
 Fór kunsıstensé, θu kébórd mapénz xωd bé az folóz:
 
-| Lóer   | macOS        | Windows 11   | Uper   | macOS        | Windows 11   |
+| Lóer   | macOS        | MS Windows   | Uper   | macOS        | MS Windows   |
 |:------:|--------------|--------------|:------:|--------------|--------------|
 | aeıou  | \<vώl>       | \<vώl>       | AEIOU  | \<Vώl>       | \<Vώl>       |
 | áéíóú  | \<opt>\<vώl> | \<alt>\<vώl> | ÁÉÍÓÚ  | \<opt>\<Vώl> | \<alt>\<Vώl> |

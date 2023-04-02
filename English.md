@@ -103,12 +103,12 @@ Since the traditional English keyboards don't display the dotless "ı" and "ȷ"
 letters or the additional Greek letters it makes sense to define a custom
 keyboard for your computer. We have created one for the macOS
 [here](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
-You can create one yourself for Windows 11
+You can create one yourself for MS Windows
 [here](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 
 For consistency, the keyboard mappings should be as follows:
 
-| Lower  | macOS          | Windows 11     | Upper  | macOS          | Windows 11     |
+| Lower  | macOS          | MS Windows     | Upper  | macOS          | MS Windows     |
 |:------:|----------------|----------------|:------:|----------------|----------------|
 | aeıou  | \<vowel>       | \<vowel>       | AEIOU  | \<Vowel>       | \<Vowel>       |
 | áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> | ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
