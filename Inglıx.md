@@ -118,8 +118,8 @@ Fór kunsıstensé, θu kébórd mapénz xωd bé az folóz:
 | "ώ"    | \<opt>w      | \<alt>w      |
 | "Ω"    | \<opt>Q      | \<alt>Q      |
 | "Ώ"    | \<opt>W      | \<alt>W      |
-| "Θ"    | \<opt>5      | \<alt>5      |
-| "θ"    | \<opt>%      | \<alt>%      |
+| "θ"    | \<opt>5        | \<alt>5        |
+| "Θ"    | \<opt>%        | \<alt>%        |
 
 ### Otumatık Tranzláxun
 If an ekspérument lík θıs wun haz ené cans uv suksédén, wé néd tú bé ábul
