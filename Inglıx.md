@@ -101,14 +101,14 @@ lík "enter", "sir" and "purr". But agen, "er" ız θu móst komun fórm fór
 ### Kustum Kébórdz
 Sıns θu trudıxunul English kébórdz dónt dısplá θu dotlus "ı" and "ȷ"
 leterz ór θu udıxunul Greek leterz ıt máks sens tú défín á kustum
-kébórd fór yór kumpyúter. Wé hav kréáted wun fór θu MacOS
+kébórd fór yór kumpyúter. Wé hav kréáted wun fór θu macOS
 [hér](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
 Yú kan kréát wun yórself fór Windows 11
 [hér](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 
 Fór kunsıstensé, θu kébórd mapénz xωd bé az folóz:
 
-| Lóer   | MacOS        | Windows 11   | Uper   | MacOS        | Windows 11   |
+| Lóer   | macOS        | Windows 11   | Uper   | macOS        | Windows 11   |
 |:------:|--------------|--------------|:------:|--------------|--------------|
 | aeıou  | \<vώl>       | \<vώl>       | AEIOU  | \<Vώl>       | \<Vώl>       |
 | áéíóú  | \<opt>\<vώl> | \<alt>\<vώl> | ÁÉÍÓÚ  | \<opt>\<Vώl> | \<alt>\<Vώl> |

@@ -101,14 +101,14 @@ that sound so we chose to use that representation.
 ### Custom Keyboards
 Since the traditional English keyboards don't display the dotless "ı" and "ȷ"
 letters or the additional Greek letters it makes sense to define a custom
-keyboard for your computer. We have created one for the MacOS
+keyboard for your computer. We have created one for the macOS
 [here](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
 You can create one yourself for Windows 11
 [here](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 
 For consistency, the keyboard mappings should be as follows:
 
-| Lower  | MacOS          | Windows 11     | Upper  | MacOS          | Windows 11     |
+| Lower  | macOS          | Windows 11     | Upper  | macOS          | Windows 11     |
 |:------:|----------------|----------------|:------:|----------------|----------------|
 | aeıou  | \<vowel>       | \<vowel>       | AEIOU  | \<Vowel>       | \<Vowel>       |
 | áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> | ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
