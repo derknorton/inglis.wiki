@@ -108,18 +108,13 @@ You can create one yourself for Windows 11
 
 For consistency, the keyboard mappings should be as follows:
 
-| Symbol | MacOS          | Windows 11     |
-|:------:|----------------|----------------|
-| aeıou  | \<vowel>       | \<vowel>       |
-| áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> |
-| AEIOU  | \<Vowel>       | \<Vowel>       |
-| ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
-| "ω"    | \<opt>q        | \<alt>q        |
-| "ώ"    | \<opt>w        | \<alt>w        |
-| "Ω"    | \<opt>Q        | \<alt>Q        |
-| "Ώ"    | \<opt>W        | \<alt>W        |
-| "θ"    | \<opt>5        | \<alt>5        |
-| "Θ"    | \<opt>%        | \<alt>%        |
+| Lower  | MacOS          | Windows 11     | Upper  | MacOS          | Windows 11     |
+|:------:|----------------|----------------|:------:|----------------|----------------|
+| aeıou  | \<vowel>       | \<vowel>       | AEIOU  | \<Vowel>       | \<Vowel>       |
+| áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> | ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
+| "ω"    | \<opt>q        | \<alt>q        | "Ω"    | \<opt>Q        | \<alt>Q        |
+| "ώ"    | \<opt>w        | \<alt>w        | "Ώ"    | \<opt>W        | \<alt>W        |
+| "θ"    | \<opt>5        | \<alt>5        | "Θ"    | \<opt>%        | \<alt>%        |
 
 ### Automatic Translation
 If an experiment like this one has any chance of succeeding, we need to be able

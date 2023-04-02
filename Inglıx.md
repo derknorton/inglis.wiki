@@ -108,18 +108,13 @@ Yú kan kréát wun yórself fór Windows 11
 
 Fór kunsıstensé, θu kébórd mapénz xωd bé az folóz:
 
-| Sımbul | MacOS        | Wındows 11   |
-|:------:|--------------|--------------|
-| aeıou  | \<vώl>       | \<vώl>       |
-| áéíóú  | \<opt>\<vώl> | \<alt>\<vώl> |
-| AEIOU  | \<Vώl>       | \<Vώl>       |
-| ÁÉÍÓÚ  | \<opt>\<Vώl> | \<alt>\<Vώl> |
-| "ω"    | \<opt>q      | \<alt>q      |
-| "ώ"    | \<opt>w      | \<alt>w      |
-| "Ω"    | \<opt>Q      | \<alt>Q      |
-| "Ώ"    | \<opt>W      | \<alt>W      |
-| "θ"    | \<opt>5        | \<alt>5        |
-| "Θ"    | \<opt>%        | \<alt>%        |
+| Lóer   | MacOS        | Windows 11   | Uper   | MacOS        | Windows 11   |
+|:------:|--------------|--------------|:------:|--------------|--------------|
+| aeıou  | \<vώl>       | \<vώl>       | AEIOU  | \<Vώl>       | \<Vώl>       |
+| áéíóú  | \<opt>\<vώl> | \<alt>\<vώl> | ÁÉÍÓÚ  | \<opt>\<Vώl> | \<alt>\<Vώl> |
+| "ω"    | \<opt>q      | \<alt>q      | "Ω"    | \<opt>Q      | \<alt>Q      |
+| "ώ"    | \<opt>w      | \<alt>w      | "Ώ"    | \<opt>W      | \<alt>W      |
+| "θ"    | \<opt>5      | \<alt>5      | "Θ"    | \<opt>%      | \<alt>%      |
 
 ### Otumatık Tranzláxun
 If an ekspérument lík θıs wun haz ené cans uv suksédén, wé néd tú bé ábul
