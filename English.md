@@ -114,7 +114,7 @@ For consistency, the keyboard mappings should be as follows:
 | áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> | ⋮ | ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
 | ω      | q              | q              | ⋮ | Ω      | Q              | Q              |
 | ώ      | \<opt>q        | \<alt>q        | ⋮ | Ώ      | \<opt>Q        | \<alt>Q        |
-| θ      | \<opt>t        | \<alt>t        | ⋮ | Θ      | \<opt>T        | \<alt>T        |
+| θ      | \<opt>w        | \<alt>w        | ⋮ | Θ      | \<opt>W        | \<alt>W        |
 | q      | \<opt>`        | \<alt>`        | ⋮ | Q      | \<opt>~        | \<alt>~        |
 | j      | \<opt>j        | \<alt>j        | ⋮ | i      | \<opt>J        | \<alt>J        |
 
