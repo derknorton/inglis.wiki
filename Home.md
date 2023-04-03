@@ -1,8 +1,8 @@
 ### Welkum
-Nó dώt θıs párugraf lωks raθer stránȷ tú yú. But parts uv ıt xωd olsó
-sém odlé fumılyer. It mít help ıf yú trí tú spék θu werdz ώt lώd az
+Nó dωt θıs párugraf lüks raθer stránȷ tú yú. But parts uv ıt xüd olsó
+sém odlé fumılyer. It mít help ıf yú trí tú spék θu werdz ωt lωd az
 yú réd θem. Evré werd ız frum θu English lángwıȷ but ız rıtun
-funetıklé. Yú ar nώ part uv an ekspérument.
+funetıklé. Yú ar nω part uv an ekspérument.
 
 Tranzlát tú [English](English).
 
@@ -12,8 +12,9 @@ English pronunciations:
  * c → "ch"
  * x → "sh"
  * θ → "th"
- * a e ı o u ω → "ah", "eh", "ih", "aw", "uh", "o͝o" (as ın "put" and "look")
- * á é í ó ú ώ → "ay", "ee", "ey", "oh", "oo", and "ow"
+ * a e ı o u ω → (short vowel sounds) "ah", "eh", "ih", "aw", "uh" and "ow"
+ * ü → (medium vowel sound) "put", "should" and "look"
+ * á é í ó ú ώ → (long vowel sounds) "ay", "ee", "ey", "oh", "oo" and "oy"
  * i → a dotless "ı"
  * j → a dotless "ȷ"
  * q has been removed
@@ -57,28 +58,34 @@ and Portuguese. The letter "q" was not useful so it was dropped completely. In
 its place the Greek letter "theta" (Θθ) is used to represent the traditional "th"
 sound as in modern Greek.
 
-Since a traditional vowel typically has both a "short" sound and a "long" sound,
-We needed a way to distinguish between the two sounds. Historically—in Latin—a
-precursor to the [acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
-(´) was added to each vowel to signify a "long" vowel sound, otherwise the sound
-was assumed to be the "short" vowel sound. We have adopted this approach with all
-the vowels in Inglıx. To avoid confusion between an accented "í" and a regular
-"i" the dot on the regular "ı" has been removed. The same has been done for the
-"ȷ" for consistency. With this approach, there is only a single adornment for
-which to look and it always represents a "long" vowel sound.
+There are six traditional English vowel sounds each with a "short" and "long"
+sound:
+ * short sounds "ah", "eh", "ih", "aw", "uh" and "ow"
+ * long sounds "ay", "ee", "ey", "oh", "oo" and "oi"
 
-There are additional vowel sounds—heard in words like "put", "look" and
-"should"—that were not associated with the traditional vowels. So a new vowel
-was needed, the words containing these sounds often involve the letters "o" and
-"u" but have very different sounds from those vowels. We chose the Greek letter
-"omega" (Ωω) for the new vowel. Since omega is a vowel in the Greek language,
-it too can be adorned with the acute accent mark (Ώώ) to signify the "long"
-vowel sound which sounds like "ow".
+Unfortunately, there are only **five** traditional vowel letters available so we
+needed one more to represent the last sound. We chose the Greek vowel "omega"
+(Ωω) for our sixth vowel. But since Inglıx is a phonetic language each vowel
+requires two separate characters to distinguish between the two different sounds.
+Historically—in Latin—a precursor to the
+[acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
+(´) was added to each vowel to signify the "long" sound, otherwise the sound
+of a vowel was assumed to be the "short" sound. We have adopted this approach
+with all the vowels in Inglıx.
+
+In addition to the "short" and "long" vowel sounds the vowel "u" also has a
+"medium" sound as in words like "put", "look" and "should".  We add the German
+"umlaut" adornment to this vowel (Üü) to signify the "medium" sound.
+
+And finally, to avoid confusion between an accented "í" and a regular
+"i" the dot on the regular "ı" has been removed. The same has been done for the
+"ȷ" for consistency. This makes it easy to spot the adornments on the vowels
+with special sounds.
 
 ### Challenges
 There is probably no perfect mapping between the sounds we produce and any
 alphabet we use to attempt to capture them. Inglıx is no exception.  The
-combination of a vowel followed by the letter "r" can be a bıt tricky.
+combination of a vowel followed by the letter "r" can be a bit tricky.
 
 We have attempted to standardize the relevant vowel combinations as follows:
  * "ar" as in "are", "far" and "car"
@@ -87,12 +94,12 @@ We have attempted to standardize the relevant vowel combinations as follows:
  * "ér" as in "ear", "year" and "here"
  * "ír" as in "ire", "choir", and "fire"
  * "ór" as in "oar", "for" and "core"
- * "ώr" as in "our", "flour" and "tower"
+ * "ωr" as in "our", "flour" and "tower"
 
 An argument could be made that the "ar" sound should really be represented by
 "or" since the "short o" sounds like "aw" as in "hot", so words like "car"
 could be thought of as ("caw" + "r"). But people who read and write English are
-so used to the typical "ar" and "or" sounds that we chose to leave them as is.
+so used to the typical "ar" and "or" sounds that we chose to keep it simple.
 
 The same could be said about the choice between using "er" and "ur" for words
 like "enter", "sir" and "purr". But again, "er" is the most common form for
@@ -111,8 +118,9 @@ For consistency, the keyboard mappings should be as follows:
 | Lower  | macOS          | MS Windows     | ⋮ | Upper  | macOS          | MS Windows     |
 |:------:|----------------|----------------|:-:|:------:|----------------|----------------|
 | aeıou  | \<vowel>       | \<vowel>       | ⋮ | AEIOU  | \<Vowel>       | \<Vowel>       |
-| áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> | ⋮ | ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
 | ω      | q              | q              | ⋮ | Ω      | Q              | Q              |
+| ü      | \<opt>\v       | \<alt>\v       | ⋮ | Ü      | \<opt>\V       | \<alt>\V       |
+| áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> | ⋮ | ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
 | ώ      | \<opt>q        | \<alt>q        | ⋮ | Ώ      | \<opt>Q        | \<alt>Q        |
 | θ      | \<opt>w        | \<alt>w        | ⋮ | Θ      | \<opt>W        | \<alt>W        |
 | q      | \<opt>`        | \<alt>`        | ⋮ | Q      | \<opt>~        | \<alt>~        |
