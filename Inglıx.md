@@ -1,8 +1,8 @@
 ### Welkum
-Nó dώt θıs párugraf lωks raθer stránȷ tú yú. But parts uv ıt xωd olsó
-sém odlé fumılyer. It mít help ıf yú trí tú spék θu werdz ώt lώd az
+Nó dωt θıs párugraf lüks raθer stránȷ tú yú. But parts uv ıt xüd olsó
+sém odlé fumılyer. It mít help ıf yú trí tú spék θu werdz ωt lωd az
 yú réd θem. Evré werd ız frum θu English lángwıȷ but ız rıtun
-funetıklé. Yú ar nώ part uv an ekspérument.
+funetıklé. Yú ar nω part uv an ıkspérumunt.
 
 Tranzlát tú [English](English).
 
@@ -12,32 +12,33 @@ English prununséáxunz:
  * c → "ch"
  * x → "sh"
  * θ → "th"
- * a e ı o u ω → "ah", "eh", "ih", "aw", "uh", "o͝o" (as ın "put" and "look")
- * á é í ó ú ώ → "ay", "ee", "ey", "oh", "oo", and "ow"
- * i → á dotlus "ı"
- * j → á dotlus "ȷ"
+ * u e ı o u ω → (xórt vωl sωndz) "ah", "eh", "ih", "aw", "uh" and "ow"
+ * ü → (médéum vωl sωnd) "put", "should" and "look"
+ * á é í ó ú ώ → (long vωl sωndz) "ay", "ee", "ey", "oh", "oo" and "oy"
+ * i → u dotlus "ı"
+ * j → u dotlus "ȷ"
  * q haz ben rémúvd
 
-### Bakgrώnd
-Derén θu 9θ senceré BCE (béfór θu komun éru) á váré smart Greek sat dώn
-and modıfíd θu Phoenician alfubet—wıc wuz mád up uv ónlé konsunents—bí
-réperpusén θu unúzd konsunents tú reprézent θu Greek vώlz. Θıs rézulted
+### Bakgrωnd
+Derén θu 9θ senceré BCE (béfór θu komun éru) u váré smart Greek sat dωn
+and modıfíd θu Phoenician alfubet—wıc wuz mád up uv ónlé konsununts—bí
+réperpusén θu unúzd konsununts tú reprézent θu Greek vωlz. Θıs rézulted
 ın θu ferst kumplét, funetık-básd alfubet. Θu Romans θen udapted θu
 Greek alfubet ıntú θu Latin wun wé yúz fór English túdá.
 
-Θıs ekspérument táks θu proses tú θu nekst levul. Wé hav modıfíd θu
-trudıxunul Latin alfubet suc θat éc leter reprézents á sıngul
-sώnd—úxwulé ıts nórmul sώnd. Θıs nú alfubet—námd "Inglıx"—xωd mák ıt
+Θıs ıkspérumunt táks θu proses tú θu nekst levul. Wé hav modıfíd θu
+trudıxunul Latin alfubet suc θat éc leder reprézents u sıngul
+sωnd—úxwulé ıts nórmul sωnd. Θıs nú alfubet—námd "Inglıx"—xüd mák ıt
 muc ézéer tú lern tú réd and rít English fór sumwun hú olredé nóz
-hώ tú spék ıt—lík yung skúl cıldren ór ESL stúdents.
+hω tú spék ıt—lík yung skúl cıldren ór ESL stúdunts.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
-Sıns éc leter haz á yúnék sώnd á stúdent lernén tú réd and rít θu
+Sıns éc leder haz u yúnék sωnd u stúdunt lernén tú réd and rít θu
 funetık verxun uv English (Inglıx) ónlé nédz tú lern 33 leterz éc
-wıθ á sıngul yúnék sώnd ınsted uv lernén θu spelén uv tenz uv
-θώzendz uv werdz. Wut kerentlé táks yérz tú lern ın skúl yúzén θu
-trudıxunul upróc kan ınsted bé dun ın á mader uv wéks ór munθs.
+wıθ u sıngul yúnék sωnd ınsted uv lernén θu spelén uv tenz uv
+θωzendz uv werdz. Wut kerentlé táks yérz tú lern ın skúl yúzén θu
+trudıxunul upróc kan ınsted bé dun ın u mader uv wéks ór munθs.
 
 Nó mór memerízén rúlz lík:
 > *i* before *e*,
@@ -49,93 +50,100 @@ Nó mór memerízén rúlz lík:
 > As in _neighbor_ or _weigh_.
 
 ### Modıfıkáxunz
-Trudıxunul English kuntánz rédundent konsunents lík "c", "q" and "x", az wel
-az konsunent sώndz rékwírén multıpul leterz lík "ch", "sh" and "th". Wé
-réperpusd θu leter "c" tú reprézent θu sώnd "ch", and θu leter "x" tú
-reprézent θu sώnd "sh"—sımuler tú uθer lángwıȷız ınklúdén Czech, Mandarin
-and Portuguese. Θu leter "q" wuz not yúsful só ıt wuz dropd kumplétlé. In
-ıts plás θu Greek leter "theta" (Θθ) ız yúsd tú reprézent θu trudıxunul "th"
-sώnd az ın modern Greek.
+Trudıxunul English kuntánz rédundunt konsununts lík "c", "q" and "x", az wel
+az konsununt sωndz rekwírén multıpul leterz lík "ch", "sh" and "th". Wé
+réperpusd θu leder "c" tú reprézent θu sωnd "ch", and θu leder "x" tú
+reprézent θu sωnd "sh"—sımuler tú uθer lángwıȷız ınklúdén Czech, Mandarin
+and Portuguese. Θu leder "q" wuz not yúsful só ıt wuz dropd kumplétlé. In
+ıts plás θu Greek leder "theta" (Θθ) ız yúsd tú reprézent θu trudıxunul "th"
+sωnd az ın modern Greek.
 
-Sıns á trudıxunul vώl tıpıklé haz bóθ á "xórt" sώnd and á "long" sώnd,
-Wé néded á wá tú dıstıngwıx bétwén θu tú sώndz. Hıstórıklé—ın Latin—á
-prékerser tú θu [ukyút aksent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
-(´) wuz adıd tú éc vώl tú sıgnıfí á "long" vώl sώnd, uθerwíz θu sώnd
-wuz usúmd tú bé θu "xórt" vώl sώnd. Wé hav udopted θıs upróc wıθ ol
-θu vώlz ın Inglıx. Tú uvóéd kunfúxun bétwén an aksented "í" and á regúler
+Θár ar sıks trudıxunul English vωl sωndz éc wıθ u "xórt" and "long"
+sωnd:
+ * xórt sωndz "ah", "eh", "ih", "aw", "uh" and "ow"
+ * long sωndz "ay", "ee", "ey", "oh", "oo" and "oi"
+
+Unfórcunutlé, θár ar ónlé **fív** trudıxunul vωl leterz uválubul só wé
+néded wun mór tú reprézent θu last sωnd. Wé cóz θu Greek vωl "omega"
+(Ωω) fór ωr sıkθ vωl. But sıns Inglıx ız u funetık lángwıȷ éc vωl
+rekwírz tú seperıt kárıkderz tú dıstıngwıx bétwén θu tú dıfrunt sωndz.
+Hıstórıklé—ın Latin—u prékerser tú θu
+[ukyút aksent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
+(´) wuz adıd tú éc vωl tú sıgnıfí θu "long" sωnd, uθerwíz θu sωnd
+uv u vωl wuz usúmd tú bé θu "xórt" sωnd. Wé hav udopted θıs upróc
+wıθ ol θu vωlz ın Inglıx.
+
+In udıxun tú θu "xórt" and "long" vωl sωndz θu vωl "u" olsó haz u
+"médéum" sωnd az ın werdz lík "put", "look" and "should".  Wé ad θu German
+"umlaut" udórnmunt tú θıs vωl (Üü) tú sıgnıfí θu "médéum" sωnd.
+
+And fínlé, tú uvώd kunfúxun bétwén an aksented "í" and u regúler
 "i" θu dot on θu regúler "ı" haz ben rémúvd. Θu sám haz ben dun fór θu
-"ȷ" fór kunsıstensé. Wıθ θıs upróc, θár ız ónlé á sıngul udórnment fór
-wıc tú lωk and ıt olwáz reprézents á "long" vώl sώnd.
-
-Θár ar udıxunul vώl sώndz—herd ın werdz lík "put", "look" and
-"should"—θat wer not usóxéáted wıθ θu trudıxunul vώlz. Só á nú vώl
-wuz néded, θu werdz kuntánén θéz sώndz often ınvolv θu leterz "o" and
-"u" but hav váré dıferent sώndz frum θóz vώlz. Wé cóz θu Greek leter
-"omega" (Ωω) fór θu nú vώl. Sıns omega ız á vώl ın θu Greek lángwıȷ,
-ıt tú kan bé udórnd wıθ θu ukyút aksent mark (Ώώ) tú sıgnıfí θu "long"
-vώl sώnd wıc sώndz lík "ow".
+"ȷ" fór kunsıstensé. Θıs máks ıt ézé tú spot θu udórnmuntz on θu vωlz
+wıθ spexul sωndz.
 
 ### Calunȷız
-Θár ız probublé nó perfekt mapén bétwén θu sώndz wé prudús and ené
+Θár ız probublé nó perfekt mapén bétwén θu sωndz wé prudús and ené
 alfubet wé yúz tú utempt tú kapcer θem. Inglıx ız nó eksepxun.  Θu
-kombınáxun uv á vώl folód bí θu leter "r" kan bé á bıt trıké.
+kombınáxun uv u vωl folód bí θu leder "r" kan bé u bıt trıké.
 
-Wé hav utempted tú standerdíz θu reluvent vώl kombınáxunz az folóz:
+Wé hav utempted tú standerdíz θu reluvunt vωl kombınáxunz az folóz:
  * "ar" az ın "are", "far" and "car"
  * "ár" az ın "air", "their" and "care"
  * "er" az ın "enter", "sir" and "purr"
  * "ér" az ın "ear", "year" and "here"
  * "ír" az ın "ire", "choir", and "fire"
  * "ór" az ın "oar", "for" and "core"
- * "ώr" az ın "our", "flour" and "tower"
+ * "ωr" az ın "our", "flour" and "tower"
 
-An argúment cωd bé mád θat θu "ar" sώnd xωd rélé bé reprézented bí
-"or" sıns θu "xórt o" sώndz lík "aw" az ın "hot", só werdz lík "car"
-cωd bé θot uv az ("caw" + "r"). But pépul hú réd and rít English ar
-só yúsd tú θu tıpıkul "ar" and "or" sώndz θat wé cóz tú lév θem az ız.
+An argúmunt cüd bé mád θat θu "ar" sωnd xüd rélé bé reprézented bí
+"or" sıns θu "xórt o" sωndz lík "aw" az ın "hot", só werdz lík "car"
+cüd bé θot uv az ("caw" + "r"). But pépul hú réd and rít English ar
+só yúsd tú θu tıpıkul "ar" and "or" sωndz θat wé cóz tú kép ıt sımpul.
 
-Θu sám cωd bé sed ubώt θu cóés bétwén yúzén "er" and "ur" fór werdz
+Θu sám cüd bé sed ubωt θu cώs bétwén yúzén "er" and "ur" fór werdz
 lík "enter", "sir" and "purr". But agen, "er" ız θu móst komun fórm fór
-θat sώnd só wé cóz tú yúz θat reprézentáxun.
+θat sωnd só wé cóz tú yúz θat reprézentáxun.
 
 ### Kustum Kébórdz
 Sıns θu trudıxunul English kébórdz dónt dısplá θu dotlus "ı" and "ȷ"
-leterz ór θu udıxunul Greek leterz ıt máks sens tú défín á kustum
-kébórd fór yór kumpyúter. Wé hav kréáted wun fór θu macOS
+leterz ór θu udıxunul Greek leterz ıt máks sens tú défín u kustum
+kébórd fór yór kumpyúder. Wé hav kréáted wun fór θu macOS
 [hér](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
-Yú kan kréát wun yórself fór MS Windows
+Yú kan kréát wun yórself fór MS Wındóz
 [hér](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 
-Fór kunsıstensé, θu kébórd mapénz xωd bé az folóz:
+Fór kunsıstensé, θu kébórd mapénz xüd bé az folóz:
 
-| Lóer   | macOS        | MS Windows   | ⋮ | Uper   | macOS        | MS Windows   |
+| Lóer   | macOS        | MS Wındóz    | ⋮ | Uper   | macOS        | MS Wındóz    |
 |:------:|--------------|--------------|:-:|:------:|--------------|--------------|
-| aeıou  | \<vώl>       | \<vώl>       | ⋮ | AEIOU  | \<Vώl>       | \<Vώl>       |
-| áéíóú  | \<opt>\<vώl> | \<alt>\<vώl> | ⋮ | ÁÉÍÓÚ  | \<opt>\<Vώl> | \<alt>\<Vώl> |
+| aeıou  | \<vωl>       | \<vωl>       | ⋮ | AEIOU  | \<Vωl>       | \<Vωl>       |
 | ω      | q            | q            | ⋮ | Ω      | Q            | Q            |
+| ü      | \<opt>\v     | \<alt>\v     | ⋮ | Ü      | \<opt>\V     | \<alt>\V     |
+| áéíóú  | \<opt>\<vωl> | \<alt>\<vωl> | ⋮ | ÁÉÍÓÚ  | \<opt>\<Vωl> | \<alt>\<Vωl> |
 | ώ      | \<opt>q      | \<alt>q      | ⋮ | Ώ      | \<opt>Q      | \<alt>Q      |
 | θ      | \<opt>w      | \<alt>w      | ⋮ | Θ      | \<opt>W      | \<alt>W      |
 | q      | \<opt>`      | \<alt>`      | ⋮ | Q      | \<opt>~      | \<alt>~      |
 | j      | \<opt>j      | \<alt>j      | ⋮ | i      | \<opt>J      | \<alt>J      |
 
 ### Otumatık Tranzláxun
-If an ekspérument lík θıs wun haz ené cans uv suksédén, wé néd tú bé ábul
+If an ıkspérumunt lík θıs wun haz ené cans uv suksédén, wé néd tú bé ábul
 tú otumatıklé tranzlát English tú Inglıx and vís versa. Θıs ız posıbul
-wıθ á kupul kovéots. English werdz lík "there", "their" and "they're" ol get
+wıθ u kupul kovéots. English werdz lík "there", "their" and "they're" ol get
 tranzláted tú "θár" só θat wen tranzlátén frum Inglıx tú English θár ar
-ambıgyúıtéz θat must bé rézolvd. An otumáted tranzláter wωd néd tú ınsert
-sumθıng lík "[there, their, they're]" só θat á húmun (ór otumáted sumantık
-ceker) cωd cúz θu rít wun básd on θu kontekst.
+ambıgyúıtéz θat must bé rézolvd. An otumáted tranzláder wüd néd tú ınsert
+sumθıng lík "[their, there, they're]" só θat u húmun (ór otumáted sumantık
+ceker) cüd cúz θu rít wun básd on θu kontekst.
 
-It ternz ώt θat θár ar posıbul ambıgyúıtéz ın bóθ derekxunz. Fór
-egzampul, wen tranzlátén frum English tú Inglıx θár ar werdz lík "read"
-θat má bé prunώnsd az "réd" ór "red" dépendén on θu kontekst. Só agen, an
-otumáted tranzláter wωd néd tú ınsert bóθ opxunz az "[réd, red]" ın θu
+It ternz ωt θat θár ar posıbul ambıgyúıtéz ın bóθ derekxunz. Fór
+ıgzampul, wen tranzlátén frum English tú Inglıx θár ar werdz lík "read"
+θat má bé prunωnsd az "réd" ór "red" dépendén on θu kontekst. Só agen, an
+otumáted tranzláder wüd néd tú ınsert bóθ opxunz az "[réd, red]" ın θu
 tranzláxun.
 
 Θat sed, Wé ar kerentlé dévelupén otumatık tranzláterz fór bóθ derekxunz
 [hér](https://github.com/derknorton/inglix).
 
 ### Partısıpáxun
-If yú mád ıt θıs far and stıl fínd θıs ekspérument ıntrestén pléz fél
+If yú mád ıt θıs far and stıl fínd θıs ıkspérumunt ıntrestén pléz fél
 fré tú émál [us](mailto:derk.norton@gmail.com).
