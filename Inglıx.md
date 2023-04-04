@@ -61,7 +61,7 @@ sωnd az ın modern Greek.
 Θár ar sıks trudıxunul English vωl sωndz éc wıθ u "xórt" and "long"
 sωnd:
  * xórt sωndz "ah", "eh", "ih", "aw", "uh" and "ow"
- * long sωndz "ay", "ee", "ey", "oh", "oo" and "oi"
+ * long sωndz "ay", "ee", "ey", "oh", "oo" and "oy"
 
 Unfórcunutlé, θár ar ónlé **fív** trudıxunul vωl leterz uválubul só wé
 néded wun mór tú reprézent θu last sωnd. Wé cóz θu Greek vωl "omega"

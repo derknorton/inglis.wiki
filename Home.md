@@ -61,7 +61,7 @@ sound as in modern Greek.
 There are six traditional English vowel sounds each with a "short" and "long"
 sound:
  * short sounds "ah", "eh", "ih", "aw", "uh" and "ow"
- * long sounds "ay", "ee", "ey", "oh", "oo" and "oi"
+ * long sounds "ay", "ee", "ey", "oh", "oo" and "oy"
 
 Unfortunately, there are only **five** traditional vowel letters available so we
 needed one more to represent the last sound. We chose the Greek vowel "omega"
