@@ -35,7 +35,7 @@ hω tú spék ıt—lík yung skúl cıldren ór ESL stúdunts.
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
 Sıns éc leder haz u yúnék sωnd u stúdunt lernén tú réd and rít θu
-funetık verxun uv English (Inglıx) ónlé nédz tú lern 33 leterz éc
+funetık verxun uv English (Inglıx) ónlé nédz tú lern 34 leterz éc
 wıθ u sıngul yúnék sωnd ınsted uv lernén θu spelén uv tenz uv
 θωzendz uv werdz. Wut kerentlé táks yérz tú lern ın skúl yúzén θu
 trudıxunul upróc kan ınsted bé dun ın u mader uv wéks ór munθs.
