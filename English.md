@@ -53,10 +53,12 @@ No more memorizing rules like:
 Traditional English contains redundant consonants like "c", "q" and "x", as well
 as consonant sounds requiring multiple letters like "ch", "sh" and "th". We
 repurposed the letter "c" to represent the sound "ch", and the letter "x" to
-represent the sound "sh"—similar to other languages including Czech, Mandarin
-and Portuguese. The letter "q" was not useful so it was dropped completely. In
-its place the Greek letter "theta" (Θθ) is used to represent the traditional "th"
-sound as in modern Greek.
+represent the "sh/zh" sound—similar to other languages including Mandarin and
+Portuguese.
+
+The consonant "q" was not useful so it was dropped completely. In its place the
+Greek letter "theta" (Θθ) was chosen to represent the traditional "th" sound as
+in modern Greek.
 
 There are six traditional English vowel sounds each with a "short" and "long"
 sound:
@@ -73,10 +75,6 @@ Historically—in Latin—a precursor to the
 of a vowel was assumed to be the "short" sound. We have adopted this approach
 with all the vowels in Inglıx.
 
-In addition to the "short" and "long" vowel sounds the vowel "u" also has a
-"medium" sound as in words like "put", "look" and "should".  We add the German
-"umlaut" adornment to this vowel (Üü) to signify the "medium" sound.
-
 And finally, to avoid confusion between an accented "í" and a regular
 "i" the dot on the regular "ı" has been removed. The same has been done for the
 "ȷ" for consistency. This makes it easy to spot the adornments on the vowels
@@ -84,10 +82,25 @@ with special sounds.
 
 ### Challenges
 There is probably no perfect mapping between the sounds we produce and any
-alphabet we use to attempt to capture them. Inglıx is no exception.  The
-combination of a vowel followed by the letter "r" can be a bit tricky.
+alphabet we use to attempt to capture them. Inglıx is no exception.
 
-We have attempted to standardize the relevant vowel combinations as follows:
+There is a subtle difference between the "th" sound in "thin" and "then". The
+sound in "thin" matches the pronunciation of the letter "theta" in modern Greek.
+While the sound in "then" is closer to the pronunciation of the letter "delta"
+in modern Greek. But the difference between the two sounds is so subtle we chose
+to assign both sounds to the letter "theta".
+
+There is also a subtle difference between the "sh" sound in "should" and the
+"zh" sound in "usual". Again the difference between the sounds is so subtle
+that we chose to assign both sounds to the letter "x" which is used to represent
+similar sounds in various languages.
+
+In addition to the "short" and "long" vowel sounds the vowel "u" also has a
+"medium" sound as in words like "put", "look" and "should".  We chose to add
+the German "umlaut" adornment to this vowel (Üü) to signify the "medium" sound.
+
+The combination of a vowel followed by the letter "r" can be a bit tricky. We
+have attempted to standardize the relevant vowel combinations as follows:
  * "ar" as in "are", "far" and "car"
  * "ár" as in "air", "their" and "care"
  * "er" as in "enter", "sir" and "purr"

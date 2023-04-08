@@ -50,13 +50,15 @@ Nó mór memerízén rúlz lík:
 > As in _neighbor_ or _weigh_.
 
 ### Modıfıkáxunz
-Trudıxunul English kuntánz rédundunt konsununts lík "c", "q" and "x", az wel
+Trudıxunul English kuntánz rudundunt konsununts lík "c", "q" and "x", az wel
 az konsununt sωndz rekwírén multıpul leterz lík "ch", "sh" and "th". Wé
 réperpusd θu leder "c" tú reprézent θu sωnd "ch", and θu leder "x" tú
-reprézent θu sωnd "sh"—sımuler tú uθer lángwıȷız ınklúdén Czech, Mandarin
-and Portuguese. Θu leder "q" wuz not yúsful só ıt wuz dropd kumplétlé. In
-ıts plás θu Greek leder "theta" (Θθ) ız yúsd tú reprézent θu trudıxunul "th"
-sωnd az ın modern Greek.
+reprézent θu "sh/zh" sωnd—sımuler tú uθer lángwıȷız ınklúdén Mandarin and
+Portuguese.
+
+Θu konsununt "q" wuz not yúsful só ıt wuz dropd kumplétlé. In ıts plás θu
+Greek leder "theta" (Θθ) wuz cózun tú reprézent θu trudıxunul "th" sωnd az
+ın modern Greek.
 
 Θár ar sıks trudıxunul English vωl sωndz éc wıθ u "xórt" and "long"
 sωnd:
@@ -73,10 +75,6 @@ Hıstórıklé—ın Latin—u prékerser tú θu
 uv u vωl wuz usúmd tú bé θu "xórt" sωnd. Wé hav udopted θıs upróc
 wıθ ol θu vωlz ın Inglıx.
 
-In udıxun tú θu "xórt" and "long" vωl sωndz θu vωl "u" olsó haz u
-"médéum" sωnd az ın werdz lík "put", "look" and "should".  Wé ad θu German
-"umlaut" udórnmunt tú θıs vωl (Üü) tú sıgnıfí θu "médéum" sωnd.
-
 And fínlé, tú uvώd kunfúxun bétwén an aksented "í" and u regúler
 "i" θu dot on θu regúler "ı" haz ben rémúvd. Θu sám haz ben dun fór θu
 "ȷ" fór kunsıstensé. Θıs máks ıt ézé tú spot θu udórnmuntz on θu vωlz
@@ -84,10 +82,25 @@ wıθ spexul sωndz.
 
 ### Calunȷız
 Θár ız probublé nó perfekt mapén bétwén θu sωndz wé prudús and ené
-alfubet wé yúz tú utempt tú kapcer θem. Inglıx ız nó eksepxun.  Θu
-kombınáxun uv u vωl folód bí θu leder "r" kan bé u bıt trıké.
+alfubet wé yúz tú utempt tú kapcer θem. Inglıx ız nó eksepxun.
 
-Wé hav utempted tú standerdíz θu reluvunt vωl kombınáxunz az folóz:
+Θár ız u sudul dıfruns bétwén θu "th" sωnd ın "thin" and "then". Θu
+sωnd ın "thin" macuz θu prununséáxun uv θu leder "theta" ın modern Greek.
+Wíl θu sωnd ın "then" ız klóser tú θu prununséáxun uv θu leder "delta"
+ın modern Greek. But θu dıfruns bétwén θu tú sωndz ız só sudul wé cóz
+tú usín bóθ sωndz tú θu leder "theta".
+
+Θár ız olsó u sudul dıfruns bétwén θu "sh" sωnd ın "should" and θu
+"zh" sωnd ın "usual". Agen θu dıfruns bétwén θu sωndz ız só sudul
+θat wé cóz tú usín bóθ sωndz tú θu leder "x" wıc ız yúsd tú reprézent
+sımuler sωndz ın váréus lángwıȷız.
+
+In udıxun tú θu "xórt" and "long" vωl sωndz θu vωl "u" olsó haz u
+"médéum" sωnd az ın werdz lík "put", "look" and "should".  Wé cóz tú ad
+θu German "úmlωt" udórnmunt tú θıs vωl (Üü) tú sıgnıfí θu "médéum" sωnd.
+
+Θu kombınáxun uv u vωl folód bí θu leder "r" kan bé u bıt trıké. Wé
+hav utempted tú standerdíz θu reluvunt vωl kombınáxunz az folóz:
  * "ar" az ın "are", "far" and "car"
  * "ár" az ın "air", "their" and "care"
  * "er" az ın "enter", "sir" and "purr"
@@ -132,7 +145,7 @@ tú otumatıklé tranzlát English tú Inglıx and vís versa. Θıs ız posıbu
 wıθ u kupul kovéots. English werdz lík "there", "their" and "they're" ol get
 tranzláted tú "θár" só θat wen tranzlátén frum Inglıx tú English θár ar
 ambıgyúıtéz θat must bé rézolvd. An otumáted tranzláder wüd néd tú ınsert
-sumθıng lík "[their, there, they're]" só θat u húmun (ór otumáted sumantık
+sumθıng lík "[there, their, they're]" só θat u húmun (ór otumáted sumantık
 ceker) cüd cúz θu rít wun básd on θu kontekst.
 
 It ternz ωt θat θár ar posıbul ambıgyúıtéz ın bóθ derekxunz. Fór
