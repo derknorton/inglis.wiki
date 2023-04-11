@@ -79,7 +79,7 @@ No more memorizing rules like:
 We understand that the chances of the English speaking world converting to a new
 alphabet is slim at best.  It might happen spontaneously though if Inglıx is
 easy enough to learn quickly and the younger generations begin using it for
-texting and other mobile-based social application since it is generally more
+texting and other mobile-based social applications since it is generally more
 compact and faster to type.
 
 ### Modifications

@@ -79,7 +79,7 @@ Nó mór memerízén rúlz lík:
 Wé understand θat θu cansuz uv θu English spékén werld kunverdén tú u nú
 alfubet ız slım at best.  It mít hapun spontánéuslé θó ıf Inglıx ız
 ézé ınuf tú lern kwıklé and θu yunger ȷeneráxunz bégın yúzén ıt fór
-tekstén and uθer móbul-básd sóxul aplıkáxun sıns ıt ız ȷenrulé mór
+tekstén and uθer móbul-básd sóxul aplıkáxunz sıns ıt ız ȷenrulé mór
 kompakt and faster tú típ.
 
 ### Modıfıkáxunz
