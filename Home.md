@@ -26,19 +26,46 @@ repurposing the unused consonants to represent the Greek vowels. This resulted
 in the first complete, phonetic-based alphabet. The Romans then adapted the
 Greek alphabet into the Latin one we use for English today.
 
-This experiment takes the process to the next level. We have modified the
-traditional Latin alphabet such that each letter represents a single
-sound—usually its normal sound. This new alphabet—named "Inglıx"—should make it
-much easier to learn to read and write English for someone who already knows
-how to speak it—like young school children or ESL students.
+### Goals
+This experiment attempts to take this process to the next level. Specifically,
+we are attempting to achieve the following:
+1. Define a purely phonetic alphabet for the English language—one letter for
+each sound, and one sound for each letter.
+1. Minimize the changes to the existing English alphabet so that a standard
+keyboard may be used to type it.
+1. Use the traditional sounds associated with each letter where possible.
+1. Choose any required new letters from the Greek alphabet to preserve the
+heritage.
+1. Make translation in either direction easier using automated tools.
+
+Note, this is **not** an attempt at a general phonetic language like IPA which
+can be used to capture the sounds in most languages.  It is meant to be much
+simpler to learn and use.
+
+### Approach
+We have modified the traditional Latin alphabet such that each letter represents
+a single sound—usually its traditional sound. This new alphabet—named
+"Inglıx"—should make it much easier to learn to read and write English for
+someone who already knows how to speak it.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
-Since each letter has a unique sound a student learning to read and write the
-phonetic version of English (Inglıx) only needs to learn 34 letters each
-with a single unique sound instead of learning the spelling of tens of
-thousands of words. What currently takes years to learn in school using the
-traditional approach can instead be done in a matter of weeks or months.
+### Benefits
+The English language is already widely used throughout the world but it is hard
+to learn due to the many inconsistencies around the spelling and pronunciation
+of the words.  We believe the adoption of this new language by English speaking
+peoples could have the following benefits:
+ * The pronunciation of English words could be more consistent across the world.
+ * Looking up the meaning of a word in a dictionary (on-line or otherwise) is
+ much easier when the words are spelled phonetically.
+ * Since Inglıx consists of only 34 letters—each with a single sound—it may
+ allow school children to learn to read and write Inglıx in a matter of weeks or
+ months rather than the many years it currently takes them to learn to read and
+ write several tens of thousands of English words.
+ * Inglıx could allow ESL (English as a Second Language) students to integrate
+ more quickly into an English speaking society.
+ * People with learning disabilities (like Autism) who might not normally be
+ able to learn to read and write English might find Inglıx much easier to learn.
 
 No more memorizing rules like:
 > *i* before *e*,
@@ -48,6 +75,12 @@ No more memorizing rules like:
 > Or when sounded as "ay",
 >
 > As in _neighbor_ or _weigh_.
+
+We understand that the chances of the English speaking world converting to a new
+alphabet is slim at best.  It might happen spontaneously though if Inglıx is
+easy enough to learn quickly and the younger generations begin using it for
+texting and other mobile-based social application since it is generally more
+compact and faster to type.
 
 ### Modifications
 Traditional English contains redundant consonants like "c", "q" and "x", as well

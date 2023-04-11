@@ -26,19 +26,46 @@ réperpusén θu unúzd konsununts tú reprézent θu Greek vωlz. Θıs rézult
 ın θu ferst kumplét, funetık-básd alfubet. Θu Romans θen udapted θu
 Greek alfubet ıntú θu Latin wun wé yúz fór English túdá.
 
-Θıs ıkspérumunt táks θu proses tú θu nekst levul. Wé hav modıfíd θu
-trudıxunul Latin alfubet suc θat éc leder reprézents u sıngul
-sωnd—úxwulé ıts nórmul sωnd. Θıs nú alfubet—námd "Inglıx"—xüd mák ıt
-muc ézéer tú lern tú réd and rít English fór sumwun hú olredé nóz
-hω tú spék ıt—lík yung skúl cıldren ór ESL stúdunts.
+### Gólz
+Θıs ıkspérumunt utemps tú ták θıs proses tú θu nekst levul. Spusıfuklé,
+wé ar utemptén tú ucév θu folóén:
+1. Défín u pyerlé funetık alfubet fór θu English lángwıȷ—wun leder fór
+éc sωnd, and wun sωnd fór éc leder.
+1. Mınumíz θu cánȷız tú θu ıgzıstén English alfubet só θat u standerd
+kébórd má bé yúsd tú típ ıt.
+1. Yúz θu trudıxunul sωndz usóxéáted wıθ éc leder wár posıbul.
+1. Cúz ené rekwírd nú leterz frum θu Greek alfubet tú pruzerve θu
+hárudıȷ.
+1. Mák tranzláxun ın éθer derekxun ézéer yúzén otumáted túlz.
+
+Nót, θıs ız **not** an utempt at u ȷenrul funetık lángwıȷ lík IPA wıc
+kan bé yúsd tú kapcer θu sωndz ın móst lángwıȷız.  It ız ment tú bé muc
+sımpler tú lern and yúz.
+
+### Upróc
+Wé hav modıfíd θu trudıxunul Latin alfubet suc θat éc leder reprézents
+u sıngul sωnd—úxwulé ıts trudıxunul sωnd. Θıs nú alfubet—námd
+"Inglıx"—xüd mák ıt muc ézéer tú lern tú réd and rít English fór
+sumwun hú olredé nóz hω tú spék ıt.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
-Sıns éc leder haz u yúnék sωnd u stúdunt lernén tú réd and rít θu
-funetık verxun uv English (Inglıx) ónlé nédz tú lern 34 leterz éc
-wıθ u sıngul yúnék sωnd ınsted uv lernén θu spelén uv tenz uv
-θωzendz uv werdz. Wut kerentlé táks yérz tú lern ın skúl yúzén θu
-trudıxunul upróc kan ınsted bé dun ın u mader uv wéks ór munθs.
+### Benufıtz
+Θu English lángwıȷ ız olredé wídlé yúsd θrúωt θu werld but ıt ız hard
+tú lern dú tú θu mené ınkunsıstunséz urωnd θu spelén and prununséáxun
+uv θu werdz.  Wé bélév θu udopxun uv θıs nú lángwıȷ bí English spékén
+pépulz cüd hav θu folóén benufıtz:
+ * Θu prununséáxun uv English werdz cüd bé mór kunsıstunt ukros θu werld.
+ * Lükén up θu ménén uv u werd ın u dıkxunáré (on-lín ór uθerwíz) ız
+ muc ézéer wen θu werdz ar speld funetıklé.
+ * Sıns Inglıx kunsısts uv ónlé 34 leterz—éc wıθ u sıngul sωnd—ıt má
+ ulω skúl cıldren tú lern tú réd and rít Inglıx ın u mader uv wéks ór
+ munθs raθer θan θu mené yérz ıt kerentlé táks θem tú lern tú réd and
+ rít sevrul tenz uv θωzendz uv English werdz.
+ * Inglıx cüd ulω ESL (English az u Sekund Lángwıȷ) stúdunts tú ıntugrát
+ mór kwıklé ıntú an English spékén susíeté.
+ * Pépul wıθ lernén dısubıludéz (lík Autism) hú mít not nórmulé bé
+ ábul tú lern tú réd and rít English mít fínd Inglıx muc ézéer tú lern.
 
 Nó mór memerízén rúlz lík:
 > *i* before *e*,
@@ -48,6 +75,12 @@ Nó mór memerízén rúlz lík:
 > Or when sounded as "ay",
 >
 > As in _neighbor_ or _weigh_.
+
+Wé understand θat θu cansuz uv θu English spékén werld kunverdén tú u nú
+alfubet ız slım at best.  It mít hapun spontánéuslé θó ıf Inglıx ız
+ézé ınuf tú lern kwıklé and θu yunger ȷeneráxunz bégın yúzén ıt fór
+tekstén and uθer móbul-básd sóxul aplıkáxun sıns ıt ız ȷenrulé mór
+kompakt and faster tú típ.
 
 ### Modıfıkáxunz
 Trudıxunul English kuntánz rudundunt konsununts lík "c", "q" and "x", az wel
