@@ -178,7 +178,7 @@ to automatically translate English to Inglıx and vice versa. This is possible
 with a couple caveats. English words like "there", "their" and "they're" all get
 translated to "θár" so that when translating from Inglıx to English there are
 ambiguities that must be resolved. An automated translator would need to insert
-something like "[their, there, they're]" so that a human (or automated semantic
+something like "[there, their, they're]" so that a human (or automated semantic
 checker) could choose the right one based on the context.
 
 It turns out that there are possible ambiguities in both directions. For
