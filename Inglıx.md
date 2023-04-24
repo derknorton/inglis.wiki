@@ -2,7 +2,8 @@
 Nó dωt θıs párugraf lüks raθer stránȷ tú yú. But parts uv ıt xüd olsó
 sém odlé fumılyer. It mít help ıf yú trí tú spék θu werdz ωt lωd az
 yú réd θem. Evré werd ız frum θu English lángwıȷ but ız rıtun
-funetıklé. Yú ar nω part uv an ıkspérumunt.
+funetıklé az u tıpıkul American mít spék ıt. Yú ar nω part uv an
+ıkspérumunt.
 
 Tranzlát tú [English](English).
 
