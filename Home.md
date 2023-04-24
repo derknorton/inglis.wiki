@@ -29,18 +29,22 @@ Greek alphabet into the Latin one we use for English today.
 ### Goals
 This experiment attempts to take this process to the next level. Specifically,
 we are attempting to achieve the following:
-1. Define a purely phonetic alphabet for the English language—one letter for
-each sound, and one sound for each letter.
+1. Define a _pragmatic_ phonetic alphabet for the _American_ English
+language—roughly one letter for each sound, and one sound for each letter.
 1. Minimize the changes to the existing English alphabet so that a standard
 keyboard may be used to type it.
 1. Use the traditional sounds associated with each letter where possible.
 1. Choose any required new letters from the Greek alphabet to preserve the
 heritage.
+1. Attempt to make the pronunciation of any derivative words match the
+pronunciation of their root word where possible.
 1. Make translation in either direction easier using automated tools.
 
 Note, this is **not** an attempt at a general phonetic language like IPA which
 can be used to capture the sounds in most languages.  It is meant to be much
-simpler to learn and use.
+simpler to learn and use. That said, there will be some sounds that are very
+slightly different but for pragmatic reasons must share a single letter in the
+phonetic alphabet.
 
 ### Approach
 We have modified the traditional Latin alphabet such that each letter represents
@@ -77,10 +81,11 @@ No more memorizing rules like:
 > As in _neighbor_ or _weigh_.
 
 We understand that the chances of the English speaking world converting to a new
-alphabet is slim at best.  It might happen spontaneously though if Inglıx is
+alphabet are slim at best.  It might happen spontaneously though if Inglıx is
 easy enough to learn quickly and the younger generations begin using it for
 texting and other mobile-based social applications since it is generally more
-compact and faster to type.
+compact and faster to type. This happened with emojis 😉, it could—at least
+conceivably—happen with Inglıx.
 
 ### Modifications
 Traditional English contains redundant consonants like "c", "q" and "x", as well
