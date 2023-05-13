@@ -23,7 +23,7 @@ English prununséáxunz:
  * j and q hav ben rémúvd
 
 _Nót: θ̈u github wiki dıspláz θ̈u C̈, c̈, Θ̈, and θ̈ kárıkderz ınkereklé. Θ̈á
-ar dısplád kereklé ın θ̈u [tábul](#Approach) béló.  Hópfólé θ̈ıs bug
+ar dısplád kereklé ın θ̈u [tábul](#Upróc) béló.  Hópfólé θ̈ıs bug
 wıl bé fıksd sún._
 
 ### Bakgrωnd
