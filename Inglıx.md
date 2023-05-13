@@ -22,7 +22,7 @@ English prununséáxunz:
  * θ̈ → "dth" az ın "then"
  * j and q hav ben rémúvd
 
-_Nót: θ̈u github wiki dıspláz θ̈u C̈, c̈, Θ̈, and θ̈ kárıkderz ınkereklé. Θ̈á
+_Nót: Google Chrome dıspláz θ̈u C̈, c̈, Θ̈, and θ̈ kárıkderz ınkereklé. Θ̈á
 ar dısplád kereklé ın θ̈u [tábul](#Upróc) béló.  Hópfólé θ̈ıs bug
 wıl bé fıksd sún._
 

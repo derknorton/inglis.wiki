@@ -22,7 +22,7 @@ English pronunciations:
  * θ̈ → "dth" as in "then"
  * j and q have been removed
 
-_Note: the github wiki displays the C̈, c̈, Θ̈, and θ̈ characters incorrectly. They
+_Note: Google Chrome displays the C̈, c̈, Θ̈, and θ̈ characters incorrectly. They
 are displayed correctly in the [table](#Approach) below.  Hopefully this bug
 will be fixed soon._
 
