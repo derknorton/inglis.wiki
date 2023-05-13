@@ -23,8 +23,8 @@ English pronunciations:
  * j and q have been removed
 
 _Note: the github wiki displays the C̈, c̈, Θ̈, and θ̈ characters incorrectly. They
-are displayed correctly in the table below.  Hopefully this bug will be fixed
-soon._
+are displayed correctly in the [table](#Approach) below.  Hopefully this bug
+will be fixed soon._
 
 ### Background
 During the 9th century BCE (before the common era) a very smart Greek sat down

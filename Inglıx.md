@@ -23,8 +23,8 @@ English prununséáxunz:
  * j and q hav ben rémúvd
 
 _Nót: θ̈u github wiki dıspláz θ̈u C̈, c̈, Θ̈, and θ̈ kárıkderz ınkereklé. Θ̈á
-ar dısplád kereklé ın θ̈u tábul béló.  Hópfólé θ̈ıs bug wıl bé fıksd
-sún._
+ar dısplád kereklé ın θ̈u [tábul](#Approach) béló.  Hópfólé θ̈ıs bug
+wıl bé fıksd sún._
 
 ### Bakgrωnd
 Derén θ̈u 9th senceré BCE (béfór θ̈u komun éru) u váré smart Greek sat dωn
