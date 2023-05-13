@@ -1,9 +1,10 @@
 ### Welkum
+<span style="font-family:avenir">
 Nó dωt θ̈ıs párugraf lüks raθ̈er stránc̈ tú yú. But parts uv ıt xüd olsó
 sém odlé fumılyer. It mít help ıf yú trí tú spék θ̈u werdz ωt lωd az
 yú réd θ̈em. Evré werd ız frum θ̈u English lángwıc̈ but ız rıtun
 funetıklé az u tıpıkul American mít spék ıt. Yú ar nω part uv an
-ıkspérumunt.
+ıkspérumunt.</span>
 
 Tranzlát tú [English](English).
 
