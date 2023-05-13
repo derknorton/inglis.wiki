@@ -69,7 +69,7 @@ pépulz cüd hav θ̈u folóén benufıtz:
  * Θ̈u prununséáxun uv English werdz cüd bé mór kunsıstunt ukros θ̈u werld.
  * Lükén up θ̈u ménén uv u werd ın u dıkxunáré (on-lín ór uθ̈erwíz) ız
  muc ézéer wen θ̈u werdz ar speld funetıklé.
- * Sıns Inglıx kunsısts uv ónlé 37 leterz—éc wıθ u sıngul sωnd—ıt má
+ * Sıns Inglıx kunsısts uv ónlé 36 leterz—éc wıθ u sıngul sωnd—ıt má
  ulω skúl cıldren tú lern tú réd and rít Inglıx ın u mader uv wéks ór
  munθs raθ̈er θ̈an θ̈u mené yérz ıt kerentlé táks θ̈em tú lern tú réd and
  rít sevrul tenz uv θωzendz uv English werdz.

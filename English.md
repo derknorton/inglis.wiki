@@ -69,7 +69,7 @@ peoples could have the following benefits:
  * The pronunciation of English words could be more consistent across the world.
  * Looking up the meaning of a word in a dictionary (on-line or otherwise) is
  much easier when the words are spelled phonetically.
- * Since Inglıx consists of only 37 letters—each with a single sound—it may
+ * Since Inglıx consists of only 36 letters—each with a single sound—it may
  allow school children to learn to read and write Inglıx in a matter of weeks or
  months rather than the many years it currently takes them to learn to read and
  write several tens of thousands of English words.
