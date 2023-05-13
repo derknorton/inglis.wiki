@@ -10,15 +10,17 @@ Translate to [Inglıx](Inglıx).
 ### TL;DR
 The following letters have been added or modified from their traditional
 English pronunciations:
- * c → "ch"
- * x → "sh"
- * θ → "th"
- * a e ı o u ω → (short vowel sounds) "ah", "eh", "ih", "aw", "uh" and "ow"
- * ü → (medium vowel sound) "put", "should" and "look"
- * á é í ó ú ώ → (long vowel sounds) "ay", "ee", "ey", "oh", "oo" and "oy"
  * i → a dotless "ı"
- * j → a dotless "ȷ"
- * q has been removed
+ * a e ı o u ω → (short vowel sounds) "ah", "eh", "ih", "aw", "uh" and "ow"
+ * á é í ó ú ώ → (long vowel sounds) "ay", "ee", "ey", "oh", "oo" and "oy"
+ * ü → (medium vowel sound) "put", "should" and "look"
+ * c → "ch" as in "chest"
+ * c̈ → "j" as in "jest"
+ * x → "sh" as in "ship"
+ * ẍ → "zh" as in "usual"
+ * θ → "th" as in "thin"
+ * θ̈ → "dth" as in "then"
+ * j and q have been removed
 
 ### Background
 During the 9th century BCE (before the common era) a very smart Greek sat down
@@ -31,27 +33,27 @@ Greek alphabet into the Latin one we use for English today.
 This experiment attempts to take this process to the next level. Specifically,
 we are attempting to achieve the following:
 1. Define a _pragmatic_ phonetic alphabet for the _American_ English
-language—roughly one letter for each sound, and one sound for each letter.
+language—with one letter for each sound, and one sound for each letter.
 1. Minimize the changes to the existing English alphabet so that a standard
 keyboard may be used to type it.
-1. Use the traditional sounds associated with each letter where possible.
+1. Use the traditional sounds associated with each letter where ever possible.
 1. Choose any required new letters from the Greek alphabet to preserve the
 heritage.
 1. Attempt to make the pronunciation of any derivative words match the
-pronunciation of their root word where possible.
+pronunciation of their root word.
 1. Make translation in either direction easier using automated tools.
 
 Note, this is **not** an attempt at a general phonetic language like IPA which
 can be used to capture the sounds in most languages.  It is meant to be much
-simpler to learn and use. That said, there will be some sounds that are very
-slightly different but for pragmatic reasons must share a single letter in the
-phonetic alphabet.
+simpler to learn and use. That said, there will be some sounds—from an IPA
+perspective—that are very slightly different but for pragmatic reasons must
+share a single letter in our phonetic alphabet.
 
 ### Approach
 We have modified the traditional Latin alphabet such that each letter represents
 a single sound—usually its traditional sound. This new alphabet—named
 "Inglıx"—should make it much easier to learn to read and write English for
-someone who already knows how to speak it.
+anyone who already knows how to speak it.
 
 ![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
 
@@ -63,7 +65,7 @@ peoples could have the following benefits:
  * The pronunciation of English words could be more consistent across the world.
  * Looking up the meaning of a word in a dictionary (on-line or otherwise) is
  much easier when the words are spelled phonetically.
- * Since Inglıx consists of only 34 letters—each with a single sound—it may
+ * Since Inglıx consists of only 37 letters—each with a single sound—it may
  allow school children to learn to read and write Inglıx in a matter of weeks or
  months rather than the many years it currently takes them to learn to read and
  write several tens of thousands of English words.
@@ -91,11 +93,11 @@ conceivably—happen with Inglıx.
 ### Modifications
 Traditional English contains redundant consonants like "c", "q" and "x", as well
 as consonant sounds requiring multiple letters like "ch", "sh" and "th". We
-repurposed the letter "c" to represent the sound "ch", and the letter "x" to
-represent the "sh/zh" sound—similar to other languages including Mandarin and
+repurposed the letter "c" to represent the "ch/j" sounds, and the letter "x" to
+represent the "sh/zh" sounds—similar to other languages including Mandarin and
 Portuguese.
 
-The consonant "q" was not useful so it was dropped completely. In its place the
+The consonants "q" was not needed so it was dropped completely. In its place the
 Greek letter "theta" (Θθ) was chosen to represent the traditional "th" sound as
 in modern Greek.
 
@@ -107,36 +109,34 @@ sound:
 Unfortunately, there are only **five** traditional vowel letters available so we
 needed one more to represent the last sound. We chose the Greek vowel "omega"
 (Ωω) for our sixth vowel. But since Inglıx is a phonetic language each vowel
-requires two separate characters to distinguish between the two different sounds.
+requires two separate characters to distinguish between the short and long sounds.
 Historically—in Latin—a precursor to the
 [acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
 (´) was added to each vowel to signify the "long" sound, otherwise the sound
 of a vowel was assumed to be the "short" sound. We have adopted this approach
 with all the vowels in Inglıx.
 
-And finally, to avoid confusion between an accented "í" and a regular
-"i" the dot on the regular "ı" has been removed. The same has been done for the
-"ȷ" for consistency. This makes it easy to spot the adornments on the vowels
-with special sounds.
+Some characters have a softer version of their pronunciation which needs to be
+distinguised from their normal sounds.  An umlaut (¨) diaresis mark is added to
+the following characters to represent the softer sound:
+ * "ü" represents a "medium" vowel sound as in the words "put" and "should".
+ * "c̈" represents a softer "ch" sound more like "j" as in "jest".
+ * "ẍ" represents a softer "sh" sound more like "zh" as in "usual".
+ * "θ̈" represents a softer "th" sound more like "dth" as in "then".
+
+And finally, to avoid confusion between an accented "í" and a regular "i" the
+dot on the regular "ı" has been removed.  This makes it easy to spot the
+adornments on the characters with special sounds.
 
 ### Challenges
 There is probably no perfect mapping between the sounds we produce and any
 alphabet we use to attempt to capture them. Inglıx is no exception.
 
-There is a subtle difference between the "th" sound in "thin" and "then". The
-sound in "thin" matches the pronunciation of the letter "theta" in modern Greek.
-While the sound in "then" is closer to the pronunciation of the letter "delta"
-in modern Greek. But the difference between the two sounds is so subtle we chose
-to assign both sounds to the letter "theta".
-
-There is also a subtle difference between the "sh" sound in "should" and the
-"zh" sound in "usual". Again the difference between the sounds is so subtle
-that we chose to assign both sounds to the letter "x" which is used to represent
-similar sounds in various languages.
-
-In addition to the "short" and "long" vowel sounds the vowel "u" also has a
-"medium" sound as in words like "put", "look" and "should".  We chose to add
-the German "umlaut" adornment to this vowel (Üü) to signify the "medium" sound.
+The IPA defines the vowel sounds in words like "bow", "boy", and "bay" as
+diphthongs which maybe interpreted as two separate sounds.  The differences
+are so subtle that the average (non-lingustic expert) has trouble
+distinguishing the separate sounds, so we chose to be pragmatic and keep things
+simpler by treating each as a single sound with a single character.
 
 The combination of a vowel followed by the letter "r" can be a bit tricky. We
 have attempted to standardize the relevant vowel combinations as follows:
@@ -158,31 +158,32 @@ like "enter", "sir" and "purr". But again, "er" is the most common form for
 that sound so we chose to use that representation.
 
 ### Custom Keyboards
-Since the traditional English keyboards don't display the dotless "ı" and "ȷ"
-letters or the additional Greek letters it makes sense to define a custom
-keyboard for your computer. We have created one for the macOS
+Since the traditional English keyboards don't display the dotless "ı" letter
+or the additional Greek letters it makes sense to define a custom keyboard for
+your computer. We have created one for the macOS
 [here](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
 You can create one yourself for MS Windows
 [here](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 
 For consistency, the keyboard mappings should be as follows:
 
-| Lower  | macOS          | MS Windows     | ⋮ | Upper  | macOS          | MS Windows     |
-|:------:|----------------|----------------|:-:|:------:|----------------|----------------|
-| aeıou  | \<vowel>       | \<vowel>       | ⋮ | AEIOU  | \<Vowel>       | \<Vowel>       |
-| ω      | q              | q              | ⋮ | Ω      | Q              | Q              |
-| ü      | \<opt>\v       | \<alt>\v       | ⋮ | Ü      | \<opt>\V       | \<alt>\V       |
-| áéíóú  | \<opt>\<vowel> | \<alt>\<vowel> | ⋮ | ÁÉÍÓÚ  | \<opt>\<Vowel> | \<alt>\<Vowel> |
-| ώ      | \<opt>q        | \<alt>q        | ⋮ | Ώ      | \<opt>Q        | \<alt>Q        |
-| θ      | \<opt>w        | \<alt>w        | ⋮ | Θ      | \<opt>W        | \<alt>W        |
-| q      | \<opt>`        | \<alt>`        | ⋮ | Q      | \<opt>~        | \<alt>~        |
-| j      | \<opt>j        | \<alt>j        | ⋮ | i      | \<opt>J        | \<alt>J        |
+| Lower | macOS          | MS Windows     | ⋮ | Upper | macOS          | MS Windows     |
+|:-----:|----------------|----------------|:-:|:-----:|----------------|----------------|
+| aeıou | \<vowel>       | \<vowel>       | ⋮ | AEIOU | \<Vowel>       | \<Vowel>       |
+| ω     | q              | q              | ⋮ | Ω     | Q              | Q              |
+| áéíóú | \<opt>\<vowel> | \<alt>\<vowel> | ⋮ | ÁÉÍÓÚ | \<opt>\<Vowel> | \<alt>\<Vowel> |
+| ώ     | \<opt>q        | \<alt>q        | ⋮ | Ώ     | \<opt>Q        | \<alt>Q        |
+| ü     | \<opt>\v       | \<alt>\v       | ⋮ | Ü     | \<opt>\V       | \<alt>\V       |
+| θ     | j              | j              | ⋮ | Θ     | J              | J              |
+| θ̈     | \<opt>j        | \<alt>j        | ⋮ | Θ̈     | \<opt>J        | \<alt>J        |
+| c̈     | \<opt>c        | \<alt>c        | ⋮ | C̈     | \<opt>C        | \<alt>C        |
+| ẍ     | \<opt>x        | \<alt>x        | ⋮ | Ẍ     | \<opt>X        | \<alt>X        |
 
 ### Automatic Translation
 If an experiment like this one has any chance of succeeding, we need to be able
 to automatically translate English to Inglıx and vice versa. This is possible
 with a couple caveats. English words like "there", "their" and "they're" all get
-translated to "θár" so that when translating from Inglıx to English there are
+translated to "θ̈ár" so that when translating from Inglıx to English there are
 ambiguities that must be resolved. An automated translator would need to insert
 something like "[there, their, they're]" so that a human (or automated semantic
 checker) could choose the right one based on the context.
