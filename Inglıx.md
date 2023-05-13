@@ -22,6 +22,10 @@ English prununséáxunz:
  * θ̈ → "dth" az ın "then"
  * j and q hav ben rémúvd
 
+_Nót: θ̈u github wiki dıspláz θ̈u C̈, c̈, Θ̈, and θ̈ kárıkderz ınkereklé. Θ̈á
+ar dısplád kereklé ın θ̈u tábul béló.  Hópfólé θ̈ıs bug wıl bé fıksd
+sún._
+
 ### Bakgrωnd
 Derén θ̈u 9th senceré BCE (béfór θ̈u komun éru) u váré smart Greek sat dωn
 and modıfíd θ̈u Phoenician alfubet—wıc wuz mád up uv ónlé konsununts—bí
@@ -111,7 +115,7 @@ néded wun mór tú reprézent θ̈u last sωnd. Wé cóz θ̈u Greek vωl "omeg
 (Ωω) fór ωr sıkθ vωl. But sıns Inglıx ız u funetık lángwıc̈ éc vωl
 rekwírz tú seperıt kárıkderz tú dıstıngwıx bétwén θ̈u xórt and long sωndz.
 Hıstórıklé—ın Latin—u prékerser tú θ̈u
-[acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
+[ukyút aksent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
 (´) wuz adıd tú éc vωl tú sıgnıfí θ̈u "long" sωnd, uθ̈erwíz θ̈u sωnd
 uv u vωl wuz usúmd tú bé θ̈u "xórt" sωnd. Wé hav udopted θ̈ıs upróc
 wıθ ol θ̈u vωlz ın Inglıx.
