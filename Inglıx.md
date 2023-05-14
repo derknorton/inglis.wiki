@@ -11,6 +11,7 @@ Tranzlát tú [English](English).
 Θ̈u folóén leterz hav ben adıd ór modıfíd frum θ̈ár trudıxunul
 English prununséáxunz:
  * í → u dotlus ı
+ * j and q hav ben rémúvd
  * u e ı o u ω → (xórt vωl sωndz) "oh", "eh", "ih", "aw", "uh" and "ow"
  * á é í ó ú ώ → (long vωl sωndz) "ay", "ee", "ey", "oh", "oo" and "oy"
  * ü → (médéum vωl sωnd) "put", "should" and "look"
@@ -20,7 +21,6 @@ English prununséáxunz:
  * ẍ → "zh" az ın "usual"
  * θ → "th" az ın "thin"
  * θ̈ → "dth" az ın "then"
- * j and q hav ben rémúvd
 
 _Nót: Google Chrome dıspláz_ θ̈u C̈, c̈, Θ̈, _and_ θ̈ _kárıkderz ınkereklé.
 Θ̈á ar dısplád kereklé ın θ̈u [tábul](#Upróc) béló.  Hópfólé θ̈ıs

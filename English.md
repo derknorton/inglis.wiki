@@ -11,6 +11,7 @@ Translate to [Inglıx](Inglıx).
 The following letters have been added or modified from their traditional
 English pronunciations:
  * i → a dotless ı
+ * j and q have been removed
  * a e ı o u ω → (short vowel sounds) "ah", "eh", "ih", "aw", "uh" and "ow"
  * á é í ó ú ώ → (long vowel sounds) "ay", "ee", "ey", "oh", "oo" and "oy"
  * ü → (medium vowel sound) "put", "should" and "look"
@@ -20,7 +21,6 @@ English pronunciations:
  * ẍ → "zh" as in "usual"
  * θ → "th" as in "thin"
  * θ̈ → "dth" as in "then"
- * j and q have been removed
 
 _Note: Google Chrome displays the_ C̈, c̈, Θ̈, _and_ θ̈ _characters incorrectly.
 They are displayed correctly in the [table](#Approach) below.  Hopefully this
