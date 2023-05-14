@@ -22,9 +22,9 @@ English prununséáxunz:
  * θ̈ → "dth" az ın "then"
  * j and q hav ben rémúvd
 
-_Nót: Google Chrome dıspláz θ̈u C̈, c̈, Θ̈, and θ̈ kárıkderz ınkereklé. Θ̈á
-ar dısplád kereklé ın θ̈u [tábul](#Upróc) béló.  Hópfólé θ̈ıs bug
-wıl bé fıksd sún._
+_Nót: Google Chrome dıspláz_ θ̈u C̈, c̈, Θ̈, _and_ θ̈ _kárıkderz ınkereklé.
+Θ̈á ar dısplád kereklé ın θ̈u [tábul](#Upróc) béló.  Hópfólé θ̈ıs
+bug wıl bé fıksd sún._
 
 ### Bakgrωnd
 Derén θ̈u 9th senceré BCE (béfór θ̈u komun éru) u váré smart Greek sat dωn

@@ -22,9 +22,9 @@ English pronunciations:
  * θ̈ → "dth" as in "then"
  * j and q have been removed
 
-_Note: Google Chrome displays the C̈, c̈, Θ̈, and θ̈ characters incorrectly. They
-are displayed correctly in the [table](#Approach) below.  Hopefully this bug
-will be fixed soon._
+_Note: Google Chrome displays the_ C̈, c̈, Θ̈, _and_ θ̈ _characters incorrectly.
+They are displayed correctly in the [table](#Approach) below.  Hopefully this
+bug will be fixed soon._
 
 ### Background
 During the 9th century BCE (before the common era) a very smart Greek sat down
