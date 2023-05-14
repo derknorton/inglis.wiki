@@ -101,7 +101,8 @@ repurposed the letter "c" to represent the "ch/j" sounds, and the letter "x" to
 represent the "sh/zh" sounds—similar to other languages including Mandarin and
 Portuguese.
 
-The consonants "q" was not needed so it was dropped completely. In its place the
+The consonants "j" and "q" were not needed so they were dropped completely. In
+their place the letter "c" was chosen to represent the "ch" and "j" sounds, and
 Greek letter "theta" (Θθ) was chosen to represent the traditional "th" sound as
 in modern Greek.
 

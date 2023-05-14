@@ -101,7 +101,8 @@ réperpusd θ̈u leder "c" tú reprézent θ̈u "ch/j" sωndz, and θ̈u leder "
 reprézent θ̈u "sh/zh" sωndz—sımuler tú uθ̈er lángwıc̈ız ınklúdén Mandarin and
 Portuguese.
 
-Θ̈u konsununts "q" wuz not néded só ıt wuz dropd kumplétlé. In ıts plás θ̈u
+Θ̈u konsununts "j" and "q" wer not néded só θ̈á wer dropd kumplétlé. In
+θ̈ár plás θ̈u leder "c" wuz cózun tú reprézent θ̈u "ch" and "j" sωndz, and
 Greek leder "theta" (Θθ) wuz cózun tú reprézent θ̈u trudıxunul "th" sωnd az
 ın modern Greek.
 
