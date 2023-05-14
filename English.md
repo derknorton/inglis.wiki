@@ -124,7 +124,7 @@ with all the vowels in Inglıx.
 Some characters have a softer version of their pronunciation which needs to be
 distinguised from their normal sounds.  An umlaut (¨) diaresis mark is added to
 the following characters to represent the softer sound:
- * ü represents a _medium_ vowel sound as in the words "put" and "should".
+ * ü represents a _softer_ "u" sound as in the words "put" and "should".
  * c̈ represents a _softer_ "ch" sound more like "j" as in "jest".
  * ẍ represents a _softer_ "sh" sound more like "zh" as in "usual".
  * θ̈ represents a _softer_ "th" sound more like "dth" as in "then".

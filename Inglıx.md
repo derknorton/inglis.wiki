@@ -124,7 +124,7 @@ wıθ ol θ̈u vωlz ın Inglıx.
 Sum kárıkderz hav u sofder verẍun uv θ̈ár prununséáxun wıc nédz tú bé
 dıstıngwıxd frum θ̈ár nórmul sωndz.  An úmlωt (¨) dírésus mark ız adıd tú
 θ̈u folóén kárıkderz tú reprézent θ̈u sofder sωnd:
- * ü reprézents u _médéum_ vωl sωnd az ın θ̈u werdz "put" and "should".
+ * ü reprézents u _sofder_ "u" sωnd az ın θ̈u werdz "put" and "should".
  * c̈ reprézents u _sofder_ "ch" sωnd mór lík "j" az ın "jest".
  * ẍ reprézents u _sofder_ "sh" sωnd mór lík "zh" az ın "usual".
  * θ̈ reprézents u _sofder_ "th" sωnd mór lík "dth" az ın "then".
