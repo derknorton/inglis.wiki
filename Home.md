@@ -10,7 +10,7 @@ Tranzlát tú [English](English).
 ### TL;DR
 The following letters have been added or modified from their traditional
 English pronunciations:
- * i → a dotless "ı"
+ * i → a dotless ı
  * a e ı o u ω → (short vowel sounds) "ah", "eh", "ih", "aw", "uh" and "ow"
  * á é í ó ú ώ → (long vowel sounds) "ay", "ee", "ey", "oh", "oo" and "oy"
  * ü → (medium vowel sound) "put", "should" and "look"
@@ -103,31 +103,31 @@ Portuguese.
 
 The consonants "j" and "q" were not needed so they were dropped completely. In
 their place the letter "c" was chosen to represent the "ch" and "j" sounds, and
-Greek letter "theta" (Θθ) was chosen to represent the traditional "th" sound as
+Greek letter _theta_ (Θθ) was chosen to represent the traditional "th" sound as
 in modern Greek.
 
-There are six traditional English vowel sounds each with a "short" and "long"
+There are six traditional English vowel sounds each with a _short_ and _long_
 sound:
  * short sounds "ah", "eh", "ih", "aw", "uh" and "ow"
  * long sounds "ay", "ee", "ey", "oh", "oo" and "oy"
 
 Unfortunately, there are only **five** traditional vowel letters available so we
-needed one more to represent the last sound. We chose the Greek vowel "omega"
+needed one more to represent the last sound. We chose the Greek vowel _omega_
 (Ωω) for our sixth vowel. But since Inglıx is a phonetic language each vowel
 requires two separate characters to distinguish between the short and long sounds.
 Historically—in Latin—a precursor to the
 [acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
-(´) was added to each vowel to signify the "long" sound, otherwise the sound
-of a vowel was assumed to be the "short" sound. We have adopted this approach
+(´) was added to each vowel to signify the _long_ sound, otherwise the sound
+of a vowel was assumed to be the _short_ sound. We have adopted this approach
 with all the vowels in Inglıx.
 
 Some characters have a softer version of their pronunciation which needs to be
 distinguised from their normal sounds.  An umlaut (¨) diaresis mark is added to
 the following characters to represent the softer sound:
- * "ü" represents a "medium" vowel sound as in the words "put" and "should".
- * "c̈" represents a softer "ch" sound more like "j" as in "jest".
- * "ẍ" represents a softer "sh" sound more like "zh" as in "usual".
- * "θ̈" represents a softer "th" sound more like "dth" as in "then".
+ * ü represents a _medium_ vowel sound as in the words "put" and "should".
+ * c̈ represents a _softer_ "ch" sound more like "j" as in "jest".
+ * ẍ represents a _softer_ "sh" sound more like "zh" as in "usual".
+ * θ̈ represents a _softer_ "th" sound more like "dth" as in "then".
 
 And finally, to avoid confusion between an accented "í" and a regular "i" the
 dot on the regular "ı" has been removed.  This makes it easy to spot the
@@ -145,16 +145,16 @@ simpler by treating each as a single sound with a single character.
 
 The combination of a vowel followed by the letter "r" can be a bit tricky. We
 have attempted to standardize the relevant vowel combinations as follows:
- * "ar" as in "are", "far" and "car"
- * "ár" as in "air", "their" and "care"
- * "er" as in "enter", "sir" and "purr"
- * "ér" as in "ear", "year" and "here"
- * "ír" as in "ire", "choir", and "fire"
- * "ór" as in "oar", "for" and "core"
- * "ωr" as in "our", "flour" and "tower"
+ * ar as in "are", "far" and "car"
+ * ár as in "air", "their" and "care"
+ * er as in "enter", "sir" and "purr"
+ * ér as in "ear", "year" and "here"
+ * ír as in "ire", "choir", and "fire"
+ * ór as in "oar", "for" and "core"
+ * ωr as in "our", "flour" and "tower"
 
 An argument could be made that the "ar" sound should really be represented by
-"or" since the "short o" sounds like "aw" as in "hot", so words like "car"
+"or" since the _short_ "o" sounds like "aw" as in "hot", so words like "car"
 could be thought of as ("caw" + "r"). But people who read and write English are
 so used to the typical "ar" and "or" sounds that we chose to keep it simple.
 

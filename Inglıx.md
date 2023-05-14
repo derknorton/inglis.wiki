@@ -10,7 +10,7 @@ Tranzlát tú [English](English).
 ### TL;DR
 Θ̈u folóén leterz hav ben adıd ór modıfíd frum θ̈ár trudıxunul
 English prununséáxunz:
- * í → u dotlus "ı"
+ * í → u dotlus ı
  * u e ı o u ω → (xórt vωl sωndz) "oh", "eh", "ih", "aw", "uh" and "ow"
  * á é í ó ú ώ → (long vωl sωndz) "ay", "ee", "ey", "oh", "oo" and "oy"
  * ü → (médéum vωl sωnd) "put", "should" and "look"
@@ -103,31 +103,31 @@ Portuguese.
 
 Θ̈u konsununts "j" and "q" wer not néded só θ̈á wer dropd kumplétlé. In
 θ̈ár plás θ̈u leder "c" wuz cózun tú reprézent θ̈u "ch" and "j" sωndz, and
-Greek leder "theta" (Θθ) wuz cózun tú reprézent θ̈u trudıxunul "th" sωnd az
+Greek leder _theta_ (Θθ) wuz cózun tú reprézent θ̈u trudıxunul "th" sωnd az
 ın modern Greek.
 
-Θ̈ár ar sıks trudıxunul English vωl sωndz éc wıθ u "xórt" and "long"
+Θ̈ár ar sıks trudıxunul English vωl sωndz éc wıθ u _xórt_ and _long_
 sωnd:
  * xórt sωndz "oh", "eh", "ih", "aw", "uh" and "ow"
  * long sωndz "ay", "ee", "ey", "oh", "oo" and "oy"
 
 Unfórcunutlé, θ̈ár ar ónlé **fív** trudıxunul vωl leterz uválubul só wé
-néded wun mór tú reprézent θ̈u last sωnd. Wé cóz θ̈u Greek vωl "omega"
+néded wun mór tú reprézent θ̈u last sωnd. Wé cóz θ̈u Greek vωl _omega_
 (Ωω) fór ωr sıkθ vωl. But sıns Inglıx ız u funetık lángwıc̈ éc vωl
 rekwírz tú seperıt kárıkderz tú dıstıngwıx bétwén θ̈u xórt and long sωndz.
 Hıstórıklé—ın Latin—u prékerser tú θ̈u
 [ukyút aksent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
-(´) wuz adıd tú éc vωl tú sıgnıfí θ̈u "long" sωnd, uθ̈erwíz θ̈u sωnd
-uv u vωl wuz usúmd tú bé θ̈u "xórt" sωnd. Wé hav udopted θ̈ıs upróc
+(´) wuz adıd tú éc vωl tú sıgnıfí θ̈u _long_ sωnd, uθ̈erwíz θ̈u sωnd
+uv u vωl wuz usúmd tú bé θ̈u _xórt_ sωnd. Wé hav udopted θ̈ıs upróc
 wıθ ol θ̈u vωlz ın Inglıx.
 
 Sum kárıkderz hav u sofder verẍun uv θ̈ár prununséáxun wıc nédz tú bé
 dıstıngwıxd frum θ̈ár nórmul sωndz.  An úmlωt (¨) dírésus mark ız adıd tú
 θ̈u folóén kárıkderz tú reprézent θ̈u sofder sωnd:
- * "ü" reprézents u "médéum" vωl sωnd az ın θ̈u werdz "put" and "should".
- * "c̈" reprézents u sofder "ch" sωnd mór lík "j" az ın "jest".
- * "ẍ" reprézents u sofder "sh" sωnd mór lík "zh" az ın "usual".
- * "θ̈" reprézents u sofder "th" sωnd mór lík "dth" az ın "then".
+ * ü reprézents u _médéum_ vωl sωnd az ın θ̈u werdz "put" and "should".
+ * c̈ reprézents u _sofder_ "ch" sωnd mór lík "j" az ın "jest".
+ * ẍ reprézents u _sofder_ "sh" sωnd mór lík "zh" az ın "usual".
+ * θ̈ reprézents u _sofder_ "th" sωnd mór lík "dth" az ın "then".
 
 And fínlé, tú uvώd kunfúẍun bétwén an aksentıd "í" and u regúler "i" θ̈u
 dot on θ̈u regúler "ı" haz ben rémúvd.  Θ̈ıs máks ıt ézé tú spot θ̈u
@@ -145,16 +145,16 @@ sımpler bí trédén éc az u sıngul sωnd wıθ u sıngul kárıkder.
 
 Θ̈u kombınáxun uv u vωl folód bí θ̈u leder "r" kan bé u bıt trıké. Wé
 hav utempted tú standerdíz θ̈u reluvunt vωl kombınáxunz az folóz:
- * "ar" az ın "are", "far" and "car"
- * "ár" az ın "air", "their" and "care"
- * "er" az ın "enter", "sir" and "purr"
- * "ér" az ın "ear", "year" and "here"
- * "ír" az ın "ire", "choir", and "fire"
- * "ór" az ın "oar", "for" and "core"
- * "ωr" az ın "our", "flour" and "tower"
+ * ar az ın "are", "far" and "car"
+ * ár az ın "air", "their" and "care"
+ * er az ın "enter", "sir" and "purr"
+ * ér az ın "ear", "year" and "here"
+ * ír az ın "ire", "choir", and "fire"
+ * ór az ın "oar", "for" and "core"
+ * ωr az ın "our", "flour" and "tower"
 
 An argúmunt cüd bé mád θ̈at θ̈u "ar" sωnd xüd rélé bé reprézented bí
-"ór" sıns θ̈u "xórt o" sωndz lík "aw" az ın "hot", só werdz lík "car"
+"ór" sıns θ̈u _xórt_ "o" sωndz lík "aw" az ın "hot", só werdz lík "car"
 cüd bé θot uv az ("caw" + "r"). But pépul hú réd and rít English ar
 só yúsd tú θ̈u tıpıkul "ar" and "or" sωndz θ̈at wé cóz tú kép ıt sımpul.
 
