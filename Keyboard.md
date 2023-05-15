@@ -1,0 +1,42 @@
+### Why Do I Need This?
+Since the traditional English keyboards don't display the dotless "ı" letter
+or the Greek letters and special diacritical marks you will want a custom
+keyboard for your computer. Don't worry, it's easy to install and easy to use
+once you know the Inglıx alphabet and corresponding letter sounds.
+
+### Downloading the Inglıx Keyboard Layout for MacOS
+1. Click [here](https://github.com/derknorton/inglix/blob/main/keyboards/Ingl%C4%B1x.bundle/Contents/Resources/Ingl%C4%B1x.keylayout) to view the custom keyboard file.
+1. Right (control) click on the "Raw" button above the top right corner of the
+file and select "Save Link As..." from the drop-down menu.
+1. Navigate to your "Library/Keyboard Layouts/" folder in your user directory
+and save the file there without changing its name.
+1. _Now reboot your Mac._
+
+### Installing the Keyboard Layout
+The new keyboard layout must now be installed on your Mac.
+1. Open the "System Settings.../Keyboard" window from the Apple () menu in the
+top left of your Mac.
+1. Click on the "Edit" button in the "Text Input—Input Sources" panel.
+1. Click on the "+" button at the bottom of the "All Input Sources" panel.
+1. Type "Ingl" into the search field.
+1. Select the "Others-Inglıx" keyboard layout.
+1. Click on the "Add" button.
+1. Click on "Show input menu in the menu bar".
+1. Click on the "Done" button.
+
+### Switching Between Keyboard Mappings
+1. To toggle between your current keyboard and the Inglıx keyboard press the
+world (🌐) key on the lower left of the Mac keyboard.
+1. Switch to the Inglıx keyboard.
+1. To display a visual version of the current keyboard layout click on the
+keyboard button in the menu bar at the top right of your screen and select the
+"Show Keyboard Viewer" menu item. A window like this will appear:
+
+![Keyboard](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Keyboard.jpg)
+
+1. When you press the control key you will notice the visual version of the
+keyboard changes to this:
+
+![Diacritics](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Diacritics.jpg)
+
+
