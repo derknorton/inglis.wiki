@@ -166,7 +166,7 @@ that sound so we chose to use that representation.
 Since the traditional English keyboards don't display the dotless "ı" letter
 or the additional Greek letters it makes sense to define a custom keyboard for
 your computer. We have created one for the macOS
-[here](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
+[here](Keyboard).
 You can create one yourself for MS Windows
 [here](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 

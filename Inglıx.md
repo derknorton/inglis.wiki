@@ -166,7 +166,7 @@ lík "enter", "sir" and "purr". But agen, "er" ız θ̈u móst komun fórm fór
 Sıns θ̈u trudıxunul English kébórdz dónt dısplá θ̈u dotlus "ı" leder
 ór θ̈u udıxunul Greek leterz ıt máks sens tú défín u kustum kébórd fór
 yór kumpyúder. Wé hav kréáted wun fór θ̈u macOS
-[hér](https://github.com/derknorton/inglix/tree/main/keyboards/Ingl%C4%B1x.bundle).
+[hér](Keyboard).
 Yú kan kréát wun yórself fór MS Wındóz
 [hér](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 
