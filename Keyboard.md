@@ -31,8 +31,8 @@ world (🌐) key on the lower left of the Mac keyboard.
 1. To display a visual version of the current keyboard layout click on the
 keyboard button in the menu bar at the top right of your screen and select the
 "Show Keyboard Viewer" menu item. A window like this will appear:
-<img src="https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Keyboard.jpg" width="50%">
+![Keyboard](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Keyboard.jpg)
 1. When you press the control key you will notice the visual version of the
 keyboard change to this:
-<img src="https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Diacritics.jpg" width="50%">
+![Diacritics](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Diacritics.jpg)
 
