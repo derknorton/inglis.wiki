@@ -43,7 +43,10 @@ world (🌐) key on the lower left of the Mac keyboard.
 keyboard button in the menu bar at the top right of your screen and select the
 "Show Keyboard Viewer" menu item. A window like this will appear:
 <br>![Keyboard](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Keyboard.jpg)
-1. When you press the control key you will notice the visual version of the
+This window shows you the letters that are now available. The two new letters
+are highlighted in purple.
+1. When you press the option key you will notice the visual version of the
 keyboard change to this:
 <br>![Diacritics](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Diacritics.jpg)
-
+The window now shows you all the letters that are available when the option key
+is pressed. The letters with diacritics are shown in purple.
