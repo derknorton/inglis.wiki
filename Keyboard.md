@@ -8,31 +8,31 @@ once you know the Inglıx alphabet and corresponding letter sounds.
 1. Click [here](https://github.com/derknorton/inglix/blob/main/keyboards/Ingl%C4%B1x.bundle/Contents/Resources/Ingl%C4%B1x.keylayout) to view the custom keyboard file.
 1. Right (control) click on the "Raw" button above the top right corner of the
 file.
-<br>![RawButton](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawButton.jpg)
+<br>![RawButton](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawButton.jpg)<br>
 1. Select "Save Link As..." from the drop-down menu.
-<br>![RawMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawMenu.jpg)
+<br>![RawMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawMenu.jpg)<br>
 1. Navigate to your "Library/Keyboard Layouts/" folder in your user directory
 and save the file there without changing its name.
-<br>![SaveFileDialog](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SaveFileDialog.jpg)
+<br>![SaveFileDialog](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SaveFileDialog.jpg)<br>
 1. Now restart your Mac using the Apple () menu in the top left of your Mac.
 _This is a very important step._
-<br>![RebootMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RebootMenu.jpg)
+<br>![RebootMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RebootMenu.jpg)<br>
 
 ### Installing the Keyboard Layout
 The new keyboard layout must now be installed on your Mac.
 1. Open the "System Settings.../Keyboard" window from the Apple () menu in the
 top left of your Mac.
-<br>![SystemSettingsMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SystemSettingsMenu.jpg)
+<br>![SystemSettingsMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SystemSettingsMenu.jpg)<br>
 1. Click on the "Edit" button in the "Text Input—Input Sources" panel.
-<br>![KeyboardPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/KeyboardPanel.jpg)
+<br>![KeyboardPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/KeyboardPanel.jpg)<br>
 1. Click on the "+" button at the bottom of the "All Input Sources" panel.
-<br>![InputSourcesPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/InputSourcesPanel.jpg)
+<br>![InputSourcesPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/InputSourcesPanel.jpg)<br>
 1. Type "Ingl" into the search field.
-<br>![SelectKeyboardPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SelectKeyboardPanel.jpg)
+<br>![SelectKeyboardPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SelectKeyboardPanel.jpg)<br>
 1. Select the "Others-Inglıx" keyboard layout.
 1. Click on the "Add" button.
 1. Click on "Show input menu in the menu bar".
-<br>![ShowInputMenuPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/ShowInputMenuPanel.jpg)
+<br>![ShowInputMenuPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/ShowInputMenuPanel.jpg)<br>
 1. Click on the "Done" button.
 
 ### Switching Between Keyboard Mappings
@@ -42,11 +42,11 @@ world (🌐) key on the lower left of the Mac keyboard.
 1. To display a visual version of the current keyboard layout click on the
 keyboard button in the menu bar at the top right of your screen and select the
 "Show Keyboard Viewer" menu item. A window like this will appear:
-<br>![Keyboard](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Keyboard.jpg)
+<br>![Keyboard](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Keyboard.jpg)<br>
 This window shows you the letters that are now available. The two new letters
 are highlighted in purple.
 1. When you press the option key you will notice the visual version of the
 keyboard change to this:
-<br>![Diacritics](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Diacritics.jpg)
+<br>![Diacritics](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Diacritics.jpg)<br>
 The window now shows you all the letters that are available when the option key
 is pressed. The letters with diacritics are shown in purple.
