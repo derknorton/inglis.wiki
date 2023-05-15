@@ -1,4 +1,4 @@
-### Why Do I Need This?
+### Why Do I Need A Custom Keyboard?
 Since the traditional English keyboards don't display the dotless "ı" letter
 or the Greek letters and special diacritical marks you will want a custom
 keyboard for your computer. Don't worry, it's easy to install and easy to use
@@ -7,10 +7,15 @@ once you know the Inglıx alphabet and corresponding letter sounds.
 ### Downloading the Inglıx Keyboard Layout for MacOS
 1. Click [here](https://github.com/derknorton/inglix/blob/main/keyboards/Ingl%C4%B1x.bundle/Contents/Resources/Ingl%C4%B1x.keylayout) to view the custom keyboard file.
 1. Right (control) click on the "Raw" button above the top right corner of the
-file and select "Save Link As..." from the drop-down menu.
+file.
+![RawButton](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawButton.jpg)
+1. Select "Save Link As..." from the drop-down menu.
+![RawMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawMenu.jpg)
 1. Navigate to your "Library/Keyboard Layouts/" folder in your user directory
 and save the file there without changing its name.
-1. _Now reboot your Mac._
+![SaveFileDialog](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SaveFileDialog.jpg)
+1. _Now restart your Mac._
+![RebootMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RebootMenu.jpg)
 
 ### Installing the Keyboard Layout
 The new keyboard layout must now be installed on your Mac.
