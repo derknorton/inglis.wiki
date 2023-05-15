@@ -26,8 +26,9 @@ top left of your Mac.
 1. Click on the "Edit" button in the "Text Input—Input Sources" panel.
 <br>![KeyboardPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/KeyboardPanel.jpg)
 1. Click on the "+" button at the bottom of the "All Input Sources" panel.
-<br>![SelectKeyboardPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SelectKeyboardPanel.jpg)
+<br>![InputSourcesPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/InputSourcesPanel.jpg)
 1. Type "Ingl" into the search field.
+<br>![SelectKeyboardPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SelectKeyboardPanel.jpg)
 1. Select the "Others-Inglıx" keyboard layout.
 1. Click on the "Add" button.
 1. Click on "Show input menu in the menu bar".
