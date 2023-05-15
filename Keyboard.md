@@ -46,8 +46,8 @@ top left of your Mac.
 world (🌐) key on the lower left of the Mac keyboard.
 1. Switch to the Inglıx keyboard.
 1. To display a visual version of the current keyboard layout click on the
-keyboard button in the menu bar at the top right of your screen.
-<br>![MenuBar](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/MenuBar.jpg)<br>
+keyboard button in the menu bar at the upper right part of your screen.
+<br>![KeyboardMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/KeyboardMenu.jpg)<br>
 1. Select the "Show Keyboard Viewer" menu item. A window like this will appear:
 <br>![Keyboard](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Keyboard.jpg)<br>
 This window shows you the letters that are now available. The two new letters
