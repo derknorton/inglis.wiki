@@ -14,8 +14,9 @@ file.
 1. Navigate to your "Library/Keyboard Layouts/" folder in your user directory
 and save the file there without changing its name.
 ![SaveFileDialog](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SaveFileDialog.jpg)
-1. _Now restart your Mac._
+1. Now restart your Mac.
 ![RebootMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RebootMenu.jpg)
+_This is a very important step._
 
 ### Installing the Keyboard Layout
 The new keyboard layout must now be installed on your Mac.
