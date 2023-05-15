@@ -7,16 +7,15 @@ once you know the Inglıx alphabet and corresponding letter sounds.
 ### Downloading the Inglıx Keyboard Layout for MacOS
 1. Click [here](https://github.com/derknorton/inglix/blob/main/keyboards/Ingl%C4%B1x.bundle/Contents/Resources/Ingl%C4%B1x.keylayout) to view the custom keyboard file.
 1. Right (control) click on the "Raw" button above the top right corner of the
-file.
+file.<br>
 ![RawButton](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawButton.jpg)
-1. Select "Save Link As..." from the drop-down menu.
+1. Select "Save Link As..." from the drop-down menu.<br>
 ![RawMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawMenu.jpg)
 1. Navigate to your "Library/Keyboard Layouts/" folder in your user directory
-and save the file there without changing its name.
+and save the file there without changing its name.<br>
 ![SaveFileDialog](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SaveFileDialog.jpg)
-1. Now restart your Mac.<br>
+1. Now restart your Mac. _This is a very important step._<br>
 ![RebootMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RebootMenu.jpg)
-<br>_This is a very important step._
 
 ### Installing the Keyboard Layout
 The new keyboard layout must now be installed on your Mac.
