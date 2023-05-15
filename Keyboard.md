@@ -24,12 +24,14 @@ The new keyboard layout must now be installed on your Mac.
 top left of your Mac.
 <br>![SystemSettingsMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SystemSettingsMenu.jpg)
 1. Click on the "Edit" button in the "Text Input—Input Sources" panel.
-<br>![TextInputPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/TextInputPanel.jpg)
+<br>![KeyboardPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/KeyboardPanel.jpg)
 1. Click on the "+" button at the bottom of the "All Input Sources" panel.
+<br>![SeletcKeyboardPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SeletcKeyboardPanel.jpg)
 1. Type "Ingl" into the search field.
 1. Select the "Others-Inglıx" keyboard layout.
 1. Click on the "Add" button.
 1. Click on "Show input menu in the menu bar".
+<br>![ShowInputMenuPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/ShowInputMenuPanel.jpg)
 1. Click on the "Done" button.
 
 ### Switching Between Keyboard Mappings
