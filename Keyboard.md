@@ -7,22 +7,24 @@ once you know the Inglıx alphabet and corresponding letter sounds.
 ### Downloading the Inglıx Keyboard Layout for MacOS
 1. Click [here](https://github.com/derknorton/inglix/blob/main/keyboards/Ingl%C4%B1x.bundle/Contents/Resources/Ingl%C4%B1x.keylayout) to view the custom keyboard file.
 1. Right (control) click on the "Raw" button above the top right corner of the
-file.<br>
-![RawButton](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawButton.jpg)
-1. Select "Save Link As..." from the drop-down menu.<br>
-![RawMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawMenu.jpg)
+file.
+<br>![RawButton](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawButton.jpg)
+1. Select "Save Link As..." from the drop-down menu.
+<br>![RawMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RawMenu.jpg)
 1. Navigate to your "Library/Keyboard Layouts/" folder in your user directory
-and save the file there without changing its name.<br>
-![SaveFileDialog](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SaveFileDialog.jpg)
+and save the file there without changing its name.
+<br>![SaveFileDialog](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SaveFileDialog.jpg)
 1. Now restart your Mac using the Apple () menu in the top left of your Mac.
-_This is a very important step._<br>
-![RebootMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RebootMenu.jpg)
+_This is a very important step._
+<br>![RebootMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/RebootMenu.jpg)
 
 ### Installing the Keyboard Layout
 The new keyboard layout must now be installed on your Mac.
 1. Open the "System Settings.../Keyboard" window from the Apple () menu in the
 top left of your Mac.
+<br>![SystemSettingsMenu](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/SystemSettingsMenu.jpg)
 1. Click on the "Edit" button in the "Text Input—Input Sources" panel.
+<br>![TextInputPanel](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/TextInputPanel.jpg)
 1. Click on the "+" button at the bottom of the "All Input Sources" panel.
 1. Type "Ingl" into the search field.
 1. Select the "Others-Inglıx" keyboard layout.
@@ -37,8 +39,8 @@ world (🌐) key on the lower left of the Mac keyboard.
 1. To display a visual version of the current keyboard layout click on the
 keyboard button in the menu bar at the top right of your screen and select the
 "Show Keyboard Viewer" menu item. A window like this will appear:
-![Keyboard](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Keyboard.jpg)
+<br>![Keyboard](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Keyboard.jpg)
 1. When you press the control key you will notice the visual version of the
 keyboard change to this:
-![Diacritics](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Diacritics.jpg)
+<br>![Diacritics](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Diacritics.jpg)
 
