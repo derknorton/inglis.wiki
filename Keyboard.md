@@ -49,4 +49,5 @@ are highlighted in purple.
 keyboard change to this:
 <br>![Diacritics](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Diacritics.jpg)<br>
 The window now shows you all the letters that are available when the option key
-is pressed. The letters with diacritics are shown in purple.
+is pressed. The letters with diacritics are shown in purple. The other (Greek)
+letters are not part of Inglıx but may be used if desired.
