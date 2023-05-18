@@ -5,26 +5,22 @@ you read them. Every word is from the English language but is written
 phonetically as a typical American might speak it. You are now part of an
 experiment.
 
-Translate to [Inglıx](Inglıx).
+Translate to [Inglıś](Inglıś).
 
 ### TL;DR
 The following letters have been added or modified from their traditional
 English pronunciations:
  * i → a dotless ı
- * j and q have been removed
+ * j, q and x have been removed
  * a e ı o u ω → (short vowel sounds) "ah", "eh", "ih", "aw", "uh" and "ow"
- * á é í ó ú ώ → (long vowel sounds) "ay", "ee", "ey", "oh", "oo" and "oy"
- * ü → (medium vowel sound) "put", "should" and "look"
- * c → "ch" as in "chest"
- * c̈ → "j" as in "jest"
- * x → "sh" as in "ship"
- * ẍ → "zh" as in "usual"
- * θ → "th" as in "thin"
- * θ̈ → "dth" as in "then"
-
-_Note: Google Chrome displays the_ C̈, c̈, Θ̈, _and_ θ̈ _characters incorrectly.
-They are displayed correctly in the [table](#Approach) below.  Hopefully this
-bug will be fixed soon._
+ * ü → (medium vowel sound) as in "put", "should" and "look"
+ * á é í ó ú ώ → (long vowel sounds) "ay", "ee", "ey", "oh", "oo" and "oy"
+ * ć → "ch" as in "chest"
+ * ď → "dth" as in "then"
+ * ǵ → "j" as in "jest"
+ * ś → "sh" as in "ship"
+ * ť → "th" as in "thin"
+ * ź → "zh" as in "treasure"
 
 ### Background
 During the 9th century BCE (before the common era) a very smart Greek sat down
@@ -41,25 +37,23 @@ language—with one letter for each sound, and one sound for each letter.
 1. Minimize the changes to the existing English alphabet so that a standard
 keyboard may be used to type it.
 1. Use the traditional sounds associated with each letter where ever possible.
-1. Choose any required new letters from the Greek alphabet to preserve the
-heritage.
 1. Attempt to make the pronunciation of any derivative words match the
 pronunciation of their root word.
 1. Make translation in either direction easier using automated tools.
 
 Note, this is **not** an attempt at a general phonetic language like IPA which
-can be used to capture the sounds in most languages.  It is meant to be much
+can be used to capture the sounds in any language.  It is meant to be much
 simpler to learn and use. That said, there will be some sounds—from an IPA
 perspective—that are very slightly different but for pragmatic reasons must
 share a single letter in our phonetic alphabet.
 
 ### Approach
 We have modified the traditional Latin alphabet such that each letter represents
-a single sound—usually its traditional sound. This new alphabet—named
-"Inglıx"—should make it much easier to learn to read and write English for
-anyone who already knows how to speak it.
+a single sound—usually its traditional sound unless adorned with an accent
+mark. This new alphabet—named "Inglıś"—should make it much easier to learn to
+read and write English words for anyone who already knows how to speak them.
 
-![Inglıx](https://raw.githubusercontent.com/wiki/derknorton/inglix/docs/images/Inglix.jpg)
+![Inglıś](https://raw.githubusercontent.com/wiki/derknorton/Inglıś/docs/images/Inglıś.jpg)
 
 ### Benefits
 The English language is already widely used throughout the world but it is hard
@@ -67,18 +61,19 @@ to learn due to the many inconsistencies around the spelling and pronunciation
 of the words.  We believe the adoption of this new language by English speaking
 peoples could have the following benefits:
  * The pronunciation of English words could be more consistent across the world.
- * Looking up the meaning of a word in a dictionary (on-line or otherwise) is
- much easier when the words are spelled phonetically.
- * Since Inglıx consists of only 36 letters—each with a single sound—it may
- allow school children to learn to read and write Inglıx in a matter of weeks or
+ * Looking up the meaning of a word in a dictionary (on-line or otherwise) would
+ be much easier when the words are spelled phonetically.
+ * Since Inglıś consists of only 36 letters—each with a single sound—it may
+ allow school children to learn to read and write Inglıś in a matter of weeks or
  months rather than the many years it currently takes them to learn to read and
- write several tens of thousands of English words.
- * Inglıx could allow ESL (English as a Second Language) students to integrate
- more quickly into an English speaking society.
- * People with learning disabilities (like Autism) who might not normally be
- able to learn to read and write English might find Inglıx much easier to learn.
+ spell several tens of thousands of English words.
+ * Inglıś could also allow ESL (English as a Second Language) students to
+ integrate more quickly into an English speaking society.
+ * People with learning disabilities (like Down's Syndrom and Autism) who might
+ not normally be able to learn to read and write English might find Inglıś much
+ easier to learn.
 
-No more memorizing rules like:
+No more memorizing spelling rules like:
 > *i* before *e*,
 >
 > Except after *c*,
@@ -88,54 +83,48 @@ No more memorizing rules like:
 > As in _neighbor_ or _weigh_.
 
 We understand that the chances of the English speaking world converting to a new
-alphabet are slim at best.  It might happen spontaneously though if Inglıx is
+alphabet are slim at best.  It might happen spontaneously though if Inglıś is
 easy enough to learn quickly and the younger generations begin using it for
 texting and other mobile-based social applications since it is generally more
 compact and faster to type. This happened with emojis 😉, it could—at least
-conceivably—happen with Inglıx.
+conceivably—happen with Inglıś.
 
 ### Modifications
-Traditional English contains redundant consonants like "c", "q" and "x", as well
-as consonant sounds requiring multiple letters like "ch", "sh" and "th". We
-repurposed the letter "c" to represent the "ch/j" sounds, and the letter "x" to
-represent the "sh/zh" sounds—similar to other languages including Mandarin and
-Portuguese.
+Traditional English contains redundant consonants like "c", "j", and "q" and
+"x", as well as some consonant sounds requiring multiple letters like "ch",
+"sh" and "th".  We removed the "j", "q", and "x" letters altogether and
+repurposed the letter "c" with an added acute accent mark ć to represent
+the "ch" sound.  We also added an acute accent mark to the letters ǵ, ť, ď,
+ś, and ź to represent the "j", "th", "dth", "sh" and "zh" sounds respectively.
 
-The consonants "j" and "q" were not needed so they were dropped completely. In
-their place the letter "c" was chosen to represent the "ch" and "j" sounds, and
-Greek letter _theta_ (Θθ) was chosen to represent the traditional "th" sound as
-in modern Greek.
-
-There are six traditional English vowel sounds each with a _short_ and _long_
-sound:
+There are—pragmatically anyway—six common English vowel sounds each with a
+_short_ and _long_ sound:
  * short sounds "ah", "eh", "ih", "aw", "uh" and "ow"
  * long sounds "ay", "ee", "ey", "oh", "oo" and "oy"
 
 Unfortunately, there are only **five** traditional vowel letters available so we
-needed one more to represent the last sound. We chose the Greek vowel _omega_
-(Ωω) for our sixth vowel. But since Inglıx is a phonetic language each vowel
-requires two separate characters to distinguish between the short and long sounds.
-Historically—in Latin—a precursor to the
+needed one more letter to represent the last sound. We chose the Greek vowel
+_omega_ (Ωω) for our sixth vowel.
+
+Inglıś is a phonetic language so each vowel requires two separate characters to
+distinguish between the short and long sounds.  Historically—in Latin—a precursor
+to the
 [acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
 (´) was added to each vowel to signify the _long_ sound, otherwise the sound
 of a vowel was assumed to be the _short_ sound. We have adopted this approach
-with all the vowels in Inglıx.
+with all the vowels in Inglıś including omega.
 
-Some characters have a softer version of their pronunciation which needs to be
-distinguised from their normal sounds.  An umlaut (¨) diaeresis mark is added to
-the following characters to represent the softer sound:
- * ü represents a _softer_ "u" sound as in the words "put" and "should".
- * c̈ represents a _softer_ "ch" sound more like "j" as in "jest".
- * ẍ represents a _softer_ "sh" sound more like "zh" as in "usual".
- * θ̈ represents a _softer_ "th" sound more like "dth" as in "then".
+It turns out that the vowel "u" actually has a possible third (medium) sound as
+well as in words like "put", "should", and "look".  We added the German umlaut
+accent mark (¨) to the ü to represent this sound.
 
-And finally, to avoid confusion between an accented "í" and a regular "i" the
+And finally, to avoid confusion between an accented í and a regular "i" the
 dot on the regular "ı" has been removed.  This makes it easy to spot the
-adornments on the characters with special sounds.
+adornments on the characters that have special sounds.
 
 ### Challenges
 There is probably no perfect mapping between the sounds we produce and any
-alphabet we use to attempt to capture them. Inglıx is no exception.
+alphabet we use to attempt to capture them. Inglıś is no exception.
 
 The IPA defines the vowel sounds in words like "bow", "boy", and "bay" as
 diphthongs which maybe interpreted as two separate sounds.  The differences
@@ -164,9 +153,8 @@ that sound so we chose to use that representation.
 
 ### Custom Keyboards
 Since the traditional English keyboards don't display the dotless "ı" letter
-or the additional Greek letters it makes sense to define a custom keyboard for
-your computer. We have created one for the macOS
-[here](Keyboard).
+or the additional Greek letter it makes sense to define a custom keyboard for
+your computer. We have created one for the macOS [here](Keyboard).
 You can create one yourself for MS Windows
 [here](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 
@@ -177,30 +165,32 @@ For consistency, the keyboard mappings should be as follows:
 | aeıou | \<vowel>       | \<vowel>       | ⋮ | AEIOU | \<Vowel>       | \<Vowel>       |
 | ω     | q              | q              | ⋮ | Ω     | Q              | Q              |
 | áéíóú | \<opt>\<vowel> | \<alt>\<vowel> | ⋮ | ÁÉÍÓÚ | \<opt>\<Vowel> | \<alt>\<Vowel> |
-| ώ     | \<opt>q        | \<alt>q        | ⋮ | Ώ     | \<opt>Q        | \<alt>Q        |
-| ü     | \<opt>\v       | \<alt>\v       | ⋮ | Ü     | \<opt>\V       | \<alt>\V       |
-| θ     | j              | j              | ⋮ | Θ     | J              | J              |
-| θ̈     | \<opt>j        | \<alt>j        | ⋮ | Θ̈     | \<opt>J        | \<alt>J        |
-| c̈     | \<opt>c        | \<alt>c        | ⋮ | C̈     | \<opt>C        | \<alt>C        |
-| ẍ     | \<opt>x        | \<alt>x        | ⋮ | Ẍ     | \<opt>X        | \<alt>X        |
+| ώ     | \<opt>q        | \<alt>q        | ⋮ | Ώ     | \<opt>Q        | \<alt>Q        |
+| ü     | \<opt>v        | \<alt>v        | ⋮ | Ü     | \<opt>V        | \<alt>V        |
+| ć     | \<opt>c        | \<alt>c        | ⋮ | Ć     | \<opt>C        | \<alt>C        |
+| ď     | \<opt>d        | \<alt>d        | ⋮ | Ď     | \<opt>D        | \<alt>D        |
+| ǵ     | \<opt>g        | \<alt>g        | ⋮ | Ǵ     | \<opt>G        | \<alt>G        |
+| ś     | \<opt>s        | \<alt>s        | ⋮ | Ś     | \<opt>S        | \<alt>S        |
+| ť     | \<opt>t        | \<alt>t        | ⋮ | Ť     | \<opt>T        | \<alt>T        |
+| ź     | \<opt>z        | \<alt>z        | ⋮ | Ž     | \<opt>Z        | \<alt>Z        |
 
 ### Automatic Translation
 If an experiment like this one has any chance of succeeding, we need to be able
-to automatically translate English to Inglıx and vice versa. This is possible
+to automatically translate English to Inglıś and vice versa. This is possible
 with a couple caveats. English words like "there", "their" and "they're" all get
-translated to "θ̈ár" so that when translating from Inglıx to English there are
+translated to "ďár" so that when translating from Inglıś to English there are
 ambiguities that must be resolved. An automated translator would need to insert
 something like "[there, their, they're]" so that a human (or automated semantic
 checker) could choose the right one based on the context.
 
 It turns out that there are possible ambiguities in both directions. For
-example, when translating from English to Inglıx there are words like "read"
+example, when translating from English to Inglıś there are words like "read"
 that may be pronounced as "réd" or "red" depending on the context. So again, an
 automated translator would need to insert both options as "[réd, red]" in the
 translation.
 
 That said, We are currently developing automatic translators for both directions
-[here](https://github.com/derknorton/inglix).
+[here](https://github.com/derknorton/Inglıś).
 
 ### Participation
 If you made it this far and still find this experiment interesting please feel
