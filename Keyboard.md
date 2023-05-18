@@ -11,7 +11,7 @@ keyboard for your computer. Don't worry, it's easy to install and easy to use
 once you know the Inglıś alphabet and corresponding letter sounds.
 
 ### Downloading the Inglıś Keyboard Layout for MacOS
-1. Click [here](https://github.com/derknorton/inglis/blob/main/keyboards/Ingl%C4%B1x.bundle/Contents/Resources/Ingl%C4%B1x.keylayout) to view the custom keyboard file.
+1. Click [here](https://github.com/derknorton/inglis/blob/main/keyboards/Ingl%C4%B1%C5%9B.bundle/Contents/Resources/Ingl%C4%B1%C5%9B.keylayout) to view the custom keyboard file.
 1. Right (control) click on the "Raw" button above the top right corner of the
 file.
 <br>![RawButton](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/RawButton.jpg)<br>
