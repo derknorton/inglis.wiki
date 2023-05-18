@@ -14,7 +14,7 @@ English prununséáśunz:
  * j, q and x hav ben rémúvd
  * u e ı o u ω → (śórt vωl sωndz) "ah", "eh", "ih", "aw", "uh" and "ow"
  * ü → (médéum vωl sωnd) az ın "put", "should" and "look"
- * á é í ó ú ώ → (long vωl sωndz) "ay", "ee", "ey", "oh", "oo" and "oy"
+ * á é í ó ú ώ → (long vωl sωndz) "ay", "ee", "ey", "oh", "oo" and "oy"
  * ć → "ch" az ın "chest"
  * ď → "dth" az ın "then"
  * ǵ → "j" az ın "jest"
@@ -53,7 +53,7 @@ u sıngul sωnd—yúźwulé ıts trudıśunul sωnd unles udórnd wıť an akse
 mark. Ďıs nú alfubet—námd "Inglıś"—śǔd mák ıt muć ézéer tú lern tú
 réd and rít English werdz fór enéwun hú olredé nóz hω tú spék ďem.
 
-![Inglıś](https://raw.githubusercontent.com/wiki/derknorton/Inglıś/docs/images/Inglıś.jpg)
+![Inglıś](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/Inglıś.jpg)
 
 ### Benufıtz
 Ďu English lángwıǵ ız olredé wídlé yúsd ťrúωt ďu werld but ıt ız hard
@@ -90,9 +90,9 @@ kompakt and faster tú típ. Ďıs hapund wıť emojis 😉, ıt kǔd—at lést
 kunsévublé—hapun wıť Inglıś.
 
 ### Modıfıkáśunz
-Trudıśunul English kuntánz rudundunt konsununts lík "c", "j", and "q" and
-"x", az wel az sum konsununt sωndz rekwírén multıpul leterz lík "ch",
-"sh" and "th".  Wé rémúvd ďu "j", "q", and "x" leterz oltúgeďer and
+Trudıśunul English kuntánz rudundunt konsununts lík "c", "j", "q" and "x",
+az wel az sum konsununt sωndz rekwírén multıpul leterz lík "ch", "sh" and
+"th".  Wé rémúvd ďu "j", "q", and "x" leterz oltúgeďer and
 réperpusd ďu leder "c" wıť an adıd ukyút aksent mark ć tú reprézent
 ďu "ch" sωnd.  Wé olsó adıd an ukyút aksent mark tú ďu leterz ǵ, ť, ď,
 ś, and ź tú reprézent ďu "j", "th", "dth", "sh" and "zh" sωndz réspektıvlé.
@@ -108,17 +108,16 @@ _omega_ (Ωω) fór ωr sıkť vωl.
 
 Inglıś ız u funetık lángwıǵ só éć vωl rekwírz tú seperıt kárıkderz tú
 dıstıngwıś bétwén ďu śórt and long sωndz.  Hıstórıklé—ın Latin—u prékerser
-tú ďu
-[acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
+tú ďu [ukyút aksent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
 (´) wuz adıd tú éć vωl tú sıgnıfí ďu _long_ sωnd, uďerwíz ďu sωnd
 uv u vωl wuz usúmd tú bé ďu _śórt_ sωnd. Wé hav udopted ďıs upróć
 wıť ol ďu vωlz ın Inglıś ınklúdén omega.
 
-It ternz ωt ďat ďu vωl "u" akćulé haz u posıbul ťerd (médéum) sωnd az
-wel az ın werdz lík "put", "should", and "look".  Wé adıd ďu German úmlωt
-aksent mark (¨) tú ďu ü tú reprézent ďıs sωnd.
+It ternz ωt ďat ďu vωl "u" akćulé haz u ťerd (médéum) sωnd az ın werdz
+lík "put", "should", and "look".  Wé adıd ďu German úmlωt aksent mark (¨)
+tú ďu ü tú reprézent ďıs sωnd.
 
-And fínlé, tú uvώd kunfúźun bétwén an aksentıd í and u regúler "i" ďu
+And fínlé, tú uvώd kunfúźun bétwén an aksentıd "í" and u regúler "i" ďu
 dot on ďu regúler "ı" haz ben rémúvd.  Ďıs máks ıt ézé tú spot ďu
 udórnmuntz on ďu kárıkderz ďat hav speśul sωndz.
 
@@ -127,10 +126,10 @@ udórnmuntz on ďu kárıkderz ďat hav speśul sωndz.
 alfubet wé yúz tú utempt tú kapćer ďem. Inglıś ız nó eksepśun.
 
 Ďu IPA defínz ďu vωl sωndz ın werdz lík "bow", "boy", and "bay" az
-dıpfťongz wıć mábé ınterprutıd az tú seperıt sωndz.  Ďu dıfrunsız
-ar só sudul ďat ďu averıǵ (non-lıngwıstık ekspert) haz trubul
-dıstıngwıśén ďu seperıt sωndz, só wé ćóz tú bé pragmadik and kép ťıngz
-sımpler bí trédén éć az u sıngul sωnd wıť u sıngul kárıkder.
+_dıpfťongz_ wıć mábé ınterprutıd az tú seperıt sωndz.  Ďu dıfrunsız
+ar só sudul ďat ďu averıǵ (non-lıngwıstık ekspert) haz trubul dıstıngwıśén
+ďu seperıt sωndz, só wé ćóz tú bé pragmadik and kép ťıngz sımpler bí
+trédén éć az u sıngul sωnd wıť u sıngul kárıkder.
 
 Ďu kombınáśun uv u vωl folód bí ďu leder "r" kan bé u bıt trıké. Wé
 hav utempted tú standerdíz ďu reluvunt vωl kombınáśunz az folóz:
@@ -147,7 +146,7 @@ An argúmunt kǔd bé mád ďat ďu "ar" sωnd śǔd rélé bé reprézented bí
 kǔd bé ťot uv az ("caw" + "r"). But pépul hú réd and rít English ar
 só yúsd tú ďu tıpıkul "ar" and "or" sωndz ďat wé ćóz tú kép ıt sımpul.
 
-Ďu sám kǔd bé sed ubωt ďu ćώs bétwén yúzén "er" and "ur" fór werdz
+Ďu sám kǔd bé sed ubωt ďu ćώs bétwén yúzén "er" and "ur" fór werdz
 lík "enter", "sir" and "purr". But agen, "er" ız ďu móst komun fórm fór
 ďat sωnd só wé ćóz tú yúz ďat reprézentáśun.
 
@@ -165,14 +164,14 @@ Fór kunsıstensé, ďu kébórd mapénz śǔd bé az folóz:
 | aeıou | \<vωl>       | \<vωl>       | ⋮ | AEIOU | \<Vωl>       | \<Vωl>       |
 | ω     | q            | q            | ⋮ | Ω     | Q            | Q            |
 | áéíóú | \<opt>\<vωl> | \<alt>\<vωl> | ⋮ | ÁÉÍÓÚ | \<opt>\<Vωl> | \<alt>\<Vωl> |
-| ώ     | \<opt>q      | \<alt>q      | ⋮ | Ώ     | \<opt>Q      | \<alt>Q      |
+| ώ     | \<opt>q      | \<alt>q      | ⋮ | Ώ     | \<opt>Q      | \<alt>Q      |
 | ü     | \<opt>v      | \<alt>v      | ⋮ | Ü     | \<opt>V      | \<alt>V      |
 | ć     | \<opt>c      | \<alt>c      | ⋮ | Ć     | \<opt>C      | \<alt>C      |
 | ď     | \<opt>d      | \<alt>d      | ⋮ | Ď     | \<opt>D      | \<alt>D      |
 | ǵ     | \<opt>g      | \<alt>g      | ⋮ | Ǵ     | \<opt>G      | \<alt>G      |
 | ś     | \<opt>s      | \<alt>s      | ⋮ | Ś     | \<opt>S      | \<alt>S      |
 | ť     | \<opt>t      | \<alt>t      | ⋮ | Ť     | \<opt>T      | \<alt>T      |
-| ź     | \<opt>z      | \<alt>z      | ⋮ | Ž     | \<opt>Z      | \<alt>Z      |
+| ź     | \<opt>z      | \<alt>z      | ⋮ | Ź     | \<opt>Z      | \<alt>Z      |
 
 ### Otumatık Tranzláśun
 If an ıkspérumunt lík ďıs wun haz ené ćans uv suksédén, wé néd tú bé ábul
@@ -190,7 +189,7 @@ otumáted tranzláder wǔd néd tú ınsert bóť opśunz az "[réd, red]" ın �
 tranzláśun.
 
 Ďat sed, Wé ar kerentlé dévelupén otumatık tranzláterz fór bóť derekśunz
-[hér](https://github.com/derknorton/Inglıś).
+[hér](https://github.com/derknorton/inglis).
 
 ### Partısıpáśun
 If yú mád ıt ďıs far and stıl fínd ďıs ıkspérumunt ıntrestén pléz fél

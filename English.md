@@ -14,7 +14,7 @@ English pronunciations:
  * j, q and x have been removed
  * a e ı o u ω → (short vowel sounds) "ah", "eh", "ih", "aw", "uh" and "ow"
  * ü → (medium vowel sound) as in "put", "should" and "look"
- * á é í ó ú ώ → (long vowel sounds) "ay", "ee", "ey", "oh", "oo" and "oy"
+ * á é í ó ú ώ → (long vowel sounds) "ay", "ee", "ey", "oh", "oo" and "oy"
  * ć → "ch" as in "chest"
  * ď → "dth" as in "then"
  * ǵ → "j" as in "jest"
@@ -53,7 +53,7 @@ a single sound—usually its traditional sound unless adorned with an accent
 mark. This new alphabet—named "Inglıś"—should make it much easier to learn to
 read and write English words for anyone who already knows how to speak them.
 
-![Inglıś](https://raw.githubusercontent.com/wiki/derknorton/Inglıś/docs/images/Inglıś.jpg)
+![Inglıś](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/Inglıś.jpg)
 
 ### Benefits
 The English language is already widely used throughout the world but it is hard
@@ -90,9 +90,9 @@ compact and faster to type. This happened with emojis 😉, it could—at least
 conceivably—happen with Inglıś.
 
 ### Modifications
-Traditional English contains redundant consonants like "c", "j", and "q" and
-"x", as well as some consonant sounds requiring multiple letters like "ch",
-"sh" and "th".  We removed the "j", "q", and "x" letters altogether and
+Traditional English contains redundant consonants like "c", "j", "q" and "x",
+as well as some consonant sounds requiring multiple letters like "ch", "sh" and
+"th".  We removed the "j", "q", and "x" letters altogether and
 repurposed the letter "c" with an added acute accent mark ć to represent
 the "ch" sound.  We also added an acute accent mark to the letters ǵ, ť, ď,
 ś, and ź to represent the "j", "th", "dth", "sh" and "zh" sounds respectively.
@@ -108,17 +108,16 @@ _omega_ (Ωω) for our sixth vowel.
 
 Inglıś is a phonetic language so each vowel requires two separate characters to
 distinguish between the short and long sounds.  Historically—in Latin—a precursor
-to the
-[acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
+to the [acute accent mark](https://en.wikipedia.org/wiki/Acute_accent#History)
 (´) was added to each vowel to signify the _long_ sound, otherwise the sound
 of a vowel was assumed to be the _short_ sound. We have adopted this approach
 with all the vowels in Inglıś including omega.
 
-It turns out that the vowel "u" actually has a possible third (medium) sound as
-well as in words like "put", "should", and "look".  We added the German umlaut
-accent mark (¨) to the ü to represent this sound.
+It turns out that the vowel "u" actually has a third (medium) sound as in words
+like "put", "should", and "look".  We added the German umlaut accent mark (¨)
+to the ü to represent this sound.
 
-And finally, to avoid confusion between an accented í and a regular "i" the
+And finally, to avoid confusion between an accented "í" and a regular "i" the
 dot on the regular "ı" has been removed.  This makes it easy to spot the
 adornments on the characters that have special sounds.
 
@@ -127,10 +126,10 @@ There is probably no perfect mapping between the sounds we produce and any
 alphabet we use to attempt to capture them. Inglıś is no exception.
 
 The IPA defines the vowel sounds in words like "bow", "boy", and "bay" as
-diphthongs which maybe interpreted as two separate sounds.  The differences
-are so subtle that the average (non-lingustic expert) has trouble
-distinguishing the separate sounds, so we chose to be pragmatic and keep things
-simpler by treating each as a single sound with a single character.
+_diphthongs_ which maybe interpreted as two separate sounds.  The differences
+are so subtle that the average (non-lingustic expert) has trouble distinguishing
+the separate sounds, so we chose to be pragmatic and keep things simpler by
+treating each as a single sound with a single character.
 
 The combination of a vowel followed by the letter "r" can be a bit tricky. We
 have attempted to standardize the relevant vowel combinations as follows:
@@ -165,14 +164,14 @@ For consistency, the keyboard mappings should be as follows:
 | aeıou | \<vowel>       | \<vowel>       | ⋮ | AEIOU | \<Vowel>       | \<Vowel>       |
 | ω     | q              | q              | ⋮ | Ω     | Q              | Q              |
 | áéíóú | \<opt>\<vowel> | \<alt>\<vowel> | ⋮ | ÁÉÍÓÚ | \<opt>\<Vowel> | \<alt>\<Vowel> |
-| ώ     | \<opt>q        | \<alt>q        | ⋮ | Ώ     | \<opt>Q        | \<alt>Q        |
+| ώ     | \<opt>q        | \<alt>q        | ⋮ | Ώ     | \<opt>Q        | \<alt>Q        |
 | ü     | \<opt>v        | \<alt>v        | ⋮ | Ü     | \<opt>V        | \<alt>V        |
 | ć     | \<opt>c        | \<alt>c        | ⋮ | Ć     | \<opt>C        | \<alt>C        |
 | ď     | \<opt>d        | \<alt>d        | ⋮ | Ď     | \<opt>D        | \<alt>D        |
 | ǵ     | \<opt>g        | \<alt>g        | ⋮ | Ǵ     | \<opt>G        | \<alt>G        |
 | ś     | \<opt>s        | \<alt>s        | ⋮ | Ś     | \<opt>S        | \<alt>S        |
 | ť     | \<opt>t        | \<alt>t        | ⋮ | Ť     | \<opt>T        | \<alt>T        |
-| ź     | \<opt>z        | \<alt>z        | ⋮ | Ž     | \<opt>Z        | \<alt>Z        |
+| ź     | \<opt>z        | \<alt>z        | ⋮ | Ź     | \<opt>Z        | \<alt>Z        |
 
 ### Automatic Translation
 If an experiment like this one has any chance of succeeding, we need to be able
@@ -190,7 +189,7 @@ automated translator would need to insert both options as "[réd, red]" in the
 translation.
 
 That said, We are currently developing automatic translators for both directions
-[here](https://github.com/derknorton/Inglıś).
+[here](https://github.com/derknorton/inglis).
 
 ### Participation
 If you made it this far and still find this experiment interesting please feel
