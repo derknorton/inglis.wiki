@@ -57,6 +57,9 @@ keyboard change to this:
 <br>![Diacritics](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/Diacritics.jpg)<br>
 The window now shows you all the letters that are available when the option key
 is pressed. The letters with accent marks are shown in purple. The other (Greek)
-letters are not part of Inglıś but may be used if desired.  Note, holding down
-the shift key will show the upper case versions of all the letters (both regular,
-and accented using the option key).
+letters are not part of Inglıś but may be used if desired.
+
+Note, holding down the shift key will display the upper case versions of all the
+letters (both regular, and accented using the option key). The keyboard viewer
+does not need to be open for the Inglıś keyboard to be active, and remember you
+can switch between keyboards with the (🌐) key.
