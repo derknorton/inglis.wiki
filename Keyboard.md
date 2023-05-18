@@ -5,8 +5,8 @@
  * [Switching Between Keyboard Mappings](#switching-between-keyboard-mappings)
 
 ### Why Do I Need A Custom Keyboard?
-Since the traditional English keyboards don't display the dotless "ı" letter
-or the Greek letters and special diacritical marks you will want a custom
+Since the traditional English keyboards don't display the dotless letter "ı"
+or the Greek letter omega and special diacritical marks you will want a custom
 keyboard for your computer. Don't worry, it's easy to install and easy to use
 once you know the Inglıś alphabet and corresponding letter sounds.
 
@@ -50,11 +50,14 @@ keyboard button in the menu bar at the upper right part of your screen.
 <br>![KeyboardMenu](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/KeyboardMenu.jpg)<br>
 1. Select the "Show Keyboard Viewer" menu item. A window like this will appear:
 <br>![Keyboard](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/Keyboard.jpg)<br>
-This window shows you the letters that are now available. The two new letters
+This window shows you the letters that are now available. The two changed letters
 are highlighted in purple.
 1. When you press the option key you will notice the visual version of the
 keyboard change to this:
 <br>![Diacritics](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/Diacritics.jpg)<br>
 The window now shows you all the letters that are available when the option key
-is pressed. The letters with diacritics are shown in purple. The other (Greek)
+is pressed. The letters with accent marks are shown in purple. The other (Greek)
 letters are not part of Inglıś but may be used if desired.
+
+Note, holding down the shift key will show the upper case versions of all the
+letters (both regular, and accented using the option key).
