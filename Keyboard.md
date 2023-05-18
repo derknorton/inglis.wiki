@@ -1,6 +1,6 @@
 ### Contents
  * [Why Do I Need A Custom Keyboard?](#why-do-i-need-a-custom-keyboard)
- * [Downloading the Inglıś Keyboard Layout for MacOS](#downloading-the-ingl%C4%B1x-keyboard-layout-for-macos)
+ * [Downloading the Inglıś Keyboard Layout for MacOS](#downloading-the-ingl%C4%B1%C5%9B-keyboard-layout-for-macos)
  * [Installing the Keyboard Layout](#installing-the-keyboard-layout)
  * [Switching Between Keyboard Mappings](#switching-between-keyboard-mappings)
 
