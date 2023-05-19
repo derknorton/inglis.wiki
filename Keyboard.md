@@ -42,9 +42,10 @@ top left of your Mac.
 1. Click on the "Done" button.
 
 ### Switching Between Keyboard Mappings
-1. To toggle between your current keyboard and the Inglıś keyboard press the
-globe 🌐 key on the lower left of the Mac keyboard.
-1. Switch to the Inglıś keyboard.
+Toggling between your current keyboard and the Inglıś keyboard can be done by
+pressing the globe 🌐 key on the lower left part of the physical Mac keyboard.
+Let's try it out:
+1. Press the globe 🌐 key to switch to the Inglıś keyboard.
 1. To display a visual version of the current keyboard layout click on the
 keyboard button in the menu bar at the upper right part of your screen.
 <br>![KeyboardMenu](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/KeyboardMenu.jpg)<br>
@@ -62,4 +63,4 @@ letters are not part of Inglıś but may be used if desired.
 Note, holding down the shift key will display the upper case versions of all the
 letters (both regular, and accented using the option key). The keyboard viewer
 does not need to be open for the Inglıś keyboard to be active, and remember you
-can switch between keyboards with the globe 🌐 key.
+can switch between keyboards using the globe 🌐 key.
