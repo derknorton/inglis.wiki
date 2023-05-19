@@ -1,5 +1,5 @@
 ### Welkum
-Nó dωt ďıs párugraf lǔks raďer stránǵ tú yú. But parts uv ıt śǔd olsó
+Nó dωt ďıs párugraf lüks raďer stránǵ tú yú. But parts uv ıt śüd olsó
 sém odlé fumılyer. It mít help ıf yú trí tú spék ďu werdz ωt lωd az
 yú réd ďem. Evré werd ız frum ďu English lángwıǵ but ız rıtun
 funetıklé az u tıpıkul American mít spék ıt. Yú ar nω part uv an

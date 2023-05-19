@@ -1,5 +1,5 @@
 ### Welkum
-Nó dωt ďıs párugraf lǔks raďer stránǵ tú yú. But parts uv ıt śǔd olsó
+Nó dωt ďıs párugraf lüks raďer stránǵ tú yú. But parts uv ıt śüd olsó
 sém odlé fumılyer. It mít help ıf yú trí tú spék ďu werdz ωt lωd az
 yú réd ďem. Evré werd ız frum ďu English lángwıǵ but ız rıtun
 funetıklé az u tıpıkul American mít spék ıt. Yú ar nω part uv an
@@ -50,7 +50,7 @@ perspektıv—ďat ar váré slítlé dıfrunt but fór pragmadik rézunz must
 ### Upróć
 Wé hav modıfíd ďu trudıśunul Latin alfubet suć ďat éć leder reprézents
 u sıngul sωnd—yúźwulé ıts trudıśunul sωnd unles udórnd wıť an aksent
-mark. Ďıs nú alfubet—námd "Inglıś"—śǔd mák ıt muć ézéer tú lern tú
+mark. Ďıs nú alfubet—námd "Inglıś"—śüd mák ıt muć ézéer tú lern tú
 réd and rít English werdz fór enéwun hú olredé nóz hω tú spék ďem.
 
 ![Inglıś](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/Inglıś.jpg)
@@ -59,15 +59,15 @@ réd and rít English werdz fór enéwun hú olredé nóz hω tú spék ďem.
 Ďu English lángwıǵ ız olredé wídlé yúsd ťrúωt ďu werld but ıt ız hard
 tú lern dú tú ďu mené ınkunsıstunséz urωnd ďu spelén and prununséáśun
 uv ďu werdz.  Wé bélév ďu udopśun uv ďıs nú lángwıǵ bí English spékén
-pépulz kǔd hav ďu folóén benufıtz:
- * Ďu prununséáśun uv English werdz kǔd bé mór kunsıstunt ukros ďu werld.
- * Lǔkén up ďu ménén uv u werd ın u dıkśunáré (on-lín ór uďerwíz) wǔd
+pépulz küd hav ďu folóén benufıtz:
+ * Ďu prununséáśun uv English werdz küd bé mór kunsıstunt ukros ďu werld.
+ * Lükén up ďu ménén uv u werd ın u dıkśunáré (on-lín ór uďerwíz) wüd
  bé muć ézéer wen ďu werdz ar speld funetıklé.
  * Sıns Inglıś kunsısts uv ónlé 36 leterz—éć wıť u sıngul sωnd—ıt má
  ulω skúl ćıldren tú lern tú réd and rít Inglıś ın u mader uv wéks ór
  munťs raďer ďan ďu mené yérz ıt kerentlé táks ďem tú lern tú réd and
  spell sevrul tenz uv ťωzendz uv English werdz.
- * Inglıś kǔd olsó ulω ESL (English az u Sekund Lángwıǵ) stúdunts tú
+ * Inglıś küd olsó ulω ESL (English az u Sekund Lángwıǵ) stúdunts tú
  ıntugrát mór kwıklé ıntú an English spékén susíedé.
  * Pépul wıť lernén dısubıludéz (lík Down'S Syndrom and Autism) hú mít
  not nórmulé bé ábul tú lern tú réd and rít English mít fínd Inglıś muć
@@ -86,7 +86,7 @@ Wé understand ďat ďu ćansuz uv ďu English spékén werld kunverdén tú u n
 alfubet ar slım at best.  It mít hapun spontánéuslé ďó ıf Inglıś ız
 ézé ınuf tú lern kwıklé and ďu yunger ceneráśunz bégın yúzén ıt fór
 teksdén and uďer móbul-básd sóśul aplukáśunz sıns ıt ız cenrulé mór
-kompakt and faster tú típ. Ďıs hapund wıť emojis 😉, ıt kǔd—at lést
+kompakt and faster tú típ. Ďıs hapund wıť emojis 😉, ıt küd—at lést
 kunsévublé—hapun wıť Inglıś.
 
 ### Modıfıkáśunz
@@ -141,12 +141,12 @@ hav utempted tú standerdíz ďu reluvunt vωl kombınáśunz az folóz:
  * ór az ın "oar", "for" and "core"
  * ωr az ın "our", "flour" and "tower"
 
-An argúmunt kǔd bé mád ďat ďu "ar" sωnd śǔd rélé bé reprézented bí
+An argúmunt küd bé mád ďat ďu "ar" sωnd śüd rélé bé reprézented bí
 "or" sıns ďu _śórt_ "o" sωndz lík "aw" az ın "hot", só werdz lík "car"
-kǔd bé ťot uv az ("caw" + "r"). But pépul hú réd and rít English ar
+küd bé ťot uv az ("caw" + "r"). But pépul hú réd and rít English ar
 só yúsd tú ďu tıpıkul "ar" and "or" sωndz ďat wé ćóz tú kép ıt sımpul.
 
-Ďu sám kǔd bé sed ubωt ďu ćώs bétwén yúzén "er" and "ur" fór werdz
+Ďu sám küd bé sed ubωt ďu ćώs bétwén yúzén "er" and "ur" fór werdz
 lík "enter", "sir" and "purr". But agen, "er" ız ďu móst komun fórm fór
 ďat sωnd só wé ćóz tú yúz ďat reprézentáśun.
 
@@ -157,7 +157,7 @@ yór kumpyúder. Wé hav kréáted wun fór ďu macOS [hér](Keyboard).
 Yú kan kréát wun yórself fór MS Wındóz
 [hér](https://www.microsoft.com/en-us/download/details.aspx?id=102134).
 
-Fór kunsıstensé, ďu kébórd mapénz śǔd bé az folóz:
+Fór kunsıstensé, ďu kébórd mapénz śüd bé az folóz:
 
 | Lóer  | macOS        | MS Wındóz    | ⋮ | Uper  | macOS        | MS Wındóz    |
 |:-----:|--------------|--------------|:-:|:-----:|--------------|--------------|
@@ -178,14 +178,14 @@ If an ıkspérumunt lík ďıs wun haz ené ćans uv suksédén, wé néd tú b�
 tú otumatıklé tranzlát English tú Inglıś and vís versa. Ďıs ız posıbul
 wıť u kupul kovéots. English werdz lík "there", "their" and "they're" ol get
 tranzláted tú "ďár" só ďat wen tranzládén frum Inglıś tú English ďár ar
-ambıgyúıdéz ďat must bé rézolvd. An otumáted tranzláder wǔd néd tú ınsert
+ambıgyúıdéz ďat must bé rézolvd. An otumáted tranzláder wüd néd tú ınsert
 sumťıng lík "[there, their, they're]" só ďat u húmun (ór otumáted sumantık
-ćeker) kǔd ćúz ďu rít wun básd on ďu kontekst.
+ćeker) küd ćúz ďu rít wun básd on ďu kontekst.
 
 It ternz ωt ďat ďár ar posıbul ambıgyúıdéz ın bóť derekśunz. Fór
 ıgzampul, wen tranzládén frum English tú Inglıś ďár ar werdz lík "read"
 ďat má bé prunωnsd az "réd" ór "red" dépendén on ďu kontekst. Só agen, an
-otumáted tranzláder wǔd néd tú ınsert bóť opśunz az "[réd, red]" ın ďu
+otumáted tranzláder wüd néd tú ınsert bóť opśunz az "[réd, red]" ın ďu
 tranzláśun.
 
 Ďat sed, Wé ar kerentlé dévelupén otumatık tranzláterz fór bóť derekśunz
