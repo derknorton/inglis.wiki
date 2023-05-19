@@ -64,3 +64,20 @@ Note, holding down the shift key will display the upper case versions of all the
 letters (both regular, and accented using the option key). The keyboard viewer
 does not need to be open for the Inglıś keyboard to be active, and remember you
 can switch between keyboards using the globe 🌐 key.
+
+### Removing the Keyboard Layout
+If you no longer want the Inglıś keyboard as an option, you can remove it from
+your Mac as follows:
+1. Open the "System Settings.../Keyboard" window from the Apple () menu in the
+top left of your Mac.
+<br>![SystemSettingsMenu](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/SystemSettingsMenu.jpg)<br>
+1. Click on the "Edit" button in the "Text Input—Input Sources" panel.
+<br>![KeyboardPanel](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/KeyboardPanel.jpg)<br>
+1. Select the "Inglıś" keyboard in the list of the "All Input Sources" panel
+and click on the "-" button at the bottom.
+<br>![InputSourcesPanel2](https://raw.githubusercontent.com/wiki/derknorton/inglis/docs/images/InputSourcesPanel2.jpg)<br>
+1. Then click on the "Done" button on the panel.
+
+You can always add the keyboard back in again following the same procedure as
+before.
+
