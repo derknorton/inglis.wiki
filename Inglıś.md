@@ -80,7 +80,7 @@ Nó mór memerízén spelén rúlz lík:
 >
 > Or when sounded as "ay",
 >
-> In_neighbor_ or _weigh_.
+> In _neighbor_ or _weigh_.
 
 Wé understand ďat ďu ćansuz uv ďu English spékén werld kunverdén tú u nú
 alfubet ar slım at best.  It mít hapun spontánéuslé ďó ıf Inglıś ız
