@@ -80,7 +80,7 @@ No more memorizing spelling rules like:
 >
 > Or when sounded as "ay",
 >
-> As in _neighbor_ or _weigh_.
+> In _neighbor_ or _weigh_.
 
 We understand that the chances of the English speaking world converting to a new
 alphabet are slim at best.  It might happen spontaneously though if Inglıś is
