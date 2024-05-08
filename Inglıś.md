@@ -12,7 +12,7 @@ Tranzlát tú [English](English).
 English prununséáśunz:
  * í → u dotlus ı
  * j, q and x hav ben rémúvd
- * u e ı o u ω → (śórt vωl sωndz) "ah", "eh", "ih", "aw", "uh" and "ow"
+ * a e ı o u ω → (śórt vωl sωndz) "ah", "eh", "ih", "aw", "uh" and "ow"
  * ü → (médéum vωl sωnd) az ın "put", "should" and "look"
  * á é í ó ú ώ → (long vωl sωndz) "ay", "ee", "ey", "oh", "oo" and "oy"
  * ć → "ch" az ın "chest"
@@ -69,7 +69,7 @@ pépulz küd hav ďu folóén benufıtz:
  spell sevrul tenz uv ťωzendz uv English werdz.
  * Inglıś küd olsó ulω ESL (English az u Sekund Lángwıǵ) stúdunts tú
  ıntugrát mór kwıklé ıntú an English spékén susíedé.
- * Pépul wıť lernén dısubıludéz (lík Down'S Syndrom and Autism) hú mít
+ * Pépul wıť lernén dısubıludéz (lík Down's Syndrom and Autism) hú mít
  not nórmulé bé ábul tú lern tú réd and rít English mít fínd Inglıś muć
  ézéer tú lern.
 
@@ -80,7 +80,7 @@ Nó mór memerízén spelén rúlz lík:
 >
 > Or when sounded as "ay",
 >
-> As in _neighbor_ or _weigh_.
+> In_neighbor_ or _weigh_.
 
 Wé understand ďat ďu ćansuz uv ďu English spékén werld kunverdén tú u nú
 alfubet ar slım at best.  It mít hapun spontánéuslé ďó ıf Inglıś ız
