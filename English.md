@@ -76,11 +76,11 @@ peoples could have the following benefits:
 No more memorizing spelling rules like:
 > *i* before *e*,
 >
-> Except after *c*,
+> except after *c*,
 >
-> Or when sounded as "ay",
+> or when sounding like "ay",
 >
-> In _neighbor_ or _weigh_.
+> as in _neighbor_ or _weigh_.
 
 We understand that the chances of the English speaking world converting to a new
 alphabet are slim at best.  It might happen spontaneously though if Inglıś is
