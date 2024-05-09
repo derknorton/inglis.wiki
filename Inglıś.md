@@ -76,11 +76,11 @@ pépulz küd hav ďu folóén benufıtz:
 Nó mór memerízén spelén rúlz lík:
 > *i* before *e*,
 >
-> Except after *c*,
+> except after *c*,
 >
-> Or when sounded as "ay",
+> or when sounding like "ay",
 >
-> In _neighbor_ or _weigh_.
+> as in _neighbor_ or _weigh_.
 
 Wé understand ďat ďu ćansuz uv ďu English spékén werld kunverdén tú u nú
 alfubet ar slım at best.  It mít hapun spontánéuslé ďó ıf Inglıś ız
